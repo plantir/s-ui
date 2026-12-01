@@ -258,6 +258,7 @@ import type { AuraVariants } from './aura/theme.js';
 import type { ChatVariants, ChatBubbleVariants } from './chat/theme.js';
 import type { OtpVariants, otp } from './otp/theme.js';
 import type { DiffVariants, diff } from './diff/theme.js';
+import type { CountdownVariants, countdown } from './countdown/theme.js';
 import type { Hover3dVariants, hover3d } from './hover-3d/theme.js';
 import type { HoverGalleryVariants, hoverGallery } from './hover-gallery/theme.js';
 export declare const xs = 'xs';
@@ -2736,6 +2737,28 @@ export interface DiffProps extends DiffVariants, Omit<HTMLAttributes<HTMLElement
 	/** Accessible label for the divider slider. */
 	label?: string;
 	classes?: Classes<typeof diff>;
+}
+
+// countdown
+export interface CountdownProps
+	extends CountdownVariants, Omit<HTMLAttributes<HTMLSpanElement>, 'children'> {
+	children?: Snippet;
+	/** Digit value from 0 to 999. Used when `children` is omitted. */
+	value?: number;
+	/** Minimum digits to show (`2` or `3`). */
+	digits?: 2 | 3;
+	/** Accessible label; defaults to the numeric value. */
+	label?: string;
+	classes?: Classes<typeof countdown>;
+}
+
+export interface CountdownDigitProps extends Omit<HTMLAttributes<HTMLSpanElement>, 'children'> {
+	/** Digit value from 0 to 999. */
+	value?: number;
+	/** Minimum digits to show (`2` or `3`). */
+	digits?: 2 | 3;
+	/** Accessible label; defaults to the numeric value. */
+	label?: string;
 }
 
 // hover 3d

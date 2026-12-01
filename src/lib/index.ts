@@ -13,6 +13,8 @@ export { default as ChatFooter } from './chat/ChatFooter.svelte';
 export { default as ChatBubble } from './chat/ChatBubble.svelte';
 export { default as Otp } from './otp/Otp.svelte';
 export { default as Diff } from './diff/Diff.svelte';
+export { default as Countdown } from './countdown/Countdown.svelte';
+export { default as CountdownDigit } from './countdown/CountdownDigit.svelte';
 export { default as Hover3d } from './hover-3d/Hover3d.svelte';
 export { default as HoverGallery } from './hover-gallery/HoverGallery.svelte';
 export { default as Badge } from './badge/Badge.svelte';
