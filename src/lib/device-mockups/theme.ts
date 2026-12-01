@@ -95,4 +95,55 @@ const tablet = tv({
   }
 });
 
-export { android, defaultMockup, desktop, ios, laptop, smartwatch, tablet };
+export type BrowserMockupVariants = VariantProps<typeof browserMockup>;
+export type CodeMockupVariants = VariantProps<typeof codeMockup>;
+export type WindowMockupVariants = VariantProps<typeof windowMockup>;
+
+const browserMockup = tv({
+  slots: {
+    base: "sui-mockup-browser w-full border border-gray-200 bg-white text-gray-900 dark:border-gray-700 dark:bg-gray-800 dark:text-white",
+    toolbar: "sui-mockup-browser-toolbar",
+    url: "sui-mockup-browser-url",
+    content: "grid h-80 place-content-center border-t border-gray-200 text-gray-900 dark:border-gray-700 dark:text-white"
+  }
+});
+
+const codeMockup = tv({
+  slots: {
+    base: "sui-mockup-code w-full",
+    line: "px-4"
+  },
+  variants: {
+    color: {
+      default: { base: "bg-gray-900 text-gray-100" },
+      primary: { base: "bg-primary-700 text-white" }
+    }
+  },
+  defaultVariants: {
+    color: "default"
+  }
+});
+
+const codeMockupLine = tv({
+  base: "px-4",
+  variants: {
+    tone: {
+      default: "",
+      warning: "text-amber-300",
+      success: "text-green-400",
+      error: "bg-amber-400 text-gray-900"
+    }
+  },
+  defaultVariants: {
+    tone: "default"
+  }
+});
+
+const windowMockup = tv({
+  slots: {
+    base: "sui-mockup-window w-full border border-gray-200 bg-white text-gray-900 dark:border-gray-700 dark:bg-gray-800 dark:text-white",
+    content: "grid h-80 place-content-center border-t border-gray-200 text-gray-900 dark:border-gray-700 dark:text-white"
+  }
+});
+
+export { android, defaultMockup, desktop, ios, laptop, smartwatch, tablet, browserMockup, codeMockup, codeMockupLine, windowMockup };

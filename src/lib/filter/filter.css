@@ -1,0 +1,70 @@
+/* Filter chip group: hide reset until a choice is selected; collapse unselected radios. */
+.sui-filter {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.sui-filter > * + * {
+	margin-inline-start: 0.25rem;
+}
+
+.sui-filter-item,
+.sui-filter-reset {
+	overflow: hidden;
+	scale: 1;
+}
+
+.sui-filter .sui-filter-item:has(:checked),
+.sui-filter .sui-filter-item:has(:checked):hover {
+	border-color: #111827;
+	background-color: #111827;
+	color: #fff;
+}
+
+:is(.dark .sui-filter .sui-filter-item:has(:checked)),
+:is(.dark .sui-filter .sui-filter-item:has(:checked):hover) {
+	border-color: #f3f4f6;
+	background-color: #f3f4f6;
+	color: #111827;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.sui-filter-item,
+	.sui-filter-reset {
+		transition:
+			visibility 0.1s allow-discrete,
+			margin 0.1s,
+			opacity 0.3s,
+			padding 0.3s,
+			border-width 0.1s,
+			width 0.3s,
+			min-width 0.3s,
+			scale 0.3s;
+	}
+}
+
+.sui-filter:not(:has(:checked:not(.sui-filter-reset-input)))
+	.sui-filter-reset:not(:focus-visible, :focus-within) {
+	visibility: hidden;
+	margin: 0;
+	width: 0;
+	min-width: 0;
+	padding-inline: 0;
+	opacity: 0;
+	scale: 0;
+	border-width: 0;
+}
+
+.sui-filter:not(:has(:focus-visible)):has(:checked:not(.sui-filter-reset-input, [type='checkbox']))
+	.sui-filter-item:not(:has(:checked)) {
+	visibility: hidden;
+	margin: 0;
+	width: 0;
+	min-width: 0;
+	padding-inline: 0;
+	opacity: 0;
+	scale: 0;
+	border-width: 0;
+	pointer-events: none;
+}

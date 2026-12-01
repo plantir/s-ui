@@ -85,6 +85,10 @@ import type { DatepickerVariants, datepicker } from './datepicker/theme.js';
 import type {
 	android,
 	AndroidVariants,
+	browserMockup,
+	BrowserMockupVariants,
+	codeMockup,
+	CodeMockupVariants,
 	defaultMockup,
 	DefaultMockupVariants,
 	desktop,
@@ -96,7 +100,9 @@ import type {
 	smartwatch,
 	SmartwatchVariants,
 	tablet,
-	TabletVariants
+	TabletVariants,
+	windowMockup,
+	WindowMockupVariants
 } from './device-mockups/theme.js';
 import type {
 	drawer,
@@ -259,6 +265,14 @@ import type { ChatVariants, ChatBubbleVariants } from './chat/theme.js';
 import type { OtpVariants, otp } from './otp/theme.js';
 import type { DiffVariants, diff } from './diff/theme.js';
 import type { CountdownVariants, countdown } from './countdown/theme.js';
+import type { FilterVariants, filter } from './filter/theme.js';
+import type { HeroContentVariants, HeroVariants, hero } from './hero/theme.js';
+import type { MaskVariants } from './mask/theme.js';
+import type { MenuItemVariants, MenuVariants, menuDetails, menuItem } from './menu/theme.js';
+import type { StackVariants } from './stack/theme.js';
+import type { StatValueVariants, StatsVariants } from './stat/theme.js';
+import type { SwapVariants, swap } from './swap/theme.js';
+import type { TextRotateVariants, textRotate } from './text-rotate/theme.js';
 import type { Hover3dVariants, hover3d } from './hover-3d/theme.js';
 import type { HoverGalleryVariants, hoverGallery } from './hover-gallery/theme.js';
 export declare const xs = 'xs';
@@ -2787,4 +2801,179 @@ export interface HoverGalleryProps
 	/** Shows a bar per image while hovering. */
 	indicators?: boolean;
 	classes?: Classes<typeof hoverGallery>;
+}
+
+// filter
+export interface FilterItemType {
+	value: string;
+	label: string;
+	disabled?: boolean;
+}
+
+export interface FilterContextType {
+	name: string;
+	multiple: boolean;
+	isSelected: (value: string) => boolean;
+	select: (value: string, checked: boolean) => void;
+}
+
+export interface FilterProps extends FilterVariants, Omit<HTMLAttributes<HTMLElement>, 'children'> {
+	children?: Snippet;
+	items?: FilterItemType[];
+	value?: string | string[] | null;
+	name?: string;
+	multiple?: boolean;
+	/** `true` uses a form reset button. `'radio'` uses a reset radio. `false` hides reset. */
+	reset?: boolean | 'radio';
+	resetLabel?: string;
+	/** Accessible name for the group. */
+	label?: string;
+	classes?: Classes<typeof filter>;
+}
+
+export interface FilterItemProps extends Omit<
+	HTMLInputAttributes,
+	'value' | 'size' | 'children' | 'type'
+> {
+	children?: Snippet;
+	value: string;
+	label?: string;
+}
+
+// hero
+export interface HeroProps extends HeroVariants, Omit<HTMLAttributes<HTMLElement>, 'children'> {
+	children?: Snippet;
+	overlay?: boolean;
+	/** Background image URL. */
+	background?: string;
+	classes?: Classes<typeof hero>;
+}
+
+export interface HeroContentProps extends HeroContentVariants, HTMLAttributes<HTMLDivElement> {
+	children?: Snippet;
+}
+
+export type HeroOverlayProps = HTMLAttributes<HTMLDivElement>;
+
+// mask
+export interface MaskProps
+	extends MaskVariants, Omit<HTMLAttributes<HTMLElement>, 'children' | 'color'> {
+	children?: Snippet;
+	src?: string;
+	alt?: string;
+}
+
+// menu — named MenuListProps because MenuProps is the navbar hamburger icon
+export interface MenuContextType {
+	size: NonNullable<MenuVariants['size']>;
+	direction: NonNullable<MenuVariants['direction']>;
+}
+
+export interface MenuListProps
+	extends MenuVariants, Omit<HTMLAttributes<HTMLUListElement>, 'children'> {
+	children?: Snippet;
+	label?: string;
+}
+
+export interface MenuItemProps
+	extends MenuItemVariants, Omit<HTMLAttributes<HTMLElement>, 'children'> {
+	children?: Snippet;
+	href?: string;
+	active?: boolean;
+	disabled?: boolean;
+	classes?: Classes<typeof menuItem>;
+}
+
+export interface MenuTitleProps extends Omit<HTMLLiAttributes, 'children'> {
+	children?: Snippet;
+}
+
+export interface MenuDetailsProps extends Omit<HTMLLiAttributes, 'children'> {
+	children?: Snippet;
+	label: string;
+	open?: boolean;
+	dropdown?: boolean;
+	backLabel?: string;
+	classes?: Classes<typeof menuDetails>;
+}
+
+// stack
+export interface StackProps
+	extends StackVariants, Omit<HTMLAttributes<HTMLDivElement>, 'children'> {
+	children?: Snippet;
+}
+
+// stat
+export interface StatsProps
+	extends StatsVariants, Omit<HTMLAttributes<HTMLDivElement>, 'children'> {
+	children?: Snippet;
+}
+
+export interface StatProps extends Omit<HTMLAttributes<HTMLDivElement>, 'children'> {
+	children?: Snippet;
+	center?: boolean;
+}
+
+export interface StatPartProps extends Omit<HTMLAttributes<HTMLDivElement>, 'children'> {
+	children?: Snippet;
+}
+
+export interface StatValueProps
+	extends StatValueVariants, Omit<HTMLAttributes<HTMLDivElement>, 'color' | 'children'> {
+	children?: Snippet;
+}
+
+// swap
+export interface SwapProps extends SwapVariants, Omit<HTMLAttributes<HTMLElement>, 'children'> {
+	on: Snippet;
+	off: Snippet;
+	indeterminate?: Snippet;
+	checked?: boolean;
+	/** Class-based activation without a checkbox. */
+	active?: boolean;
+	label?: string;
+	classes?: Classes<typeof swap>;
+}
+
+// text rotate
+export interface TextRotateProps
+	extends TextRotateVariants, Omit<HTMLAttributes<HTMLSpanElement>, 'children'> {
+	items: string[];
+	item?: Snippet<[string, number]>;
+	/** Loop duration in seconds. Default is 10. */
+	duration?: number;
+	classes?: Classes<typeof textRotate>;
+}
+
+// mockups
+export interface BrowserMockupProps
+	extends BrowserMockupVariants, Omit<HTMLAttributes<HTMLDivElement>, 'children'> {
+	children?: Snippet;
+	url?: string;
+	classes?: Classes<typeof browserMockup>;
+}
+
+export interface CodeMockupLineData {
+	text: string;
+	prefix?: string;
+	tone?: 'default' | 'warning' | 'success' | 'error';
+}
+
+export interface CodeMockupProps
+	extends CodeMockupVariants, Omit<HTMLAttributes<HTMLDivElement>, 'children' | 'color'> {
+	children?: Snippet;
+	lines?: CodeMockupLineData[];
+	classes?: Classes<typeof codeMockup>;
+}
+
+export interface CodeMockupLineProps extends Omit<HTMLAttributes<HTMLPreElement>, 'children'> {
+	children?: Snippet;
+	prefix?: string;
+	tone?: 'default' | 'warning' | 'success' | 'error';
+}
+
+export interface WindowMockupProps
+	extends WindowMockupVariants, Omit<HTMLAttributes<HTMLDivElement>, 'children'> {
+	children?: Snippet;
+	classes?: Classes<typeof windowMockup>;
 }
