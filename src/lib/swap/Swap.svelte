@@ -1,6 +1,5 @@
 <script lang="ts">
 	import clsx from 'clsx';
-	import './swap.css';
 	import { swap } from './theme.js';
 	import type { SwapProps } from '../types.js';
 	import { getTheme } from '$lib/theme/themeUtils';

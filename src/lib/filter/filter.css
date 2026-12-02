@@ -1,34 +1,5 @@
-/* Filter chip group: hide reset until a choice is selected; collapse unselected radios. */
-.sui-filter {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-}
-
-.sui-filter > * + * {
-	margin-inline-start: 0.25rem;
-}
-
-.sui-filter-item,
-.sui-filter-reset {
-	overflow: hidden;
-	scale: 1;
-}
-
-.sui-filter .sui-filter-item:has(:checked),
-.sui-filter .sui-filter-item:has(:checked):hover {
-	border-color: #111827;
-	background-color: #111827;
-	color: #fff;
-}
-
-:is(.dark .sui-filter .sui-filter-item:has(:checked)),
-:is(.dark .sui-filter .sui-filter-item:has(:checked):hover) {
-	border-color: #f3f4f6;
-	background-color: #f3f4f6;
-	color: #111827;
-}
-
+/* Hide reset until a choice is selected, and collapse unselected radios.
+   Uses :has() plus `allow-discrete` — Tailwind cannot express that transition keyword. */
 @media (prefers-reduced-motion: no-preference) {
 	.sui-filter-item,
 	.sui-filter-reset {

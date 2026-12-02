@@ -1,6 +1,5 @@
 <script lang="ts">
 	import clsx from 'clsx';
-	import './hero.css';
 	import { hero } from './theme.js';
 	import HeroOverlay from './HeroOverlay.svelte';
 	import type { HeroProps } from '../types.js';

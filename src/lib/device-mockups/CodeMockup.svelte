@@ -1,6 +1,5 @@
 <script lang="ts">
 	import clsx from 'clsx';
-	import './mockup.css';
 	import { codeMockup } from './theme.js';
 	import CodeMockupLine from './CodeMockupLine.svelte';
 	import type { CodeMockupProps } from '../types.js';

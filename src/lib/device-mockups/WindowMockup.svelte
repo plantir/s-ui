@@ -1,6 +1,5 @@
 <script lang="ts">
 	import clsx from 'clsx';
-	import './mockup.css';
 	import { windowMockup } from './theme.js';
 	import type { WindowMockupProps } from '../types.js';
 	import { getTheme } from '$lib/theme/themeUtils';

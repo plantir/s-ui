@@ -1,6 +1,5 @@
 <script lang="ts">
 	import clsx from 'clsx';
-	import './stack.css';
 	import { stack } from './theme.js';
 	import type { StackProps } from '../types.js';
 	import { getTheme } from '$lib/theme/themeUtils';

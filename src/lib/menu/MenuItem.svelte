@@ -3,12 +3,14 @@
 	import { menuItem } from './theme.js';
 	import type { MenuItemProps } from '../types.js';
 	import { getTheme } from '$lib/theme/themeUtils';
+	import { getMenuContext } from '$lib/context';
 
 	let {
 		children,
 		href,
 		active = false,
 		disabled = false,
+		size,
 		class: className,
 		classes,
 		onclick,
@@ -16,15 +18,19 @@
 	}: MenuItemProps = $props();
 
 	const theme = $derived(getTheme('menuItem'));
-	const styles = $derived(menuItem({ active, disabled }));
+	const ctx = getMenuContext();
+	const styles = $derived(menuItem({ active, disabled, size: size ?? ctx?.size ?? 'md' }));
 	const controlCls = $derived(
 		styles.control({ class: clsx(theme?.control, classes?.control, className) })
 	);
+	const isSeparator = $derived(!children && !href);
 </script>
 
 <li
-	class={styles.base({ class: clsx(theme?.base) })}
-	role={children || href ? undefined : 'separator'}
+	class={isSeparator
+		? styles.separator({ class: clsx(theme?.separator) })
+		: styles.base({ class: clsx(theme?.base) })}
+	role={isSeparator ? 'separator' : undefined}
 >
 	{#if children || href}
 		{#if href && !disabled}

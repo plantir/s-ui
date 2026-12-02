@@ -2867,6 +2867,7 @@ export interface MaskProps
 export interface MenuContextType {
 	size: NonNullable<MenuVariants['size']>;
 	direction: NonNullable<MenuVariants['direction']>;
+	paged: boolean;
 }
 
 export interface MenuListProps

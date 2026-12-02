@@ -1,6 +1,5 @@
 <script lang="ts">
 	import clsx from 'clsx';
-	import './stat.css';
 	import { stats } from './theme.js';
 	import type { StatsProps } from '../types.js';
 	import { getTheme } from '$lib/theme/themeUtils';
