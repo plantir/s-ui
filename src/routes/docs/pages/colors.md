@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-title: Colors - Flowbite Svelte
-breadcrumb_title: Colors - Flowbite Svelte
+title: Colors - S-UI
+breadcrumb_title: Colors - S-UI
 component_title: Colors
 dir: Pages
-description: Customize your project and the color of the components from Flowbite Svelte by editing the layout.css file
+description: Customize your project and the color of the components from S-UI by editing the layout.css file
 ---
 
 <script lang="ts">

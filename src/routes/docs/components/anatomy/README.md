@@ -1,6 +1,6 @@
 # Component Anatomy
 
-This directory contains visual diagrams showing the anatomy of Flowbite Svelte components.
+This directory contains visual diagrams showing the anatomy of S-UI components.
 
 ## Purpose
 

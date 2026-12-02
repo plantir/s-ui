@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-breadcrumb_title: Quickstart - Flowbite Svelte
-title: Quickstart - Flowbite Svelte
+breadcrumb_title: Quickstart - S-UI
+title: Quickstart - S-UI
 component_title: Quickstart
 dir: Pages
-description: Learn how to get started with the free and open-source Flowbite Svelte UI component library based on the utility classes from Tailwind CSS
+description: Learn how to get started with the free and open-source S-UI UI component library based on the utility classes from Tailwind CSS
 ---
 
 <script lang="ts">
@@ -14,7 +14,7 @@ description: Learn how to get started with the free and open-source Flowbite Sve
 
 ## Getting started
 
-Learn how to get started with Flowbite Svelte by following the quickstart guide and start leveraging the interactive Svelte components coupled with Flowbite and Tailwind CSS.
+Learn how to get started with S-UI by following the quickstart guide and start leveraging the interactive Svelte components coupled with Flowbite and Tailwind CSS.
 
 ### Using SvelteKit
 
@@ -52,7 +52,7 @@ Run a local development server by running:
 pnpm dev
 ```
 
-### Install Flowbite Svelte
+### Install S-UI
 
 Run the following command to install all Flowbite dependencies and libraries:
 
@@ -103,7 +103,7 @@ The location of your main CSS file determines the correct path for `@source` dir
 
 For non-SvelteKit projects (Vite, Svelte standalone, etc.), adjust the path based on your CSS file location relative to `node_modules`.
 
-Now you should be able to work with the Flowbite Svelte library and import components such as the navbar, dropdown, modal, and more.
+Now you should be able to work with the S-UI library and import components such as the navbar, dropdown, modal, and more.
 
 <div class="h-8" ></div>
 

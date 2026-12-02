@@ -1,23 +1,23 @@
 ---
 layout: componentLayout
-breadcrumb_title: Svelte UI Components - Flowbite Svelte
-title: Flowbite Svelte - UI Component Library
+breadcrumb_title: Svelte UI Components - S-UI
+title: S-UI - UI Component Library
 component_title: Introduction
 dir: Pages
-description: Learn more about the free and open-source Flowbite Svelte UI components and start building modern web applications using native Svelte components based on Tailwind CSS
+description: Learn more about the free and open-source S-UI UI components and start building modern web applications using native Svelte components based on Tailwind CSS
 ---
 
 <script lang="ts">
   import { LlmLink } from '../../utils'
 </script>
 
-[Flowbite Svelte](https://github.com/themesberg/s-ui) is a free and open-source UI component library based on the core Flowbite components and built with native Svelte components and interactivity handling.
+[S-UI](https://github.com/themesberg/s-ui) is a free and open-source UI component library based on the core Flowbite components and built with native Svelte components and interactivity handling.
 
 This library features hundreds of interactive elements such as navbars, dropdowns, modals, and sidebars all handled by Svelte and based on the utility classes from Tailwind CSS.
 
 ## Getting started
 
-Learn how to get started with Flowbite Svelte by following the quickstart guide and start leveraging the interactive Svelte components coupled with Flowbite and Tailwind CSS.
+Learn how to get started with S-UI by following the quickstart guide and start leveraging the interactive Svelte components coupled with Flowbite and Tailwind CSS.
 
 ### Using SvelteKit
 
@@ -55,7 +55,7 @@ Run a local development server by running:
 pnpm dev
 ```
 
-### Install Flowbite Svelte
+### Install S-UI
 
 Run the following command to install all Flowbite dependencies and libraries:
 
@@ -113,7 +113,7 @@ Read [ThemeSelector](/docs/pages/theme-selector) for more details about theme.
 
 For non-SvelteKit projects (Vite, Svelte standalone, etc.), adjust the path based on your CSS file location relative to `node_modules`.
 
-Now you should be able to work with the Flowbite Svelte library and import components such as the navbar, dropdown, modal, and more.
+Now you should be able to work with the S-UI library and import components such as the navbar, dropdown, modal, and more.
 
 ## Svelte
 
@@ -121,7 +121,7 @@ Svelte is a modern and growing front-end compiler. Developers build boilerplate-
 
 ## Tailwind CSS
 
-Flowbite Svelte leverages the utility classes from the popular [Tailwind CSS](https://tailwindcss.com) framework allowing greater customization capabilities directly from a component level in Svelte.
+S-UI leverages the utility classes from the popular [Tailwind CSS](https://tailwindcss.com) framework allowing greater customization capabilities directly from a component level in Svelte.
 
 ## Flowbite Ecosystem
 
@@ -131,15 +131,15 @@ Check out the main [GitHub repository](https://github.com/themesberg/flowbite) t
 
 ## UI Components
 
-Flowbite Svelte has a rich collection of commonly used components coded with Svelte that leverage the utility classes from Tailwind CSS and you can check out the full list of components by navigating through the components section in the sidebar on the left side of the page.
+S-UI has a rich collection of commonly used components coded with Svelte that leverage the utility classes from Tailwind CSS and you can check out the full list of components by navigating through the components section in the sidebar on the left side of the page.
 
 ## Contributing
 
-Flowbite Svelte is a free and open-source UI component library built with Svelte native components and based on the Flowbite ecosystem and contributions are more than welcome.
+S-UI is a free and open-source UI component library built with Svelte native components and based on the Flowbite ecosystem and contributions are more than welcome.
 
 ## License
 
-Flowbite Svelte is a free and open-source UI component library licensed under the [MIT License](https://github.com/themesberg/s-ui/blob/main/LICENSE).
+S-UI is a free and open-source UI component library licensed under the [MIT License](https://github.com/themesberg/s-ui/blob/main/LICENSE).
 
 ## LLM Link
 

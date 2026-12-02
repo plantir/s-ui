@@ -61,10 +61,10 @@
 		classes={{ content: 'py-0' }}
 	>
 		<NavBrand href="/" class="pl-8 lg:pl-0">
-			<img src={logo} class="me-3 h-8" alt="Flowbite Svelte Logo" />
+			<img src={logo} class="me-3 h-8" alt="S-UI Logo" />
 			<span
 				class="hidden self-center text-2xl font-semibold whitespace-nowrap text-gray-900 lg:block dark:text-white"
-				>Flowbite Svelte</span
+				>S-UI</span
 			>
 		</NavBrand>
 

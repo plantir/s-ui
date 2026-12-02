@@ -41,12 +41,12 @@
 				<FooterBrand
 					href="https://s-ui.com"
 					src={logo}
-					alt="Flowbite Svelte Logo"
-					name="Flowbite Svelte"
+					alt="S-UI Logo"
+					name="S-UI"
 					class="text-gray-900 dark:text-white"
 				/>
 				<p class="mt-4 mb-3 max-w-sm text-gray-600 dark:text-gray-400">
-					Flowbite Svelte is an open-source UI component library built with Svelte components and
+					S-UI is an open-source UI component library built with Svelte components and
 					Tailwind CSS that can help you build websites faster.
 				</p>
 				<p class="mb-3 max-w-sm text-gray-600 dark:text-gray-400">

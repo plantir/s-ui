@@ -21,7 +21,7 @@
 		activeUrl = page.url.pathname;
 	});
 	const site = {
-		name: 'Flowbite Svelte',
+		name: 'S-UI',
 		href: '/',
 		img: '/images/s-ui-icon-logo.svg'
 	};

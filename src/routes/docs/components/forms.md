@@ -42,7 +42,7 @@ Use the helper prop to add your helper text. You can use HTML in the helper text
 
 ## Input element with icon
 
-With the Input component, you can add <A href="https://flowbite-svelte-icons.codewithshin.com/">Flowbite Svelte Icons</A> or <A href="https://svelte-svg-icons.codewithshin.com/" >other icon sets</A>.
+With the Input component, you can add  <A href="https://svelte-svg-icons.codewithshin.com/" > icon sets</A>.
 
 ```svelte example
 {#include Icon.svelte}
