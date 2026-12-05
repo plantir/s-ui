@@ -19,6 +19,6 @@
 		{#snippet icon()}
 			<ChevronDoubleRightOutline class="mx-2 h-5 w-5" />
 		{/snippet}
-		Flowbite Svelte
+		S-UI
 	</BreadcrumbItem>
 </Breadcrumb>

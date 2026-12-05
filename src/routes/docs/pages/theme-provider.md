@@ -1,7 +1,7 @@
 ---
 layout: componentLayout
-breadcrumb_title: ThemeProvider - Flowbite Svelte
-title: ThemeProvider - Flowbite Svelte
+breadcrumb_title: ThemeProvider - S-UI
+title: ThemeProvider - S-UI
 component_title: ThemeProvider
 dir: Pages
 description: The ThemeProvider component allows you to customize the styling of s-ui components by providing theme configurations through Svelte's context system. This enables consistent theming across your application and easy customization of component appearances.

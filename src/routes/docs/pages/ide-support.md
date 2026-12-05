@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-breadcrumb_title: IDE Support - Flowbite Svelte
-title: IDE Support - Flowbite Svelte
+breadcrumb_title: IDE Support - S-UI
+title: IDE Support - S-UI
 component_title: IDE Support
 dir: Pages
-description: The Flowbite Svelte components support component documentation.
+description: The S-UI components support component documentation.
 ---
 
 <script lang="ts">

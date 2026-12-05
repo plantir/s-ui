@@ -41,7 +41,7 @@
 		/>
 		<SidebarGroup>
 			<SidebarBrand>
-				<img src="/images/s-ui-icon-logo.svg" alt="Flowbite Svelte" class="h-6 w-6" />
+				<img src="/images/s-ui-icon-logo.svg" alt="S-UI" class="h-6 w-6" />
 				<span class="ml-2 self-center text-xl font-semibold whitespace-nowrap dark:text-white"
 					>Svelte 5 UI Lib</span
 				>

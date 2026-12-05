@@ -44,7 +44,7 @@ Use this example of a default timepicker component to allow the user to select a
 
 ## Timepicker with icon
 
-This example can be used to select a time via an input field where you can add an icon to the input group. You can use a Flowbite Svelte icon component or any other icon component.
+This example can be used to select a time via an input field where you can add an icon to the input group. You can use a S-UI icon component or any other icon component.
 
 ```svelte example
 {#include Icon.svelte}

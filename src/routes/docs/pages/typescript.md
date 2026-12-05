@@ -1,7 +1,7 @@
 ---
 layout: componentLayout
 breadcrumb_title: Typescript
-title: TypeScript Types - Flowbite Svelte
+title: TypeScript Types - S-UI
 dir: Pages
 component_title: Typescript
 description: Learn more about the value types and class interfaces that you can use and extend with Flowbite coupled with Svelte by leveraging the features of TypeScript
@@ -25,7 +25,7 @@ description: Learn more about the value types and class interfaces that you can 
 
 ## Typescript types
 
-Enhance the reliability and scalability of your user interface code by leveraging data types. The following excerpt shows you the full list of TypeScript types and interfaces that are being used with the Flowbite Svelte library.
+Enhance the reliability and scalability of your user interface code by leveraging data types. The following excerpt shows you the full list of TypeScript types and interfaces that are being used with the S-UI library.
 
 <HighlightCompo language={tsLang} code={examples["../../../lib/types.ts"] as string} class="max-w-7xl bg-white" />
 

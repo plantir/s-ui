@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-breadcrumb_title: ThemeSelector - Flowbite Svelte
-title: ThemeSelector - Flowbite Svelte
+breadcrumb_title: ThemeSelector - S-UI
+title: ThemeSelector - S-UI
 component_title: ThemeSelector
 dir: Pages
-description: An interactive dropdown component that lets users switch between different visual themes in your Flowbite Svelte application. Includes five pre-configured themes with unique fonts and color palettes.
+description: An interactive dropdown component that lets users switch between different visual themes in your S-UI application. Includes five pre-configured themes with unique fonts and color palettes.
 ---
 
 <script lang="ts">
@@ -270,7 +270,7 @@ Requires modern browsers with localStorage and ES6+ support:
 ## Related Components
 
 - <A href="/docs/components/darkmode">DarkMode</A> - Toggle between light and dark mode
-- <A href="/docs/pages/customization">Customization</A> - Learn about customizing Flowbite Svelte
+- <A href="/docs/pages/customization">Customization</A> - Learn about customizing S-UI
 
 ## LLM Link
 

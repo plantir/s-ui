@@ -1,7 +1,7 @@
 ---
 layout: componentLayout
-breadcrumb_title: Customization- Flowbite Svelte
-title: Customization - Flowbite Svelte
+breadcrumb_title: Customization- S-UI
+title: Customization - S-UI
 component_title: Customization
 dir: Pages
 description: Learn how you can overwrite the default style with you own CSS

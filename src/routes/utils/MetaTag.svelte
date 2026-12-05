@@ -6,7 +6,7 @@
 		description = '',
 		title = '',
 		dir = '',
-		pkg = 'Flowbite Svelte'
+		pkg = 'S-UI'
 	} = $props();
 
 	// title = title.replaceAll(' ', '-');
@@ -42,7 +42,7 @@
 				alt: `${title}`
 			}
 		],
-		siteName: 'Flowbite Svelte'
+		siteName: 'S-UI'
 	}}
 	twitter={{
 		creator: '@shinokada',

@@ -1,7 +1,7 @@
 ---
 layout: componentLayout
-title: FAQ and Tips - Flowbite Svelte
-breadcrumb_title: FAQ and Tips - Flowbite Svelte
+title: FAQ and Tips - S-UI
+breadcrumb_title: FAQ and Tips - S-UI
 component_title: FAQ and Tips
 dir: Pages
 description: Tips for your apps.

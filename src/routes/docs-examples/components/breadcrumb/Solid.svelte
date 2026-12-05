@@ -5,5 +5,5 @@
 <Breadcrumb aria-label="Solid background breadcrumb example" solid>
 	<BreadcrumbItem href="/" home>Home</BreadcrumbItem>
 	<BreadcrumbItem href="/">Projects</BreadcrumbItem>
-	<BreadcrumbItem>Flowbite Svelte</BreadcrumbItem>
+	<BreadcrumbItem>S-UI</BreadcrumbItem>
 </Breadcrumb>

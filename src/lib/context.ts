@@ -18,7 +18,9 @@ import type {
 	TableContextType,
 	TabsContextType,
 	SpeedCtxType,
-	ChatContextType
+	ChatContextType,
+	FilterContextType,
+	MenuContextType
 } from './types';
 import type { ThemeConfig } from './theme';
 
@@ -124,3 +126,11 @@ export { getSpeedDialContext, setSpeedDialContext };
 // Chat
 const [getChatContext, setChatContext] = createSafeContext<ChatContextType>();
 export { getChatContext, setChatContext };
+
+// Filter
+const [getFilterContext, setFilterContext] = createSafeContext<FilterContextType>();
+export { getFilterContext, setFilterContext };
+
+// Menu
+const [getMenuContext, setMenuContext] = createSafeContext<MenuContextType>();
+export { getMenuContext, setMenuContext };

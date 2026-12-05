@@ -24,7 +24,13 @@ You can choose from multiple examples of mockups including phone, tablet, laptop
 
 ```svelte example hideOutput
 <script lang="ts">
-  import { DeviceMockup } from "$lib/index";
+	import {
+		DeviceMockup,
+		BrowserMockup,
+		CodeMockup,
+		CodeMockupLine,
+		WindowMockup
+	} from '$lib/index';
 </script>
 ```
 
@@ -84,6 +90,66 @@ This component can be used to showcase applications built for smartwatches.
 {#include Smartwatch.svelte}
 ```
 
+## Browser mockup
+
+```svelte example
+{#include Browser.svelte}
+```
+
+## Browser mockup with background
+
+```svelte example
+{#include BrowserColor.svelte}
+```
+
+## Code mockup
+
+```svelte example
+{#include Code.svelte}
+```
+
+## Multi line code mockup
+
+```svelte example
+{#include CodeMulti.svelte}
+```
+
+## Highlighted line
+
+```svelte example
+{#include CodeHighlight.svelte}
+```
+
+## Long line will scroll
+
+```svelte example
+{#include CodeScroll.svelte}
+```
+
+## Code mockup without prefix
+
+```svelte example
+{#include CodeNoPrefix.svelte}
+```
+
+## Code mockup with color
+
+```svelte example
+{#include CodeColor.svelte}
+```
+
+## Window mockup
+
+```svelte example
+{#include Window.svelte}
+```
+
+## Window mockup with background
+
+```svelte example
+{#include WindowColor.svelte}
+```
+
 ## Component data
 
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
@@ -93,6 +159,7 @@ The component has the following props, type, and default values. See [types page
 ## References
 
 - [Flowbite Device Mockup](https://flowbite.com/docs/components/device-mockups/)
+- [daisyUI Mockup](https://daisyui.com/components/mockup/)
 
 ## GitHub Links
 

@@ -13,7 +13,7 @@
   import Paging from "../../utils/Paging.svelte";
   import SectionHeader from "../../blocks/utils/SectionHeader.svelte";
 
-  let { title, breadcrumb_title, component_title = "", dir, description, layout = "", category, children, pkg = "Flowbite Svelte" } = $props();
+  let { title, breadcrumb_title, component_title = "", dir, description, layout = "", category, children, pkg = "S-UI" } = $props();
 
   // calm down `unused export property` warning - use them in $effect
   $effect(() => {

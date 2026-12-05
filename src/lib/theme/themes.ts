@@ -7,6 +7,14 @@ export { chat, chatImage, chatHeader, chatFooter, chatBubble } from '../chat';
 export { otp } from '../otp';
 export { diff } from '../diff';
 export { countdown } from '../countdown';
+export { filter } from '../filter';
+export { hero, heroContent } from '../hero';
+export { mask } from '../mask';
+export { menu, menuItem, menuTitle, menuDetails } from '../menu';
+export { stack } from '../stack';
+export { stats, stat, statValue } from '../stat';
+export { swap } from '../swap';
+export { textRotate } from '../text-rotate';
 export { hover3d } from '../hover-3d';
 export { hoverGallery } from '../hover-gallery';
 export { indicator } from '../indicator';
@@ -46,7 +54,11 @@ export {
 	ios,
 	laptop,
 	smartwatch,
-	tablet
+	tablet,
+	browserMockup,
+	codeMockup,
+	codeMockupLine,
+	windowMockup
 } from '../device-mockups';
 export { drawer, drawerhead, drawerhandle } from '../drawer';
 export {

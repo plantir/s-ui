@@ -442,7 +442,7 @@
 		<Breadcrumb aria-label="Solid background breadcrumb example" solid>
 			<BreadcrumbItem href="/" home>Home</BreadcrumbItem>
 			<BreadcrumbItem href="/">Projects</BreadcrumbItem>
-			<BreadcrumbItem>Flowbite Svelte</BreadcrumbItem>
+			<BreadcrumbItem>S-UI Library</BreadcrumbItem>
 		</Breadcrumb>
 
 		<h1>button group</h1>

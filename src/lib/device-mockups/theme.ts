@@ -95,4 +95,55 @@ const tablet = tv({
   }
 });
 
-export { android, defaultMockup, desktop, ios, laptop, smartwatch, tablet };
+export type BrowserMockupVariants = VariantProps<typeof browserMockup>;
+export type CodeMockupVariants = VariantProps<typeof codeMockup>;
+export type WindowMockupVariants = VariantProps<typeof windowMockup>;
+
+const browserMockup = tv({
+  slots: {
+    base: "relative w-full overflow-hidden overflow-x-auto rounded-2xl border border-gray-200 bg-white text-gray-900 dark:border-gray-700 dark:bg-gray-800 dark:text-white",
+    toolbar: "my-3 inline-flex w-full items-center pe-[1.4em] rtl:flex-row-reverse before:me-[4.8rem] before:inline-block before:aspect-square before:h-3 before:rounded-full before:opacity-55 before:shadow-[1.4em_0,2.8em_0,4.2em_0] before:content-['']",
+    url: "sui-mockup-browser-url mx-auto flex h-full items-center gap-2 overflow-hidden rounded-lg bg-gray-100 px-3 py-1 text-xs text-ellipsis whitespace-nowrap text-gray-900 [direction:ltr] dark:bg-gray-700 dark:text-gray-50",
+    content: "grid h-80 place-content-center border-t border-gray-200 text-gray-900 dark:border-gray-700 dark:text-white"
+  }
+});
+
+const codeMockup = tv({
+  slots: {
+    base: "relative w-full overflow-hidden overflow-x-auto rounded-2xl py-5 text-sm [direction:ltr] before:ms-5 before:mb-4 before:block before:size-3 before:rounded-full before:opacity-55 before:shadow-[1.4em_0,2.8em_0,4.2em_0] before:content-['']",
+    line: "px-4"
+  },
+  variants: {
+    color: {
+      default: { base: "bg-gray-900 text-gray-100" },
+      primary: { base: "bg-primary-700 text-white" }
+    }
+  },
+  defaultVariants: {
+    color: "default"
+  }
+});
+
+const codeMockupLine = tv({
+  base: "w-max min-w-full px-4 pe-5 before:me-[2ch] before:content-[''] data-[prefix]:before:inline-block data-[prefix]:before:w-8 data-[prefix]:before:text-end data-[prefix]:before:opacity-50 data-[prefix]:before:content-[attr(data-prefix)]",
+  variants: {
+    tone: {
+      default: "",
+      warning: "text-amber-300",
+      success: "text-green-400",
+      error: "bg-amber-400 text-gray-900"
+    }
+  },
+  defaultVariants: {
+    tone: "default"
+  }
+});
+
+const windowMockup = tv({
+  slots: {
+    base: "relative flex w-full flex-col overflow-hidden overflow-x-auto rounded-2xl border border-gray-200 bg-white pt-5 text-gray-900 before:ms-5 before:mb-4 before:block before:aspect-square before:size-3 before:shrink-0 before:self-start before:rounded-full before:opacity-55 before:shadow-[1.4em_0,2.8em_0,4.2em_0] before:content-[''] rtl:before:self-end dark:border-gray-700 dark:bg-gray-800 dark:text-white",
+    content: "grid h-80 place-content-center border-t border-gray-200 text-gray-900 dark:border-gray-700 dark:text-white"
+  }
+});
+
+export { android, defaultMockup, desktop, ios, laptop, smartwatch, tablet, browserMockup, codeMockup, codeMockupLine, windowMockup };

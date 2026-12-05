@@ -145,7 +145,7 @@ This approach is useful when:
 
 ## Breakpoints
 
-Control when accordion items are open or closed based on screen size using Flowbite Svelte's responsive utilities. This enables you to create adaptive user experiences where accordions behave differently on mobile versus desktop.
+Control when accordion items are open or closed based on screen size using S-UI's responsive utilities. This enables you to create adaptive user experiences where accordions behave differently on mobile versus desktop.
 
 For example, you might want to keep sections expanded on desktop for easy scanning, but collapse them on mobile to save space.
 
