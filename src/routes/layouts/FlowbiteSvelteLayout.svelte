@@ -12,7 +12,6 @@
 	} from '$lib/index';
 	import Tooltip from '$lib/tooltip/Tooltip.svelte';
 	import { onMount } from 'svelte';
-	import Discord from '../utils/icons/Discord.svelte';
 	import GitHub from '../utils/icons/GitHub.svelte';
 	import ToolbarLink from '../utils/ToolbarLink.svelte';
 	import AlgoliaSearch from '../utils/AlgoliaSearch.svelte';
@@ -99,13 +98,6 @@
 				href="https://github.com/themesberg/s-ui"
 			>
 				<GitHub size="md" />
-			</ToolbarLink>
-			<ToolbarLink
-				class="hidden rounded-sm p-1.5 hover:text-gray-900 xl:inline-block dark:hover:text-white"
-				name="Join community on Discord"
-				href="https://discord.gg/4eeurUVvTy"
-			>
-				<Discord />
 			</ToolbarLink>
 			<DarkMode
 				size="md"
