@@ -165,15 +165,3 @@ Custom transitions can create distinctive experiences.
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Carousel](https://flowbite.com/docs/components/carousel/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

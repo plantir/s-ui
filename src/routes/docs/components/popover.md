@@ -135,14 +135,3 @@ The component inherits the following props, type, and default values from `Frame
 
 <CompoAttributesViewer {dirName}/>
 
-## References
-
-- [Flowbite Popover](https://flowbite.com/docs/components/popover/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

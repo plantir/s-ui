@@ -120,15 +120,3 @@ Handle dismissal interactions with the `onclick` event to track dismissals, save
 ## Component data
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Alerts](https://flowbite.com/docs/components/alerts/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

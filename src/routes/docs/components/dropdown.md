@@ -251,15 +251,3 @@ Use `onclose` to run a callback when the dropdown closes. For more control over 
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Dropdown](https://flowbite.com/docs/components/dropdown/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

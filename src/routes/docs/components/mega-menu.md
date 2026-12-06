@@ -81,14 +81,3 @@ The component has the following props, type, and default values. See [types page
 
 <CompoAttributesViewer {dirName}/>
 
-## References
-
-- [Flowbite Mega Menu](https://flowbite.com/docs/components/list-group/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

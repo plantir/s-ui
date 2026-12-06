@@ -87,15 +87,3 @@ Use these examples to position the indicator component anywhere relative to the 
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Indicators](https://flowbite.com/docs/components/indicators/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

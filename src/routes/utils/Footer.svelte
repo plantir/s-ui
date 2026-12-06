@@ -14,18 +14,14 @@
 
 	const footer_links = {
 		Resources: {
-			GitHub: 'https://github.com/themesberg/s-ui',
-			Flowbite: 'https://flowbite.com/',
+			GitHub: 'https://github.com/plantir/s-ui',
 			'Tailwind CSS': 'https://tailwindcss.com/',
-			'Figma Design': 'https://flowbite.com/figma/'
 		},
 		'Help and Support': {
-			'Discord Community': 'https://discord.gg/4eeurUVvTy',
-			'GitHub Discussions': 'https://github.com/themesberg/s-ui/discussions'
+			'GitHub Discussions': 'https://github.com/plantir/s-ui/discussions'
 		},
 		Legal: {
-			License: 'https://github.com/themesberg/s-ui/blob/main/LICENSE',
-			'Brand usage': 'https://flowbite.com/brand/'
+			License: 'https://github.com/plantir/s-ui/blob/main/LICENSE',
 		}
 	};
 </script>
@@ -49,7 +45,7 @@
 					S-UI is an open-source UI component library built with Svelte components and
 					Tailwind CSS that can help you build websites faster.
 				</p>
-				<p class="mb-3 max-w-sm text-gray-600 dark:text-gray-400">
+				<!-- <p class="mb-3 max-w-sm text-gray-600 dark:text-gray-400">
 					Code licensed
 					<a
 						href="https://github.com/themesberg/s-ui/blob/main/LICENSE"
@@ -61,7 +57,7 @@
 						class="text-primary-600 hover:underline">CC BY 3.0</a
 					>
 					.
-				</p>
+				</p> -->
 			</div>
 			<div
 				class="flex flex-col items-start md:flex-row {isHomePage
@@ -86,7 +82,7 @@
 		<div class="flex items-center justify-center px-4 text-center">
 			<FooterCopyright
 				href="/"
-				by="Flowbite™"
+				by="S-UI™"
 				copyrightMessage="is a registered trademark. All Rights Reserved."
 			/>
 		</div>

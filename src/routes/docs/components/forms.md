@@ -105,15 +105,3 @@ Get started with the default example of a select input component to get a single
 ```svelte example class="flex flex-col gap-2"
 {#include Toggle.svelte}
 ```
-
-## References
-
-- [Flowbite Forms](https://flowbite.com/docs/components/forms/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

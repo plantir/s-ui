@@ -170,14 +170,3 @@ The component has the following props, type, and default values. See [types page
 
 <CompoAttributesViewer {dirName} />
 
-## References
-
-- [Flowbite Datepicker (JavaScript)](https://flowbite.com/docs/plugins/Datepicker/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

@@ -186,15 +186,3 @@ This is perfect for advertisements, terms of service, or important announcements
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Modal](https://flowbite.com/docs/components/modal/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

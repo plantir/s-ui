@@ -85,15 +85,3 @@ This example can be used to denote function keys inside the KBD component.
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite KBD (Keyboard)](https://flowbite.com/docs/components/kbd/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

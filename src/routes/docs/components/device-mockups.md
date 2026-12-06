@@ -156,15 +156,3 @@ The component has the following props, type, and default values. See [types page
 
 <CompoAttributesViewer {dirName}/>
 
-## References
-
-- [Flowbite Device Mockup](https://flowbite.com/docs/components/device-mockups/)
-- [daisyUI Mockup](https://daisyui.com/components/mockup/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

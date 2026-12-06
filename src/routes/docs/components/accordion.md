@@ -225,15 +225,3 @@ The Accordion component is built with accessibility in mind:
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName} />
-
-## References
-
-- [Flowbite Accordion](https://flowbite.com/docs/components/accordion/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

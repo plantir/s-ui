@@ -1,9 +1,4 @@
 /* Filter chip group: hide reset until a choice is selected; collapse unselected radios. */
-.sui-filter {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-}
 
 .sui-filter > * + * {
 	margin-inline-start: 0.25rem;

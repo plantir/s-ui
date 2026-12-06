@@ -80,14 +80,3 @@ The component has the following props, type, and default values. See [types page
 
 <CompoAttributesViewer {dirName}/>
 
-## References
-
-- [Flowbite Breadcrumb](https://flowbite.com/docs/components/breadcrumb/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

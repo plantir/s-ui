@@ -164,15 +164,3 @@ You can add own transition by setting `transition` and `params` to `SidebarDropd
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Sidebar](https://flowbite.com/docs/components/sidebar/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

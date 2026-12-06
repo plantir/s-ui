@@ -93,15 +93,3 @@ This example shows how to get a complete control over the gallery images look an
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Gallery](https://flowbite.com/docs/components/gallery/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

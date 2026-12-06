@@ -102,15 +102,3 @@ When non-standard usage is needed you can omit the `items` props and add element
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite List Group](https://flowbite.com/docs/components/list-group/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

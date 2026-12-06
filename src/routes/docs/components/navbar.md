@@ -147,14 +147,3 @@ The component has the following props, type, and default values. See [types page
 
 <CompoAttributesViewer {dirName}/>
 
-## References
-
-- [Flowbite Navbar](https://flowbite.com/docs/components/navbar/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

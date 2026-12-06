@@ -115,15 +115,3 @@ Use this component to show the review content from a user alongside the avatar, 
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Rating](https://flowbite.com/docs/components/rating/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

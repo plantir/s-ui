@@ -121,14 +121,3 @@ The component has the following props, type, and default values. See [types page
 
 <CompoAttributesViewer {dirName}/>
 
-## References
-
-- [Flowbite Clipboard](https://flowbite.com/docs/components/clipboard/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />
