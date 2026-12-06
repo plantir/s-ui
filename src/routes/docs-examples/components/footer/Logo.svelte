@@ -5,10 +5,10 @@
 <Footer footerType="logo">
 	<div class="sm:flex sm:items-center sm:justify-between">
 		<FooterBrand
-			href="https://flowbite.com"
+			href="https://s-ui.com"
 			src="/images/s-ui-icon-logo.svg"
-			alt="Flowbite Logo"
-			name="Flowbite"
+			alt="S-UI Logo"
+			name="S-UI"
 		/>
 		<FooterLinkGroup class="mb-6 flex flex-wrap items-center text-sm text-body sm:mb-0">
 			<FooterLink href="/">About</FooterLink>
@@ -18,5 +18,5 @@
 		</FooterLinkGroup>
 	</div>
 	<hr class="my-6 border-default sm:mx-auto lg:my-8" />
-	<FooterCopyright href="/" by="Flowbite™" />
+	<FooterCopyright href="/" by="S-UI™" />
 </Footer>

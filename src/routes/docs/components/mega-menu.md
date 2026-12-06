@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Mega Menu - Flowbite
+title: Svelte Mega Menu - S-UI
 breadcrumb_title: Svelte Mega Menu
 component_title: Mega menu
 dir: Components

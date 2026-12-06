@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Stepper - Flowbite
+title: Svelte Stepper - S-UI
 breadcrumb_title: Svelte Stepper
 component_title: Stepper
 dir: Components

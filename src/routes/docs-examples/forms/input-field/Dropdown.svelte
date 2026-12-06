@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Input, ButtonGroup, Button, Dropdown, DropdownItem } from "$lib/index";
-	import { ChevronDownOutline, SearchOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline, SearchOutline } from '$icons/sui';
 </script>
 
 <ButtonGroup class="w-full">

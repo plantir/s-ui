@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { TimelineStepper, Button, P, Heading, List, Li, Span } from "$lib/index";
-	import { HomeOutline, CartOutline, DollarOutline, TruckOutline } from 'flowbite-svelte-icons';
+	import { HomeOutline, CartOutline, DollarOutline, TruckOutline } from '$icons/sui';
 
 	let current = $state(1);
 

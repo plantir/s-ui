@@ -5,7 +5,7 @@
 		ExclamationCircleSolid,
 		FireOutline,
 		CloseCircleSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <Toast color="success">

@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { Blockquote } from "$lib/index";
-	import { QuoteSolid } from 'flowbite-svelte-icons';
+	import { QuoteSolid } from '$icons/sui';
 </script>
 
 <figure class="mx-auto max-w-(--breakpoint-md) text-center">
 	<QuoteSolid class="mx-auto mb-3 h-12 w-12 text-heading" />
 	<Blockquote alignment="center" size="2xl">
-		"Flowbite is just awesome. It contains tons of predesigned components and pages starting from
+		"S-UI is just awesome. It contains tons of predesigned components and pages starting from
 		login screen to complex dashboard. Perfect choice for your next SaaS application."
 	</Blockquote>
 	<figcaption class="mt-6 flex items-center justify-center space-x-3 rtl:space-x-reverse">

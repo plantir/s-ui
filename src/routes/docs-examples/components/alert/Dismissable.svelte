@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Alert } from "$lib/index";
-	import { InfoCircleSolid, EnvelopeSolid } from 'flowbite-svelte-icons';
+	import { InfoCircleSolid, EnvelopeSolid } from '$icons/sui';
 	import { fly } from 'svelte/transition';
 </script>
 

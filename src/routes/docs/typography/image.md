@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Images - Flowbite
+title: Svelte Images - S-UI
 breadcrumb_title: Svelte Images
 component_title: Image
 dir: Typography

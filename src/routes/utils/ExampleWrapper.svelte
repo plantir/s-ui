@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Button from '$lib/buttons/Button.svelte';
 	import Tooltip from '$lib/tooltip/Tooltip.svelte';
-	import { DesktopPcOutline, MobilePhoneOutline, TabletOutline } from 'flowbite-svelte-icons';
+	import { DesktopPcOutline, MobilePhoneOutline, TabletOutline } from '$icons/sui';
 	import { mount, onMount } from 'svelte';
 	import { twJoin, twMerge } from 'tailwind-merge';
 	import ExampleDarkMode from './ExampleDarkMode.svelte';

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { FloatingLabelInput } from "$lib/index";
-	import { EnvelopeOutline } from 'flowbite-svelte-icons';
+	import { EnvelopeOutline } from '$icons/sui';
 </script>
 
 <div class="grid w-full items-end gap-6 md:grid-cols-3">

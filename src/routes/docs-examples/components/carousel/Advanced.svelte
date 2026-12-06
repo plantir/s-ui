@@ -8,7 +8,7 @@
 		CarouselIndicators,
 		Thumbnails
 	} from "$lib/index";
-	import { CaretRightOutline } from 'flowbite-svelte-icons';
+	import { CaretRightOutline } from '$icons/sui';
 	import images from './imageData/images.json';
 	let index = $state(0);
 </script>

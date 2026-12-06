@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Timeline - Flowbite
+title: Svelte Timeline - S-UI
 breadcrumb_title: Svelte Timeline
 component_title: Timeline
 dir: Components

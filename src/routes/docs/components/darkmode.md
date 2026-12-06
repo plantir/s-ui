@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-title: Svelte Dark Mode - Flowbite
+title: Svelte Dark Mode - S-UI
 breadcrumb_title: Svelte Dark mode
 component_title: Darkmode
 dir: Components
-description: Learn how to configure and build a dark mode switcher for Flowbite using Tailwind CSS and start developing with the components from the library
+description: Learn how to configure and build a dark mode switcher for S-UI using Tailwind CSS and start developing with the components from the library
 thumbnailSize: w-24
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Blockquote - Flowbite
+title: Svelte Blockquote - S-UI
 breadcrumb_title: Svelte Blockquote
 component_title: Blockquote
 dir: Typography

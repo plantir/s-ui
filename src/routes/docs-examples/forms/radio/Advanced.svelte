@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Radio } from "$lib/index";
-	import { ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ArrowRightOutline } from '$icons/sui';
 </script>
 
 <p class="mb-5 text-lg font-medium text-heading">Choose technology:</p>

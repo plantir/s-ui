@@ -2,7 +2,7 @@
 	import { Toast } from "$lib/index";
 	import { slide, scale } from 'svelte/transition';
 	import { quintOut } from 'svelte/easing';
-	import { CheckCircleSolid } from 'flowbite-svelte-icons';
+	import { CheckCircleSolid } from '$icons/sui';
 </script>
 
 <Toast transition={slide}>

@@ -29,7 +29,7 @@
 			</div>
 			<div>
 				<Label for="company" class="mb-2">Company</Label>
-				<Input type="text" id="company" placeholder="Flowbite" required />
+				<Input type="text" id="company" placeholder="S-UI" required />
 			</div>
 			<div>
 				<Label for="phone" class="mb-2">Phone number</Label>

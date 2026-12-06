@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Sidebar - Flowbite
+title: Svelte Sidebar - S-UI
 breadcrumb_title: Svelte Sidebar
 component_title: Sidebar
 dir: Components

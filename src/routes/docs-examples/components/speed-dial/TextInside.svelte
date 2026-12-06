@@ -5,7 +5,7 @@
 		PrinterSolid,
 		DownloadSolid,
 		FileCopySolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <SpeedDialTrigger class="absolute end-24 bottom-6" />

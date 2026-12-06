@@ -3,9 +3,9 @@
 	let groupTimelines = [
 		{
 			id: 'group-1',
-			name: '<span class="font-medium">Laura Romeros</span> likes <span class="font-medium">Bonnie Green\'s</span> post in <span class="font-medium"> How to start with Flowbite library</span>',
+			name: '<span class="font-medium">Laura Romeros</span> likes <span class="font-medium">Bonnie Green\'s</span> post in <span class="font-medium"> How to start with S-UI library</span>',
 			title:
-				'<span class="font-medium text-heading">Jese Leos</span> likes <span class="font-medium text-heading">Bonnie Green\'s</span> post in <span class="font-medium text-heading"> How to start with Flowbite library</span>',
+				'<span class="font-medium text-heading">Jese Leos</span> likes <span class="font-medium text-heading">Bonnie Green\'s</span> post in <span class="font-medium text-heading"> How to start with S-UI library</span>',
 			src: '/images/people/profile-picture-1.jpg',
 			alt: 'alt here',
 			href: '/',
@@ -14,7 +14,7 @@
 		},
 		{
 			id: 'group-2',
-			name: '<span class="font-medium">Jese Leos</span> likes <span class="font-medium">Bonnie Green\'s</span> post in <span class="font-medium"> How to start with Flowbite library</span>',
+			name: '<span class="font-medium">Jese Leos</span> likes <span class="font-medium">Bonnie Green\'s</span> post in <span class="font-medium"> How to start with S-UI library</span>',
 			title:
 				'<span class="font-medium text-heading">Bonnie Green</span> react to <span class="font-medium text-heading">Thomas Lean\'s</span> comment',
 			src: '/images/people/profile-picture-2.jpg',

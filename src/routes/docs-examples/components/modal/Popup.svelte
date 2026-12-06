@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Modal } from "$lib/index";
-	import { ExclamationCircleOutline } from 'flowbite-svelte-icons';
+	import { ExclamationCircleOutline } from '$icons/sui';
 	import { slide } from 'svelte/transition';
 	let popupModal = $state(false);
 </script>

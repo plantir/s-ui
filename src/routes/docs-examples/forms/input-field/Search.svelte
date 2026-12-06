@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Input, Label, Button } from "$lib/index";
-	import { SearchOutline } from 'flowbite-svelte-icons';
+	import { SearchOutline } from '$icons/sui';
 </script>
 
 <form>

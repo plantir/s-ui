@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Textarea - Flowbite
+title: Svelte Textarea - S-UI
 breadcrumb_title: Svelte Textarea
 component_title: Textarea
 dir: Forms
@@ -95,7 +95,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Textarea](https://flowbite.com/docs/forms/textarea/)
+- [S-UI Textarea](https://s-ui.com/docs/forms/textarea/)
 
 ## GitHub Links
 

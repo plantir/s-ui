@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Timeline, TimelineItem, P } from "$lib/index";
-	import { CalendarWeekSolid, CheckCircleSolid, ClockSolid } from 'flowbite-svelte-icons';
+	import { CalendarWeekSolid, CheckCircleSolid, ClockSolid } from '$icons/sui';
 	import dayjs from 'dayjs';
 
 	const pastDate = dayjs()
@@ -56,19 +56,19 @@
 
 	const releases = [
 		{
-			title: 'Flowbite Library v1.0.0',
+			title: 'S-UI Library v1.0.0',
 			date: 'Released on December 2nd, 2021',
 			status: 'completed',
 			description: 'Get started with dozens of web components and interactive elements.'
 		},
 		{
-			title: 'Flowbite Library v1.2.0',
+			title: 'S-UI Library v1.2.0',
 			date: 'Released on December 23rd, 2021',
 			status: 'completed',
 			description: 'Added new components and improved accessibility.'
 		},
 		{
-			title: 'Flowbite Library v2.0.0',
+			title: 'S-UI Library v2.0.0',
 			date: 'Coming Q1 2025',
 			status: 'upcoming',
 			description: 'Major overhaul with new design system and features.'

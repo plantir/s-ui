@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Datepicker - Flowbite
+title: Svelte Datepicker - S-UI
 breadcrumb_title: Svelte Datepicker
 component_title: Datepicker
 dir: Components

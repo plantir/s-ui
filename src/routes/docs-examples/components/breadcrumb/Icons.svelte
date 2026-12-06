@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Breadcrumb, BreadcrumbItem } from "$lib/index";
-	import { HomeOutline, ChevronDoubleRightOutline } from 'flowbite-svelte-icons';
+	import { HomeOutline, ChevronDoubleRightOutline } from '$icons/sui';
 </script>
 
 <Breadcrumb aria-label="Solid background breadcrumb example" solid>

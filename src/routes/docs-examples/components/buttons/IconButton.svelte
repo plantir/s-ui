@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button } from "$lib/index";
-	import { ThumbsUpSolid, ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ThumbsUpSolid, ArrowRightOutline } from '$icons/sui';
 </script>
 
 <Button class="p-2!"><ArrowRightOutline class="h-6 w-6" /></Button>

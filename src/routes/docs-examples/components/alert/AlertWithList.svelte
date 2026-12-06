@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Alert, Li, List } from "$lib/index";
-	import { InfoCircleSolid } from 'flowbite-svelte-icons';
+	import { InfoCircleSolid } from '$icons/sui';
 </script>
 
 <Alert color="primary" listContent class="items-start!">

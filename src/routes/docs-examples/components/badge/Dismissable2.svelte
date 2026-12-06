@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Badge } from "$lib/index";
-	import { CloseCircleSolid } from 'flowbite-svelte-icons';
+	import { CloseCircleSolid } from '$icons/sui';
 </script>
 
 <Badge dismissable large>

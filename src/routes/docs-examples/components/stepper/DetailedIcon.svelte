@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { DetailedStepper, Button, P, Heading } from "$lib/index";
-	import { BellOutline, ClipboardOutline, CogOutline } from 'flowbite-svelte-icons';
+	import { BellOutline, ClipboardOutline, CogOutline } from '$icons/sui';
 
 	let current = $state(1);
 	const steps = [

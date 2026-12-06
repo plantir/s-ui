@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Toast } from '$lib/index';
-	import { FireOutline } from 'flowbite-svelte-icons';
+	import { FireOutline } from '$icons/sui';
 </script>
 
 <Toast color="primary">

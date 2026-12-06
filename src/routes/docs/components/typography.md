@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-title: Svelte Typography - Flowbite
+title: Svelte Typography - S-UI
 breadcrumb_title: Svelte Typography
 component_title: Typography
 dir: Components
-description: Use the typography and the utility classes from Tailwind CSS to style text with Flowbite
+description: Use the typography and the utility classes from Tailwind CSS to style text with S-UI
 thumbnailSize: w-36
 ---
 
@@ -14,9 +14,9 @@ thumbnailSize: w-36
   const components = 'A, Blockquote, DescriptionList, Heading, Hr, Img, Layout, Li, List, Mark, P, Secondary, Span';
 </script>
 
-The typography for FlowBite is completely based on the utility classes from Tailwind CSS.
+The typography for S-UI is completely based on the utility classes from Tailwind CSS.
 
-We have listed some of the commonly used typography classes that we use throughout the FlowBite UI, however, you can also check out all of the utility classes on the <a class="link" href="https://tailwindcss.com/docs/font-family">Tailwind CSS documentation</a> directly.
+We have listed some of the commonly used typography classes that we use throughout S-UI, however, you can also check out all of the utility classes on the <a class="link" href="https://tailwindcss.com/docs/font-family">Tailwind CSS documentation</a> directly.
 
 ## Font Size
 

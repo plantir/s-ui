@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Bottom Navigation - Flowbite
+title: Svelte Bottom Navigation - S-UI
 breadcrumb_title: Svelte Bottom Navigation
 component_title: Bottom Navigation
 dir: Components

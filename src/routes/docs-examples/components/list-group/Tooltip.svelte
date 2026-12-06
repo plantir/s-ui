@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Listgroup, ListgroupItem, Tooltip } from "$lib/index";
-	import { BellOutline, ClockOutline, TrashBinOutline } from 'flowbite-svelte-icons';
+	import { BellOutline, ClockOutline, TrashBinOutline } from '$icons/sui';
 </script>
 
 <Listgroup horizontal active>

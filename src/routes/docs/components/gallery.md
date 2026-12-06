@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Gallery (Masonry) - Flowbite
+title: Svelte Gallery (Masonry) - S-UI
 breadcrumb_title: Svelte Gallery (Masonry)
 component_title: Gallery
 dir: Components

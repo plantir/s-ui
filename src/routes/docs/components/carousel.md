@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Carousel - Flowbite
+title: Svelte Carousel - S-UI
 breadcrumb_title: Svelte Carousel
 component_title: Carousel
 dir: Components

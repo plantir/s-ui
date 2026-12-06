@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Input, Label, Button } from "$lib/index";
-	import { PlusOutline, MinusOutline } from 'flowbite-svelte-icons';
+	import { PlusOutline, MinusOutline } from '$icons/sui';
 	let counterInput: number = $state(12);
 	$effect(() => {
 		counterInput = Math.max(1, counterInput);

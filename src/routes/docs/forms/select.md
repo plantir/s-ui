@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Select - Flowbite
+title: Svelte Select - S-UI
 breadcrumb_title: Svelte Select
 component_title: Select
 dir: Forms
@@ -10,7 +10,7 @@ description: Get started with the select component to allow the user to choose f
 <script lang="ts">
 import { CompoAttributesViewer,  GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
 import { Badge, Kbd  } from "$lib/index";
-import { ArrowUpOutline, ArrowDownOutline } from 'flowbite-svelte-icons';
+import { ArrowUpOutline, ArrowDownOutline } from '$icons/sui';
 const components = 'Select, MultiSelect'
 const dirName = "select"
 </script>
@@ -155,7 +155,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Select](https://flowbite.com/docs/forms/select/)
+- [S-UI Select](https://s-ui.com/docs/forms/select/)
 
 ## GitHub Links
 

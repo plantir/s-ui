@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Dropdown, DropdownItem } from "$lib/index";
-	import { ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline } from '$icons/sui';
 	import { page } from '$app/state';
 	let activeUrl = $derived(page.url.pathname);
 	let activeClass =

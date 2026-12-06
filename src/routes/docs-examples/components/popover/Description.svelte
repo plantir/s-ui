@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Popover } from "$lib/index";
-	import { QuestionCircleSolid, ChevronRightOutline } from 'flowbite-svelte-icons';
+	import { QuestionCircleSolid, ChevronRightOutline } from '$icons/sui';
 </script>
 
 <div class="flex items-center text-sm text-body">

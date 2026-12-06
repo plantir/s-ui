@@ -7,7 +7,7 @@
 		FooterBrand,
 		FooterIcon
 	} from "$lib/index";
-	import { FacebookSolid, GithubSolid, DiscordSolid, TwitterSolid } from 'flowbite-svelte-icons';
+	import { FacebookSolid, GithubSolid, DiscordSolid, TwitterSolid } from '$icons/sui';
 	import Dribble from '$icons/Dribble.svelte';
 </script>
 
@@ -15,17 +15,17 @@
 	<div class="md:flex md:justify-between">
 		<div class="mb-6 md:mb-0">
 			<FooterBrand
-				href="https://flowbite.com"
+				href="https://s-ui.com"
 				src="/images/s-ui-icon-logo.svg"
-				alt="Flowbite Logo"
-				name="Flowbite"
+				alt="S-UI Logo"
+				name="S-UI"
 			/>
 		</div>
 		<div class="grid grid-cols-2 gap-8 sm:grid-cols-3 sm:gap-6">
 			<div>
 				<h2 class="mb-6 text-sm font-semibold text-heading uppercase">Resources</h2>
 				<FooterLinkGroup>
-					<FooterLink class="mb-4" href="/">Flowbite</FooterLink>
+					<FooterLink class="mb-4" href="/">S-UI</FooterLink>
 					<FooterLink class="mb-4" href="/">Tailwind CSS</FooterLink>
 				</FooterLinkGroup>
 			</div>
@@ -47,7 +47,7 @@
 	</div>
 	<hr class="my-6 border-default sm:mx-auto lg:my-8" />
 	<div class="sm:flex sm:items-center sm:justify-between">
-		<FooterCopyright href="/" by="Flowbite™" />
+		<FooterCopyright href="/" by="S-UI™" />
 		<div class="mt-4 flex space-x-6 sm:mt-0 sm:justify-center rtl:space-x-reverse">
 			<FooterIcon href="/">
 				<FacebookSolid class="h-5 w-5 text-body hover:text-heading" />

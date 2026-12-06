@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { RadioButton, ButtonGroup } from "$lib/index";
-	import { ListMusicSolid, OrderedListOutline, ListOutline } from 'flowbite-svelte-icons';
+	import { ListMusicSolid, OrderedListOutline, ListOutline } from '$icons/sui';
 
 	let radioGroup = $state('notes');
 </script>

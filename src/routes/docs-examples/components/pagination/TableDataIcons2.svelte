@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Pagination } from "$lib/index";
-	import { ArrowLeftOutline, ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ArrowLeftOutline, ArrowRightOutline } from '$icons/sui';
 	let helper = { start: 1, end: 10, total: 100 };
 
 	const previous = () => {

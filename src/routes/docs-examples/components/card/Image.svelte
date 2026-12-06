@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Card, Button, Toggle } from "$lib/index";
-	import { ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ArrowRightOutline } from '$icons/sui';
 	let vCard = $state(false);
 </script>
 

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Banner, Skeleton, ImagePlaceholder, Button } from "$lib/index";
-	import { BookOpenOutline, ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { BookOpenOutline, ArrowRightOutline } from '$icons/sui';
 </script>
 
 <Skeleton class="py-4" />
@@ -10,7 +10,7 @@
 	<div class="mb-4 md:me-4 md:mb-0">
 		<h2 class="mb-1 text-base font-semibold text-heading">Integration is the key</h2>
 		<p class="flex items-center text-sm font-normal text-body">
-			You can integrate Flowbite with many tools to make your work even more efficient and lightning
+			You can integrate S-UI with many tools to make your work even more efficient and lightning
 			fast based on Tailwind CSS.
 		</p>
 	</div>

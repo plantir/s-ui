@@ -9,7 +9,7 @@
 		Avatar,
 		Input
 	} from "$lib/index";
-	import { CalendarMonthSolid, ClockSolid, MapPinSolid } from 'flowbite-svelte-icons';
+	import { CalendarMonthSolid, ClockSolid, MapPinSolid } from '$icons/sui';
 
 	let selectedDate = $state(new Date('2024-06-30'));
 	let selectedInlineTime = $state({ time: '12:00' });

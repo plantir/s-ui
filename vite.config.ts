@@ -17,19 +17,23 @@ const pkg = JSON.parse(readFileSync(path.join(dirname, 'package.json'), 'utf-8')
 // More info at: https://storybook.js.org/docs/next/writing-tests/integrations/vitest-addon
 export default defineConfig({
 	define: {
-		/** Navbar badge in FlowbiteSvelteLayout (`import.meta.env.VITE_APP_VERSION`). */
+		/** Navbar badge in SuiLayout (`import.meta.env.VITE_APP_VERSION`). */
 		'import.meta.env.VITE_APP_VERSION': JSON.stringify(pkg.version)
 	},
 	resolve: {
 		alias: {
-			/** Docs/examples import `s-ui`; devDependency was an older npm release without `ThemeSelector`. */
+			/** Docs import `s-ui`; package.json name is `resaa-s-ui`. */
 			'resaa-s-ui': path.resolve(dirname, 'src/lib/index.ts'),
-			'flowbite-svelte': path.resolve(dirname, 'src/lib/index.ts')
+			's-ui': path.resolve(dirname, 'src/lib/index.ts'),
+			/** @flowbite-svelte-plugins/* still import from `flowbite-svelte`. */
+			'flowbite-svelte': path.resolve(dirname, 'src/lib/index.ts'),
+			/** texteditor plugin imports two icons from `flowbite-svelte-icons`. */
+			'flowbite-svelte-icons': path.resolve(dirname, 'src/routes/utils/icons/sui/index.ts')
 		}
 	},
 	optimizeDeps: {
 		/** Otherwise Vite can still pre-bundle `node_modules/s-ui` and ignore this alias. */
-		exclude: ['resaa-s-ui', 'flowbite-svelte']
+		exclude: ['resaa-s-ui', 's-ui', 'flowbite-svelte', 'flowbite-svelte-icons']
 	},
 	ssr:
 		process.env.ADAPTER === 'node'

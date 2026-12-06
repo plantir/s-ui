@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Text - Flowbite
+title: Svelte Text - S-UI
 breadcrumb_title: Svelte Text
 component_title: Text
 dir: Typography

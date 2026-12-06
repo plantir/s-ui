@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte DataTables - Flowbite
+title: Svelte DataTables - S-UI
 breadcrumb_title: Svelte DataTables
 component_title: DataTables
 dir: components
@@ -67,10 +67,10 @@ description: Use the datatable component to search, sort, filter and paginate ta
   // mdsvex and mdsvexample are not allow to use runes.
   
   import { Badge, P, Button, Heading, Span } from "$lib/index"
-  import { InfoCircleOutline } from "flowbite-svelte-icons";
+  import { InfoCircleOutline } from '$icons/sui';
 </script>
 
-The datatable component examples from Flowbite are open-source under the MIT License and they are based on the [simple-datatables repository](https://github.com/fiduswriter/simple-datatables) from GitHub.
+The datatable component examples from S-UI are open-source under the MIT License and they are based on the [simple-datatables repository](https://github.com/fiduswriter/simple-datatables) from GitHub.
 
 This page provides multiple examples of datatable components where you can search, sort, filter, and paginate table data up to thousands of entries.
 

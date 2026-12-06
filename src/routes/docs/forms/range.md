@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Range Slider - Flowbite
+title: Svelte Range Slider - S-UI
 breadcrumb_title: Svelte Range Slider
 component_title: Range
 dir: Forms
@@ -69,7 +69,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Range Slider](https://flowbite.com/docs/forms/range/)
+- [S-UI Range Slider](https://s-ui.com/docs/forms/range/)
 
 ## GitHub Links
 

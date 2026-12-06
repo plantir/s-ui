@@ -5,7 +5,7 @@
 		ChevronUpOutline,
 		ChevronRightOutline,
 		ChevronLeftOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <Dropdown simple placement="top" triggeredBy="#top-dd">

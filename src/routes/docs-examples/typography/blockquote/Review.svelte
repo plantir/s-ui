@@ -7,7 +7,7 @@
 		<Rating total={5} rating={4.66} size={24} />
 	</div>
 	<Blockquote italic={false} size="2xl">
-		"Flowbite is just awesome. It contains tons of predesigned components and pages starting from
+		"S-UI is just awesome. It contains tons of predesigned components and pages starting from
 		login screen to complex dashboard. Perfect choice for your next SaaS application."
 	</Blockquote>
 	<figcaption class="mt-6 flex items-center space-x-3 rtl:space-x-reverse">
@@ -18,7 +18,7 @@
 		/>
 		<div class="flex items-center divide-x divide-default rtl:divide-x-reverse">
 			<cite class="pe-3 font-medium text-heading">Bonnie Green</cite>
-			<cite class="ps-3 text-sm text-body">CTO at Flowbite</cite>
+			<cite class="ps-3 text-sm text-body">CTO at S-UI</cite>
 		</div>
 	</figcaption>
 </figure>

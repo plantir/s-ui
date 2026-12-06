@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { List, Li, Heading } from "$lib/index";
-	import { CheckCircleSolid, CloseCircleSolid } from 'flowbite-svelte-icons';
+	import { CheckCircleSolid, CloseCircleSolid } from '$icons/sui';
 </script>
 
 <Heading tag="h2" class="mb-2 text-lg font-semibold">Password requirements</Heading>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Alert } from "$lib/index";
-	import { InfoCircleSolid } from 'flowbite-svelte-icons';
+	import { InfoCircleSolid } from '$icons/sui';
 </script>
 
 <!-- Simple custom color override -->

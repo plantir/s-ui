@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { Timeline, TimelineItem } from "$lib/index";
-	import { CalendarWeekSolid } from 'flowbite-svelte-icons';
+	import { CalendarWeekSolid } from '$icons/sui';
 </script>
 
 <Timeline order="vertical">
-	<TimelineItem title="Flowbite Application UI v2.0.0" date="Released on January 13th, 2022">
+	<TimelineItem title="S-UI Application UI v2.0.0" date="Released on January 13th, 2022">
 		{#snippet orientationSlot()}
 			<span
 				class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-brand-softer ring-8 ring-buffer"
@@ -17,7 +17,7 @@
 			pre-order E-commerce & Marketing pages.
 		</p>
 	</TimelineItem>
-	<TimelineItem title="Flowbite Figma v1.3.0" date="Released on December 7th, 2021">
+	<TimelineItem title="S-UI Figma v1.3.0" date="Released on December 7th, 2021">
 		{#snippet orientationSlot()}
 			<span
 				class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-brand-softer ring-8 ring-buffer"
@@ -30,7 +30,7 @@
 			two versions even as we update the project.
 		</p>
 	</TimelineItem>
-	<TimelineItem title="Flowbite Library v1.2.2" date="Released on December 2nd, 2021">
+	<TimelineItem title="S-UI Library v1.2.2" date="Released on December 2nd, 2021">
 		{#snippet orientationSlot()}
 			<span
 				class="absolute -start-3 flex h-6 w-6 items-center justify-center rounded-full bg-brand-softer ring-8 ring-buffer"

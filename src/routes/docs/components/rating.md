@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Rating - Flowbite
+title: Svelte Rating - S-UI
 breadcrumb_title: Svelte Rating
 component_title: Rating
 dir: Components

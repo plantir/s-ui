@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Badge } from "$lib/index";
-	import { CheckOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline } from '$icons/sui';
 </script>
 
 <Badge color="gray" large class="p-1! font-semibold!">

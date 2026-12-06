@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Pagination - Flowbite
+title: Svelte Pagination - S-UI
 breadcrumb_title: Svelte Pagination
 component_title: Pagination
 dir: Components

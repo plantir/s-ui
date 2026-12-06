@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-title: Svelte Lists - Flowbite
+title: Svelte Lists - S-UI
 breadcrumb_title: Svelte Lists
 component_title: List
 dir: Typography
-description: Use the list component to show an unordered or ordered list of items based on multiple styles, layouts, and variants built with Tailwind CSS and Flowbite
+description: Use the list component to show an unordered or ordered list of items based on multiple styles, layouts, and variants built with Tailwind CSS and S-UI
 thumbnailSize: w-64
 ---
 

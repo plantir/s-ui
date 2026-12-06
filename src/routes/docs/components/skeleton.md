@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Skeleton - Flowbite
+title: Svelte Skeleton - S-UI
 breadcrumb_title: Svelte Skeleton
 component_title: Skeleton
 dir: Components

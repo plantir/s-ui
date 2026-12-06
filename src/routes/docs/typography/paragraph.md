@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Paragraph - Flowbite
+title: Svelte Paragraph - S-UI
 breadcrumb_title: Svelte Paragraph
 component_title: Paragraph
 dir: Typography

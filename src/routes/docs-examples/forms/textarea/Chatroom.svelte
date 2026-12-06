@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Textarea, ToolbarButton } from "$lib/index";
-	import { ImageOutline, FaceGrinOutline, PaperPlaneOutline } from 'flowbite-svelte-icons';
+	import { ImageOutline, FaceGrinOutline, PaperPlaneOutline } from '$icons/sui';
 </script>
 
 <form>

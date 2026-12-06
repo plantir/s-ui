@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Drawer, Button } from "$lib/index";
-	import { InfoCircleSolid, ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { InfoCircleSolid, ArrowRightOutline } from '$icons/sui';
 	import { sineIn } from 'svelte/easing';
 
 	let open8 = $state(false);
@@ -29,7 +29,7 @@
 			href="/"
 			class="text-fg-brand underline hover:no-underline">limited-time sale</a
 		>
-		for Flowbite Docs + Job Board. Unlimited access to over 190K top-ranked candidates and the #1 design
+		for S-UI Docs + Job Board. Unlimited access to over 190K top-ranked candidates and the #1 design
 		job board.
 	</p>
 	<Button color="success" href="/">Learn more</Button>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { BottomNav, BottomNavItem, Card, Listgroup, Avatar, type ListGroupItemType } from "$lib/index";
-	import { ClockOutline, UsersGroupOutline, StarOutline } from 'flowbite-svelte-icons';
+	import { ClockOutline, UsersGroupOutline, StarOutline } from '$icons/sui';
 	let list: ListGroupItemType[] = [
 		{
 			img: { src: '/images/people/profile-picture-1.jpg', alt: 'Neil Sims' },

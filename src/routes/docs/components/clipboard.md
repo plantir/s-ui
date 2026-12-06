@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-title: Svelte Clipboard - Flowbite
+title: Svelte Clipboard - S-UI
 breadcrumb_title: Svelte Clipboard
 component_title: Clipboard
 dir: Components
-description: Use the clipboard component to copy text, data or lines of code to the clipboard with a single click based on various styles and examples coded with Tailwind CSS and Flowbite
+description: Use the clipboard component to copy text, data or lines of code to the clipboard with a single click based on various styles and examples coded with Tailwind CSS and S-UI
 thumbnailSize: w-36
 ---
 

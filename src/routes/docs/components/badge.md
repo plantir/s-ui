@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Badge - Flowbite
+title: Svelte Badge - S-UI
 breadcrumb_title: Svelte Badge
 component_title: Badge
 dir: Components

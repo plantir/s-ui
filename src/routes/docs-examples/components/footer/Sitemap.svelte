@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Footer, FooterLinkGroup, FooterLink, FooterIcon, FooterCopyright } from "$lib/index";
-	import { FacebookSolid, GithubSolid, DiscordSolid, TwitterSolid } from 'flowbite-svelte-icons';
+	import { FacebookSolid, GithubSolid, DiscordSolid, TwitterSolid } from '$icons/sui';
 	import Dribble from '$icons/Dribble.svelte';
 </script>
 
@@ -43,7 +43,7 @@
 		</div>
 	</div>
 	<div class="bg-neutral-secondary-soft px-4 py-6 md:flex md:items-center md:justify-between">
-		<FooterCopyright class="text-sm text-body sm:text-center" href="/" by="Flowbite™" />
+		<FooterCopyright class="text-sm text-body sm:text-center" href="/" by="S-UI™" />
 		<div class="mt-4 flex space-x-6 sm:justify-center md:mt-0 rtl:space-x-reverse">
 			<FooterIcon href="/">
 				<FacebookSolid class="h-5 w-5 text-body hover:text-heading" />

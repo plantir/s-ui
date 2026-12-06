@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte File Input - Flowbite
+title: Svelte File Input - S-UI
 breadcrumb_title: Svelte File Input
 component_title: Fileupload
 dir: Forms
@@ -88,7 +88,7 @@ If you were previously using the old slot names, please update them to the new o
 
 ## References
 
-- [Flowbite File Input](https://flowbite.com/docs/forms/file-input/)
+- [S-UI File Input](https://s-ui.com/docs/forms/file-input/)
 
 ## GitHub Links
 

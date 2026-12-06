@@ -4,7 +4,7 @@
 
 <Label class="flex flex-col gap-2">
 	<span>Your email</span>
-	<Input id="email" name="email" required placeholder="name@flowbite.com" />
+	<Input id="email" name="email" required placeholder="name@example.com" />
 	<Helper class="text-sm">
 		We'll never share your details. Read our <a
 			href="/"

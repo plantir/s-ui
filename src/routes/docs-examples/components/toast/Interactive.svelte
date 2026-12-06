@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Toast, Button } from "$lib/index";
-	import { CameraPhotoOutline } from 'flowbite-svelte-icons';
+	import { CameraPhotoOutline } from '$icons/sui';
 </script>
 
 <Toast align={false}>

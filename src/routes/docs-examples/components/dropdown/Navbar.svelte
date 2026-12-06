@@ -1,12 +1,12 @@
 <script lang="ts">
 	import { Dropdown, DropdownItem, Navbar, NavBrand, NavHamburger, NavUl, NavLi } from "$lib/index";
-	import { ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline } from '$icons/sui';
 </script>
 
 <Navbar>
 	<NavBrand href="/">
-		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="Flowbite Logo" />
-		<span class="self-center text-xl font-semibold whitespace-nowrap text-heading">Flowbite</span>
+		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="S-UI Logo" />
+		<span class="self-center text-xl font-semibold whitespace-nowrap text-heading">S-UI</span>
 	</NavBrand>
 	<NavHamburger />
 	<NavUl class="ms-3 pt-1">

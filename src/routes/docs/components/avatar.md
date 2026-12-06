@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Avatar - Flowbite
+title: Svelte Avatar - S-UI
 breadcrumb_title: Svelte Avatar
 component_title: Avatar
 dir: Components

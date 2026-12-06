@@ -6,6 +6,6 @@
 	<Span gradient="tealToLime">Better Data</Span> Scalable AI.
 </Heading>
 <P
-	>Here at Flowbite we focus on markets where technology, innovation, and capital can unlock
+	>Here at S-UI we focus on markets where technology, innovation, and capital can unlock
 	long-term value and drive economic growth.</P
 >

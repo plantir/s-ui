@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button } from "$lib/index";
-	import { ArrowRightOutline, CartSolid } from 'flowbite-svelte-icons';
+	import { ArrowRightOutline, CartSolid } from '$icons/sui';
 </script>
 
 <Button>

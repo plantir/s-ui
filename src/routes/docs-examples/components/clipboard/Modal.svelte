@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Clipboard, Input, Tooltip, Modal, Button, Label } from "$lib/index";
-	import { CheckOutline, ClipboardCleanOutline, ShareNodesOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline, ClipboardCleanOutline, ShareNodesOutline } from '$icons/sui';
 
 	let value = $state('npm install s-ui');
 	let copyModal = $state(false);

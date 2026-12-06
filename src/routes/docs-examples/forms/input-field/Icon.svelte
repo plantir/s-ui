@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { Label, Input, CloseButton } from "$lib/index";
-	import { EnvelopeSolid } from 'flowbite-svelte-icons';
+	import { EnvelopeSolid } from '$icons/sui';
 </script>
 
 <Label class="space-y-2">
 	<div>Small input - left icon</div>
-	<Input type="email" placeholder="name@flowbite.com" size="sm" class="ps-8">
+	<Input type="email" placeholder="name@example.com" size="sm" class="ps-8">
 		{#snippet left()}
 			<EnvelopeSolid class="h-4 w-4" />
 		{/snippet}
@@ -14,7 +14,7 @@
 
 <Label class="space-y-2">
 	<div>Default input - right icon</div>
-	<Input type="email" placeholder="name@flowbite.com" size="md" class="ps-9">
+	<Input type="email" placeholder="name@example.com" size="md" class="ps-9">
 		{#snippet left()}
 			<EnvelopeSolid class="h-5 w-5" />
 		{/snippet}
@@ -23,7 +23,7 @@
 
 <Label class="space-y-2">
 	<div>Large input - both icons</div>
-	<Input type="email" placeholder="name@flowbite.com" size="lg" class="ps-11">
+	<Input type="email" placeholder="name@example.com" size="lg" class="ps-11">
 		{#snippet left()}
 			<EnvelopeSolid class="h-6 w-6" />
 		{/snippet}

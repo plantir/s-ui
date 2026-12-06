@@ -18,7 +18,7 @@
 		ShoppingBagSolid,
 		ArrowRightToBracketOutline,
 		EditOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	let open2 = $state(false);
 	let labelClass = 'flex-1 ms-3 whitespace-nowrap';
 	let iconClass = 'text-body group-hover:text-heading h-5 w-5 transition duration-75';

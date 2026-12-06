@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Input, Label, P } from "$lib/index";
-	import { MapPinAltSolid } from 'flowbite-svelte-icons';
+	import { MapPinAltSolid } from '$icons/sui';
 	const zipPattern = '^\\d{5}(-\\d{4})?$';
 </script>
 

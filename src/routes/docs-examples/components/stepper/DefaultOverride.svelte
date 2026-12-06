@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Stepper, P, Heading } from "$lib/index";
-	import { CheckOutline, UserCircleOutline, BadgeCheckOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline, UserCircleOutline, BadgeCheckOutline } from '$icons/sui';
 	let current = $state(1);
 </script>
 

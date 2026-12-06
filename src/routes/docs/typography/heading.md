@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Heading - Flowbite
+title: Svelte Heading - S-UI
 breadcrumb_title: Svelte Heading
 component_title: Heading
 dir: Typography

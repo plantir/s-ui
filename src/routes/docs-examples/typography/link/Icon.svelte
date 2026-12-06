@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { A, P } from "$lib/index";
-	import { ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ArrowRightOutline } from '$icons/sui';
 </script>
 
 <P>

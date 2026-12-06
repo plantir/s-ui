@@ -14,7 +14,7 @@
 		teams have richer contextual information to rapidly respond to requests, incidents, and changes.
 	</P>
 	<Blockquote class="mb-3" size="xl">
-		" Flowbite is just awesome. It contains tons of predesigned components and pages starting from
+		" S-UI is just awesome. It contains tons of predesigned components and pages starting from
 		login screen to complex dashboard. Perfect choice for your next SaaS application. "
 	</Blockquote>
 </div>

@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Timepicker - Flowbite
+title: Svelte Timepicker - S-UI
 breadcrumb_title: Svelte Timepicker
 component_title: Timepicker
 dir: Forms
@@ -100,7 +100,7 @@ This example demonstrates a timerange picker that can be toggled on and off, all
 
 ## Inline timepicker buttons
 
-This is an advanced example that you can use to show the details of an event and select a date of the event based on the Flowbite Datepicker and select the time using a predefined set of time intervals based on checkbox elements.
+This is an advanced example that you can use to show the details of an event and select a date of the event based on the S-UI Datepicker and select the time using a predefined set of time intervals based on checkbox elements.
 
 ```svelte example class="p-4"
 {#include Inline.svelte}
@@ -108,7 +108,7 @@ This is an advanced example that you can use to show the details of an event and
 
 ## Modal with timepicker
 
-Use this example to select a date and time inside of a modal component based on the Flowbite Datepicker and select a time interval using checkbox elements with predefined time values for event time scheduling.
+Use this example to select a date and time inside of a modal component based on the S-UI Datepicker and select a time interval using checkbox elements with predefined time values for event time scheduling.
 
 ```svelte example hideResponsiveButtons
 {#include Modal.svelte}
@@ -130,7 +130,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Timepicker](https://flowbite.com/docs/forms/timepicker/)
+- [S-UI Timepicker](https://s-ui.com/docs/forms/timepicker/)
 
 ## GitHub Links
 

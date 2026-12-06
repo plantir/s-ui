@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { DetailedStepper, P, Heading } from "$lib/index";
-	import { BellOutline, ClipboardOutline, CogOutline } from 'flowbite-svelte-icons';
+	import { BellOutline, ClipboardOutline, CogOutline } from '$icons/sui';
 </script>
 
 <Heading tag="h3" class="mb-2 text-lg font-semibold">Example 5: With custom status override</Heading

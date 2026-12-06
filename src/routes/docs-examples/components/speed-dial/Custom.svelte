@@ -5,7 +5,7 @@
 		PrinterSolid,
 		DownloadSolid,
 		FileCopySolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <Button color="success" class="absolute end-6 bottom-6 py-0">

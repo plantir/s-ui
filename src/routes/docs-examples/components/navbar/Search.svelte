@@ -1,15 +1,15 @@
 <script lang="ts">
 	import { Navbar, NavBrand, NavLi, NavUl, NavHamburger, Search, ToolbarButton } from "$lib/index";
-	import { SearchOutline } from 'flowbite-svelte-icons';
+	import { SearchOutline } from '$icons/sui';
 	import { fade } from 'svelte/transition';
 </script>
 
 <Navbar>
 	{#snippet children({ hidden, toggle })}
 		<NavBrand href="/">
-			<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="Flowbite Logo" />
+			<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="S-UI Logo" />
 			<span class="self-center text-xl font-semibold whitespace-nowrap dark:text-white"
-				>Flowbite</span
+				>S-UI</span
 			>
 		</NavBrand>
 		<div class="flex md:order-2">

@@ -17,7 +17,7 @@
 		</div>
 		<div class="mb-4 text-sm">
 			Open-source contributor. Building <a href="/" class="text-fg-brand hover:underline"
-				>flowbite.com</a
+				>s-ui.com</a
 			>
 			.
 		</div>

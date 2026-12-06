@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { VirtualList, Button, Checkbox } from "$lib/index";
-	import { TrashBinSolid } from 'flowbite-svelte-icons';
+	import { TrashBinSolid } from '$icons/sui';
 
 	interface Task {
 		id: number;

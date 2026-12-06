@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Accordion - Flowbite
+title: Svelte Accordion - S-UI
 breadcrumb_title: Svelte Accordion
 component_title: Accordion
 dir: Components

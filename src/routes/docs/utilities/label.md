@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Label - Flowbite
+title: Svelte Label - S-UI
 breadcrumb_title: Svelte Label
 component_title: Label
 dir: Utilities

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Label, Input, InputAddon, ButtonGroup } from "$lib/index";
-	import { UserCircleSolid } from 'flowbite-svelte-icons';
+	import { UserCircleSolid } from '$icons/sui';
 </script>
 
 <div class="mb-6">

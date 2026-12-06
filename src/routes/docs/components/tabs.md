@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Tabs - Flowbite
+title: Svelte Tabs - S-UI
 breadcrumb_title: Svelte Tabs
 component_title: Tabs
 dir: Components
@@ -14,7 +14,7 @@ thumbnailSize: w-64
   const dirName = toKebabCase(component_title)
 </script>
 
-The tabs component can be used either as an extra navigational hierarchy complementing the main navbar or you can also use it to change content inside a container just below the tabs using the data attributes from Flowbite.
+The tabs component can be used either as an extra navigational hierarchy complementing the main navbar or you can also use it to change content inside a container just below the tabs using the data attributes from S-UI.
 
 ## Setup
 

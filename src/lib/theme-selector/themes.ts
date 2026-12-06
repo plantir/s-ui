@@ -8,7 +8,7 @@ import fluentCss from './themes/fluent-runtime.css?url';
 
 export type ThemeId = 'default' | 'minimal' | 'enterprise' | 'playful' | 'mono' | 'fluent';
 
-export interface FlowbiteTheme {
+export interface SuiTheme {
 	id: ThemeId;
 	name: string;
 	cssPath: string;
@@ -95,4 +95,4 @@ export const themeConfigs = [
 			'bg-blue-600 dark:bg-blue-500'
 		]
 	}
-] as const satisfies readonly FlowbiteTheme[];
+] as const satisfies readonly SuiTheme[];

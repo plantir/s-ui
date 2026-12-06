@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Progress Bar - Flowbite
+title: Svelte Progress Bar - S-UI
 breadcrumb_title: Svelte Progress bar
 component_title: Progress
 dir: Components

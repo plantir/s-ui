@@ -13,7 +13,7 @@
 		CaretDownSolid,
 		CaretRightSolid,
 		CaretLeftSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <Table>

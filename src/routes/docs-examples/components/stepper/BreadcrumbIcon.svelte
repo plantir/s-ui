@@ -5,7 +5,7 @@
 		CogOutline,
 		EyeOutline,
 		CheckCircleOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 
 	let current = $state(1);
 	const steps = [

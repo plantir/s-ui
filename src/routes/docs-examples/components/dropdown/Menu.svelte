@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Dropdown, DropdownItem } from "$lib/index";
-	import { DotsHorizontalOutline, DotsVerticalOutline } from 'flowbite-svelte-icons';
+	import { DotsHorizontalOutline, DotsVerticalOutline } from '$icons/sui';
 </script>
 
 <DotsHorizontalOutline class="dots-menu text-body" />

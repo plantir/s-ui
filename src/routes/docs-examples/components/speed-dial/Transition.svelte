@@ -5,7 +5,7 @@
 		PrinterSolid,
 		DownloadSolid,
 		FileCopySolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	import { blur, scale } from 'svelte/transition';
 </script>
 

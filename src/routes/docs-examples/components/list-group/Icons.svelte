@@ -5,7 +5,7 @@
 		DownloadSolid,
 		MessagesSolid,
 		UserCircleSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	let icons = [
 		{ name: 'Profile', Icon: UserCircleSolid },
 		{ name: 'Settings', Icon: AdjustmentsHorizontalSolid },

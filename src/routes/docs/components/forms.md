@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-title: Svelte Forms - Flowbite
+title: Svelte Forms - S-UI
 breadcrumb_title: Svelte Forms
 component_title: Forms
 dir: Components
-description: Use the Tailwind CSS form and input elements such as checkboxes, radios, textarea, text inputs to collect information from users with Flowbite
+description: Use the Tailwind CSS form and input elements such as checkboxes, radios, textarea, text inputs to collect information from users with S-UI
 thumbnailSize: w-40
 ---
 

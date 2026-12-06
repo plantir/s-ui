@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Input, Label, P, Button, ButtonGroup } from "$lib/index";
-	import { PlusOutline, MinusOutline, HomeOutline } from 'flowbite-svelte-icons';
+	import { PlusOutline, MinusOutline, HomeOutline } from '$icons/sui';
 	let bedroom: number = $state(3);
 	$effect(() => {
 		bedroom = Math.min(5, Math.max(1, bedroom));

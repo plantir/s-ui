@@ -14,7 +14,7 @@
 		</div>
 		<div>
 			<Label for="company" class="mb-2">Company</Label>
-			<Input type="text" id="company" placeholder="Flowbite" required />
+			<Input type="text" id="company" placeholder="S-UI" required />
 		</div>
 		<div>
 			<Label for="phone" class="mb-2">Phone number</Label>
@@ -28,7 +28,7 @@
 		</div>
 		<div>
 			<Label for="website" class="mb-2">Website URL</Label>
-			<Input type="url" id="website" placeholder="flowbite.com" required />
+			<Input type="url" id="website" placeholder="example.com" required />
 		</div>
 		<div>
 			<Label for="visitors" class="mb-2">Unique visitors (per month)</Label>

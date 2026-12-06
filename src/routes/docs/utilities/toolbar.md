@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Toolbar - Flowbite
+title: Svelte Toolbar - S-UI
 breadcrumb_title: Svelte Toolbar
 component_title: Toolbar
 dir: Utilities

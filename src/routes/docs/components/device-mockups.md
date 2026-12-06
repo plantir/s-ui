@@ -1,10 +1,10 @@
 ---
 layout: componentLayout
-title: Svelte Device Mockups - Flowbite
+title: Svelte Device Mockups - S-UI
 breadcrumb_title: Svelte Device Mockups
 component_title: Device Mockups
 dir: Components
-description: Use the device mockups component to add content and screenshot previews of your application inside phone and tablet frames coded with Tailwind CSS and Flowbite
+description: Use the device mockups component to add content and screenshot previews of your application inside phone and tablet frames coded with Tailwind CSS and S-UI
 thumbnailSize: w-36
 ---
 
@@ -16,7 +16,7 @@ thumbnailSize: w-36
 
 The device mockup component can be used to feature a preview and screenshot of your application as if you would already use it on a mobile phone and it’s a great use case for hero and CTA sections.
 
-This component is built using only the utility classes from Tailwind CSS and has built-in dark mode support so it’s easy to customize, it loads very fast and integrates perfectly with Tailwind CSS and Flowbite.
+This component is built using only the utility classes from Tailwind CSS and has built-in dark mode support so it’s easy to customize, it loads very fast and integrates perfectly with Tailwind CSS and S-UI.
 
 You can choose from multiple examples of mockups including phone, tablet, laptop, and even desktop devices with iOS or Android support.
 

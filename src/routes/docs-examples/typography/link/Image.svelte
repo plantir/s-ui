@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Card, Button } from "$lib/index";
-	import { ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ArrowRightOutline } from '$icons/sui';
 </script>
 
 <Card img="/images/image-1.webp" href="/cards">

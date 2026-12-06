@@ -8,7 +8,7 @@
 		GlobeOutline,
 		GridOutline,
 		QuestionCircleOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 
 	let tourActive = $state<boolean>(false);
 	let currentStep = $state<number>(0);

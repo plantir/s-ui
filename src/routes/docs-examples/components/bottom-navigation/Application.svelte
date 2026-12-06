@@ -6,7 +6,7 @@
 		AdjustmentsVerticalOutline,
 		UserCircleOutline,
 		PlusOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <Skeleton class="py-4" />

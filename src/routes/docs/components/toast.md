@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Toasts - Flowbite
+title: Svelte Toasts - S-UI
 breadcrumb_title: Svelte Toast Notification
 component_title: Toast
 dir: Components

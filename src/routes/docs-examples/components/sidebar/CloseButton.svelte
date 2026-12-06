@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { CloseButton, Sidebar, SidebarGroup, SidebarItem, SidebarButton, uiHelpers } from "$lib/index";
-	import { ChartOutline, GridSolid, MailBoxSolid, UserSolid } from 'flowbite-svelte-icons';
+	import { ChartOutline, GridSolid, MailBoxSolid, UserSolid } from '$icons/sui';
 	import { page } from '$app/state';
 	let activeUrl = $state(page.url.pathname);
 	import PlusPlaceholder from '$utils/PlusPlaceholder.svelte';

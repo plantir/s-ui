@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Input Fields - Flowbite
+title: Svelte Input Fields - S-UI
 breadcrumb_title: Svelte Input Fields
 component_title: Input Field
 dir: Forms
@@ -17,7 +17,7 @@ description: Get started with a collection of input fields built with Tailwind C
 
 The input field is an important part of the form element that can be used to create interactive controls to accept data from the user based on multiple input types, such as text, email, number, password, URL, phone number, and more.
 
-On this page you will find all of the input types based on multiple variants, styles, colors, and sizes built with the utility classes from Tailwind CSS and components from Flowbite.
+On this page you will find all of the input types based on multiple variants, styles, colors, and sizes built with the utility classes from Tailwind CSS and components from S-UI.
 
 ## Setup
 
@@ -158,7 +158,7 @@ Use this example to show a dropdown menu right next to the input field.
 
 ## Advanced usage
 
-If you need a full control over `input` HTML element while still re-using the Flowbite formatting, you can put the `input` element as a default slot. The example below is in fact the implementation of the above mentioned `NumberInput`.
+If you need a full control over `input` HTML element while still re-using the S-UI formatting, you can put the `input` element as a default slot. The example below is in fact the implementation of the above mentioned `NumberInput`.
 
 ```svelte example class="gap-4"
 {#include Advanced.svelte}
@@ -182,7 +182,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Input Field](https://flowbite.com/docs/forms/input-field/)
+- [S-UI Input Field](https://s-ui.com/docs/forms/input-field/)
 
 ## GitHub Links
 

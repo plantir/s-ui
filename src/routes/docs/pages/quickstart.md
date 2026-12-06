@@ -14,7 +14,7 @@ description: Learn how to get started with the free and open-source S-UI UI comp
 
 ## Getting started
 
-Learn how to get started with S-UI by following the quickstart guide and start leveraging the interactive Svelte components coupled with Flowbite and Tailwind CSS.
+Learn how to get started with S-UI by following the quickstart guide and start leveraging the interactive Svelte components coupled with S-UI and Tailwind CSS.
 
 ### Using SvelteKit
 
@@ -54,23 +54,15 @@ pnpm dev
 
 ### Install S-UI
 
-Run the following command to install all Flowbite dependencies and libraries:
+Run the following command to install all S-UI dependencies and libraries:
 
 ```sh
 pnpm i -D s-ui flowbite
 ```
 
-### Optional
-
-Install `flowbite-svelte-icons` for the examples to work properly:
-
-```sh
-pnpm i -D flowbite-svelte-icons
-```
-
 ### Configuration
 
-Update your main CSS file to support Tailwind CSS and the Flowbite plugin. You can also customize the primary color by modifying the appropriate color values. See more details in the [introduction page](/docs/pages/introduction).
+Update your main CSS file to support Tailwind CSS and the `flowbite` Tailwind plugin. You can also customize the primary color by modifying the appropriate color values. See more details in the [introduction page](/docs/pages/introduction).
 
 #### SvelteKit Projects
 
@@ -85,7 +77,7 @@ The location of your main CSS file determines the correct path for `@source` dir
 @custom-variant dark (&:where(.dark, .dark *));
 /* ... */
 @source "../node_modules/s-ui/dist";
-@source "../node_modules/flowbite-svelte-icons/dist";
+
 ```
 
 **If your CSS file is at `src/routes/+layout.css` (or equivalent):**
@@ -96,7 +88,7 @@ The location of your main CSS file determines the correct path for `@source` dir
 @custom-variant dark (&:where(.dark, .dark *));
 /* ... */
 @source "../../node_modules/s-ui/dist";
-@source "../../node_modules/flowbite-svelte-icons/dist";
+
 ```
 
 #### Other Project Types
@@ -128,7 +120,7 @@ You can use one of starter repo for a quick start.
 
 <List tag='ul' class='space-y-1 my-4'>
 <Li><A href='https://github.com/shinokada/s-ui-starter'>s-uiKit starter</A></Li>
-<Li><A href='https://github.com/ZekyTheWolf/LIST-Starter'>Laravel, Inertia, Svelte, Typescript with Flowbite starter</A></Li>
+<Li><A href='https://github.com/ZekyTheWolf/LIST-Starter'>Laravel, Inertia, Svelte, Typescript with S-UI starter</A></Li>
 </List>
 
 ## LLM Link

@@ -7,7 +7,7 @@
 	alt="sample 1"
 	class="rounded-base"
 	classes={{ figure: 'relative', caption: 'absolute bottom-6 px-4 text-lg text-white' }}
-	caption="Do you want to get notified when a new component is added to Flowbite?"
+	caption="Do you want to get notified when a new component is added to S-UI?"
 	effect="grayscale"
 	size="sm"
 />

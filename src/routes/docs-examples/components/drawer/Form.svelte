@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Avatar, Drawer, CardPlaceholder, Button, Label, Input, Textarea } from "$lib/index";
-	import { InfoCircleSolid, UserAddOutline, CalendarEditSolid } from 'flowbite-svelte-icons';
+	import { InfoCircleSolid, UserAddOutline, CalendarEditSolid } from '$icons/sui';
 
 	let open4 = $state(false);
 </script>

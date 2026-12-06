@@ -87,7 +87,7 @@ export const clipboardManagerProps = [
     prop: "storageKey",
     type: "string",
     default: "undefined",
-    description: "Custom localStorage key (defaults to 'flowbite-clipboard-manager')"
+    description: "Custom localStorage key (defaults to 's-ui-clipboard-manager')"
   },
   {
     prop: "open",

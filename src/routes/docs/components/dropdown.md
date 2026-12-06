@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Dropdown - Flowbite
+title: Svelte Dropdown - S-UI
 breadcrumb_title: Svelte Dropdown
 component_title: Dropdown
 dir: Components

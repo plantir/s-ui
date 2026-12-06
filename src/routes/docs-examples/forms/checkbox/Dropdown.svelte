@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Dropdown, DropdownItem, DropdownGroup, Checkbox, Button, Search } from "$lib/index";
-	import { ChevronDownOutline, UserRemoveSolid } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline, UserRemoveSolid } from '$icons/sui';
 </script>
 
 <Button>Project users<ChevronDownOutline class="ms-2 h-6 w-6 text-white" /></Button>

@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Horizontal Line (HR) - Flowbite
+title: Svelte Horizontal Line (HR) - S-UI
 breadcrumb_title: Svelte HR
 component_title: HR
 dir: Typography

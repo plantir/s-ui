@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Search, Button, Dropdown, DropdownItem } from "$lib/index";
-	import { SearchOutline, ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { SearchOutline, ChevronDownOutline } from '$icons/sui';
 
 	const countries = [
 		{

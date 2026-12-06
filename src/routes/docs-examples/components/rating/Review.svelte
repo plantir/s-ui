@@ -6,7 +6,7 @@
 		UsersGroupOutline,
 		ThumbsUpSolid,
 		ThumbsDownSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	let review = {
 		name: 'Jese Leos',
 		imgSrc: '/images/people/profile-picture-2.jpg',

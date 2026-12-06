@@ -5,7 +5,7 @@
 	import OperaWallet from '$icons/OperaWallet.svelte';
 	import Fortmatic from '$icons/Fortmatic.svelte';
 	import WalletConnect from '$icons/WalletConnect.svelte';
-	import { QuestionCircleOutline } from 'flowbite-svelte-icons';
+	import { QuestionCircleOutline } from '$icons/sui';
 	let walletModal = $state(false);
 </script>
 

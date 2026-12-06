@@ -8,7 +8,7 @@
 		BookSolid,
 		RestoreWindowOutline,
 		FireSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	import PlusPlaceholder from '$utils/PlusPlaceholder.svelte';
 	import { page } from '$app/state';
 	let activeUrl = $state(page.url.pathname);

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Card, Clipboard, Tooltip } from "$lib/index";
-	import { CheckOutline, ClipboardCleanOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline, ClipboardCleanOutline } from '$icons/sui';
 
 	let value = $state('');
 
@@ -26,7 +26,7 @@
 		</div>
 		<div id="contact-details" class="space-y-2 leading-loose font-medium text-heading">
 			Bonnie Green <br />
-			name@flowbite.com
+			name@example.com
 			<br />
 			+ 12 345 67890
 		</div>
