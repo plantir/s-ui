@@ -8,7 +8,7 @@ description: Use the popover component to show detailed information inside a pop
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
 </script>
@@ -134,15 +134,3 @@ If you need the popover to be attached to the other element then the triggering 
 The component inherits the following props, type, and default values from `Frame`. See <A href="/docs/pages/typescript">types page</A> for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Popover](https://flowbite.com/docs/components/popover/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

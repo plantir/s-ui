@@ -9,7 +9,7 @@ thumbnailSize: w-24
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer,  GitHubCompoLinks, toKebabCase, Seealso, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase, Seealso } from '../../utils'
   import { Badge, P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
  
@@ -220,15 +220,3 @@ The Button component follows accessibility best practices:
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Buttons](https://flowbite.com/docs/components/buttons/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

@@ -9,10 +9,9 @@ thumbnailSize: w-36
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer } from '../../utils'
   import { P, A } from "$lib/index"
   const dirName = 'clipboard'
-
 </script>
 
 The copy to clipboard component allows you to copy text, lines of code, contact details or any other data to the clipboard with a single click on a trigger element such as a button. This component can be used to copy text from an input field, textarea, code block or even address fields in a form element.
@@ -120,15 +119,3 @@ Use this example to show an input field where you can copy the URL of the curren
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Clipboard](https://flowbite.com/docs/components/clipboard/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

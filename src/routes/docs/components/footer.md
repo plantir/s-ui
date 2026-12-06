@@ -8,7 +8,7 @@ description: Use the footer section at the bottom of every page to show valuable
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A, Footer } from "$lib/index"
   const dirName = toKebabCase(component_title)
 </script>
@@ -68,15 +68,3 @@ Use this example to set create a sticky footer by using a fixed position to the 
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Footer](https://flowbite.com/docs/components/footer/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

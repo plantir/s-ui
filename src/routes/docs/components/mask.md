@@ -7,10 +7,6 @@ dir: Components
 description: Mask crops an image or child content to common shapes such as squircle, heart, star, and hexagon
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Mask applies a CSS mask so the content is clipped to a shape. Pass `src` to render an image, or nest children.
 
 ## Setup
@@ -43,15 +39,3 @@ Mask applies a CSS mask so the content is clipped to a shape. Pass `src` to rend
 | `half`  | `1 \| 2`                                                                                                                                                                                    | —            |
 | `src`   | `string`                                                                                                                                                                                    | —            |
 | `alt`   | `string`                                                                                                                                                                                    | `''`         |
-
-## References
-
-- [daisyUI Mask](https://daisyui.com/components/mask/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

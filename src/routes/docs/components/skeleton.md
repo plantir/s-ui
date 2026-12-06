@@ -9,7 +9,7 @@ thumbnailSize: w-40
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
 </script>
@@ -79,15 +79,3 @@ To display image placeholder without text, use `imgOnly` prop as seen in the fol
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Skeleton](https://flowbite.com/docs/components/skeleton/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

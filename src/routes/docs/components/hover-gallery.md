@@ -7,10 +7,6 @@ dir: Components
 description: Hover Gallery shows the first image by default and reveals the other images as the pointer moves horizontally across it
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Hover Gallery is a container of images. The first image is visible by default, and when you move the pointer horizontally across it, the other images show up. The width is split into one column per image, so with 4 images each quarter reveals one image. It's useful for product cards in ecommerce sites, portfolios or image galleries.
 
 ## Setup
@@ -51,15 +47,3 @@ Use `bind:index` to know which image is visible. Set `indicators={false}` to hid
 | `index`      | `number` (bindable)                | `0`     |
 | `indicators` | `boolean`                          | `true`  |
 | `classes`    | `{ image, indicators, indicator }` | —       |
-
-## References
-
-- [daisyUI Hover Gallery](https://daisyui.com/components/hover-gallery/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

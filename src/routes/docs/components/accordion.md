@@ -8,7 +8,7 @@ description: Use the accordion component to show hidden information based on the
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink, Seealso } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase, Seealso } from '../../utils'
   import { P, A } from "$lib/index"; 
   const dirName = toKebabCase(component_title);
   const relatedLinks = ['/docs/components/tabs','/docs/components/dropdown','/docs/components/modal'];
@@ -225,15 +225,3 @@ The Accordion component is built with accessibility in mind:
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName} />
-
-## References
-
-- [Flowbite Accordion](https://flowbite.com/docs/components/accordion/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

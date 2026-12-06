@@ -9,7 +9,7 @@ thumbnailSize: w-48
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A, Badge } from "$lib/index"
   const dirName = toKebabCase(component_title)
   import { InfoCircleOutline } from "flowbite-svelte-icons";
@@ -177,15 +177,3 @@ An example to use `onclick` (main row) and on:dblclick (expanded row)
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Tables](https://flowbite.com/docs/components/tables/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

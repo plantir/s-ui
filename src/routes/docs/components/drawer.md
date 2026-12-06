@@ -8,7 +8,7 @@ description: The Drawer component can be used as a hidden off-canvas sidebar for
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { Heading, P, A } from "$lib/index";
   const dirName = toKebabCase(component_title)
 </script>
@@ -109,15 +109,3 @@ In this example we also use the utility `DrawerHandle` component to toggle the v
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Drawer](https://flowbite.com/docs/components/drawer/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />
