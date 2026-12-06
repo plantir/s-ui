@@ -8,7 +8,7 @@ description: Use the mega menu component as a full-width dropdown inside the nav
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils';
+  import { CompoAttributesViewer, toKebabCase } from '../../utils';
   import { P, A } from "$lib/index";
   const dirName = toKebabCase(component_title)
 </script>
@@ -80,4 +80,3 @@ This example can be used to also show a CTA with a backdround image inside the d
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-

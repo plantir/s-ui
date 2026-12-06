@@ -7,10 +7,6 @@ dir: Components
 description: Stack visually places child elements on top of each other with top, bottom, start, and end alignment
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Stack layers children so they overlap. Set width and height on the stack so every child shares the same size.
 
 ## Setup
@@ -52,15 +48,3 @@ Default alignment is bottom. Use `align="top"`, `start`, or `end`.
 | Prop    | Type                                    | Default    |
 | ------- | --------------------------------------- | ---------- |
 | `align` | `'top' \| 'bottom' \| 'start' \| 'end'` | `'bottom'` |
-
-## References
-
-- [daisyUI Stack](https://daisyui.com/components/stack/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

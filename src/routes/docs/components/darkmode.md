@@ -9,7 +9,7 @@ thumbnailSize: w-24
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
 </script>
@@ -70,4 +70,3 @@ Use the `lightIcon` and `darkIcon` slots to change icons:
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-

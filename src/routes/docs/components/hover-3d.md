@@ -7,10 +7,6 @@ dir: Components
 description: Hover 3D is a wrapper that tilts and rotates its content based on the pointer position, creating an interactive 3D effect
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Hover 3D is a wrapper component that adds a 3D hover effect to its content. When you hover over the component, it tilts and rotates based on the pointer position, and an optional glare follows the pointer. The effect is disabled for users who prefer reduced motion.
 
 Only use non-interactive content inside `Hover3d`. If you want to make the entire card clickable, pass `href` so the whole wrapper becomes a link, instead of putting buttons or links inside it.
@@ -61,15 +57,3 @@ Use `tilt` (maximum rotation in degrees), `scale` and `glare` to tune the effect
 | `glare`   | `boolean`                                          | `true`  |
 | `rounded` | `'none' \| 'md' \| 'lg' \| 'xl' \| '2xl' \| '3xl'` | `'2xl'` |
 | `classes` | `{ content, glare }`                               | —       |
-
-## References
-
-- [daisyUI Hover 3D Card](https://daisyui.com/components/hover-3d/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

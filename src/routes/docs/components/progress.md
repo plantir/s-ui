@@ -9,7 +9,7 @@ thumbnailSize: w-48
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, Seealso, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase, Seealso } from '../../utils'
   import { P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
   const relatedLinks = ['/docs/components/progress','/docs/extend/progressradial' ]
@@ -108,5 +108,3 @@ Use the `labelInsideDiv` prop to change the color of the progress bar.
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-

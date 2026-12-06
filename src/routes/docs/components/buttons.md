@@ -9,7 +9,7 @@ thumbnailSize: w-24
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer,  GitHubCompoLinks, toKebabCase, Seealso, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase, Seealso } from '../../utils'
   import { Badge, P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
  

@@ -9,7 +9,7 @@ thumbnailSize: w-28
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink, Seealso } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase, Seealso } from '../../utils'
   import { P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
   const relatedLinks = [
@@ -170,4 +170,3 @@ The Badge component follows accessibility best practices:
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-

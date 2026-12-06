@@ -9,7 +9,7 @@ thumbnailSize: w-48
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
 </script>
@@ -170,15 +170,3 @@ Use this example to show the stepper component next to a form layout and change 
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Sidebar](https://flowbite.com/docs/components/stepper)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

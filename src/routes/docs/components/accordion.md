@@ -8,7 +8,7 @@ description: Use the accordion component to show hidden information based on the
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink, Seealso } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase, Seealso } from '../../utils'
   import { P, A } from "$lib/index"; 
   const dirName = toKebabCase(component_title);
   const relatedLinks = ['/docs/components/tabs','/docs/components/dropdown','/docs/components/modal'];

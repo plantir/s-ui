@@ -19,12 +19,14 @@
 	const styles = $derived(textRotate());
 	const words = $derived(items.slice(0, 6));
 	const rotateStyle = $derived(
-		[`--duration: ${duration}s`, style].filter(Boolean).join('; ') || undefined
+		[`--duration: ${duration}s`, `--items: ${words.length}`, style].filter(Boolean).join('; ') ||
+			undefined
 	);
 </script>
 
 <span
 	{...restProps}
+	data-count={words.length}
 	style={rotateStyle}
 	class={styles.base({ class: clsx(theme?.base, className) })}
 >

@@ -8,7 +8,7 @@ description: The navbar component can be used to show a list of navigation links
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer,  GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { Badge, Heading, P, A } from "$lib/index";
   const dirName = toKebabCase(component_title)
 </script>
@@ -146,4 +146,3 @@ Use `breakpoint="sm" | "md" (default) | "lg" | "xl"` prop to change the breakpoi
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-

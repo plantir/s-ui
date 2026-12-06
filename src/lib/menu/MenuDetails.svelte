@@ -3,6 +3,7 @@
 	import { menuDetails } from './theme.js';
 	import type { MenuDetailsProps } from '../types.js';
 	import { getTheme } from '$lib/theme/themeUtils';
+	import { getMenuContext } from '$lib/context';
 
 	let {
 		children,
@@ -16,7 +17,16 @@
 	}: MenuDetailsProps = $props();
 
 	const theme = $derived(getTheme('menuDetails'));
-	const styles = $derived(menuDetails({ open }));
+	const ctx = getMenuContext();
+	const styles = $derived(
+		menuDetails({
+			open,
+			dropdown,
+			size: ctx?.size ?? 'md',
+			direction: ctx?.direction ?? 'vertical',
+			paged: ctx?.paged ?? false
+		})
+	);
 
 	const toggle = () => {
 		open = !open;
@@ -49,12 +59,17 @@
 			{@render children?.()}
 		</ul>
 	{:else}
-		<details {open} ontoggle={handleToggle}>
-			<summary
-				data-back={backLabel}
-				class={styles.summary({ class: clsx(theme?.summary, classes?.summary) })}
-			>
-				{label}
+		<details
+			class={styles.details({ class: clsx(theme?.details, classes?.details) })}
+			{open}
+			ontoggle={handleToggle}
+		>
+			<summary class={styles.summary({ class: clsx(theme?.summary, classes?.summary) })}>
+				{#if ctx?.paged && open}
+					<span class={styles.back({ class: clsx(theme?.back, classes?.back) })}>{backLabel}</span>
+				{:else}
+					{label}
+				{/if}
 			</summary>
 			<ul class={styles.list({ class: clsx(theme?.list, classes?.list) })}>
 				{@render children?.()}

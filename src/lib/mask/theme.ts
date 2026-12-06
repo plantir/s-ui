@@ -3,7 +3,7 @@ import { tv, type VariantProps } from 'tailwind-variants';
 export type MaskVariants = VariantProps<typeof mask>;
 
 export const mask = tv({
-	base: 'sui-mask',
+	base: 'sui-mask inline-block align-middle [mask-repeat:no-repeat]',
 	variants: {
 		shape: {
 			squircle: 'sui-mask-squircle',
@@ -13,6 +13,7 @@ export const mask = tv({
 			decagon: 'sui-mask-decagon',
 			pentagon: 'sui-mask-pentagon',
 			diamond: 'sui-mask-diamond',
+			square: 'sui-mask-square',
 			circle: 'sui-mask-circle',
 			star: 'sui-mask-star',
 			'star-2': 'sui-mask-star-2',

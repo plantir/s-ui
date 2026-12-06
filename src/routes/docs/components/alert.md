@@ -8,7 +8,7 @@ description: Show contextual information to your users using alert elements base
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer,  GitHubCompoLinks, toKebabCase, LlmLink, Seealso } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase, Seealso } from '../../utils'
   const dirName = toKebabCase(component_title);
   const relatedLinks = [
     '/docs/components/toast',

@@ -7,11 +7,6 @@ dir: Components
 description: Aura is a border light effect that can wrap around any component to highlight it
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
-  const dirName = toKebabCase(component_title)
-</script>
-
 Aura is a border light effect that can wrap around any component. It is a great way to add a cool, eye-catching visual effect to your components. Use it for the most important button, card, or div that you want to highlight.
 
 ## Setup
@@ -87,15 +82,3 @@ Use the `duration` prop (in milliseconds) or a Tailwind `duration-*` class.
 | `size`     | `'xs' \| 'sm' \| 'md' \| 'lg' \| 'xl'`                                       | `'md'`      |
 | `rounded`  | `'none' \| 'sm' \| 'md' \| 'lg' \| 'xl' \| '2xl' \| 'full'`                  | `'lg'`      |
 | `duration` | `number` (ms)                                                                | `4000`      |
-
-## References
-
-- [daisyUI Aura](https://daisyui.com/components/aura/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

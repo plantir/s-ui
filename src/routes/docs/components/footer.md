@@ -8,7 +8,7 @@ description: Use the footer section at the bottom of every page to show valuable
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A, Footer } from "$lib/index"
   const dirName = toKebabCase(component_title)
 </script>

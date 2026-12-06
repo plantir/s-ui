@@ -1,14 +1,13 @@
+/* mask-size/position stay here so .sui-mask-half-* can override them; WebKit still needs -webkit-mask-* prefixes. */
 .sui-mask {
-	display: inline-block;
-	vertical-align: middle;
 	mask-size: contain;
-	mask-repeat: no-repeat;
 	mask-position: center;
 	-webkit-mask-size: contain;
 	-webkit-mask-repeat: no-repeat;
 	-webkit-mask-position: center;
 }
 
+/* Half-crop uses mask-size 200% plus RTL physical positions — not expressible as logical Tailwind utilities. */
 .sui-mask-half-1 {
 	mask-size: 200%;
 	-webkit-mask-size: 200%;
@@ -33,6 +32,12 @@
 .sui-mask-half-2:dir(rtl) {
 	mask-position: left;
 	-webkit-mask-position: left;
+}
+
+/* SVG mask-image data URIs for each shape cannot be represented as Tailwind utilities. */
+.sui-mask-square {
+	mask-image: url("data:image/svg+xml,%3csvg width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3e%3crect fill='black' width='200' height='200'/%3e%3c/svg%3e");
+	-webkit-mask-image: url("data:image/svg+xml,%3csvg width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3e%3crect fill='black' width='200' height='200'/%3e%3c/svg%3e");
 }
 
 .sui-mask-squircle {

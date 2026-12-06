@@ -7,10 +7,6 @@ dir: Components
 description: Stat displays numbers and related data in a horizontal or vertical block
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Stat is a set of numbered metrics with optional figures and actions.
 
 | Component     | Description      |
@@ -88,15 +84,3 @@ Vertical on small screens, horizontal from `lg`.
 | Prop    | Type                                                                           | Default  |
 | ------- | ------------------------------------------------------------------------------ | -------- |
 | `color` | `'gray' \| 'primary' \| 'secondary' \| 'green' \| 'red' \| 'yellow' \| 'blue'` | `'gray'` |
-
-## References
-
-- [daisyUI Stat](https://daisyui.com/components/stat/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

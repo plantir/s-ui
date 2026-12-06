@@ -7,10 +7,6 @@ dir: Components
 description: Filter is a group of radio or checkbox chips. Choosing one option hides the others and shows a reset control
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Filter presents options as chips. In single-select mode, choosing one option hides the rest and reveals a reset control. Use checkboxes when more than one option can stay selected.
 
 | Component    | Description                                      |
@@ -77,15 +73,3 @@ Compose `FilterItem` children instead of the `items` array.
 | `value`    | `string`  | —       |
 | `label`    | `string`  | value   |
 | `disabled` | `boolean` | —       |
-
-## References
-
-- [daisyUI Filter](https://daisyui.com/components/filter/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

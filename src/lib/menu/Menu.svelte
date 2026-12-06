@@ -1,6 +1,5 @@
 <script lang="ts">
 	import clsx from 'clsx';
-	import './menu.css';
 	import { menu } from './theme.js';
 	import type { MenuListProps } from '../types.js';
 	import { getTheme } from '$lib/theme/themeUtils';
@@ -24,6 +23,9 @@
 		},
 		get direction() {
 			return direction;
+		},
+		get paged() {
+			return paged;
 		}
 	});
 </script>

@@ -9,7 +9,7 @@ thumbnailSize: w-36
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink, Seealso } from '../../utils'
+  import { CompoAttributesViewer, Seealso } from '../../utils'
   import { P, A } from "$lib/index"
   const dirName = 'card'
   const relatedLinks = [
@@ -187,4 +187,3 @@ The Card component follows accessibility best practices:
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-

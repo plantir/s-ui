@@ -7,10 +7,6 @@ dir: Components
 description: Text Rotate shows up to six lines of text, one at a time, in an infinite loop that pauses on hover
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Text Rotate cycles through up to six strings. The default duration is 10 seconds. Animation pauses on hover. `prefers-reduced-motion` switches the motion to stepped frames.
 
 ## Setup
@@ -60,15 +56,3 @@ Text Rotate cycles through up to six strings. The default duration is 10 seconds
 | `items`    | `string[]` (max 6)          | —       |
 | `item`     | `Snippet<[string, number]>` | —       |
 | `duration` | `number` (seconds)          | `10`    |
-
-## References
-
-- [daisyUI Text Rotate](https://daisyui.com/components/text-rotate/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

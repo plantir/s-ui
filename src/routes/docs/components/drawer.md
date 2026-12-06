@@ -8,7 +8,7 @@ description: The Drawer component can be used as a hidden off-canvas sidebar for
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { Heading, P, A } from "$lib/index";
   const dirName = toKebabCase(component_title)
 </script>

@@ -7,10 +7,6 @@ dir: Components
 description: The countdown component animates number changes between 0 and 999 with a scrolling digit transition
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Countdown gives you a transition effect when you change a number between 0 and 999. Update `value` (or use `bind:value`) and the digits scroll into place.
 
 ## Setup
@@ -86,15 +82,3 @@ Compose multiple `CountdownDigit` children inside `Countdown` for hours, minutes
 | `value`  | `number` (bindable, 0–999) | `0`     |
 | `digits` | `2 \| 3`                   | —       |
 | `label`  | `string`                   | value   |
-
-## References
-
-- [daisyUI Countdown](https://daisyui.com/components/countdown/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

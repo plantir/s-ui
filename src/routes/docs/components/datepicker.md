@@ -8,7 +8,7 @@ description: Use the Datepicker component to allow users to select a date or dat
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
 </script>
@@ -169,4 +169,3 @@ Add `actionSlot` snippet with `selectedDate`, `handleClear`, `handleApply`, `clo
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName} />
-
