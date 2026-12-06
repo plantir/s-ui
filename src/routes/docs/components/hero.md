@@ -7,10 +7,6 @@ dir: Components
 description: Hero is a large banner for a title, description, figure, overlay image, or login form
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Hero is a full-width banner with optional overlay and content alignment.
 
 | Component     | Description                       |
@@ -74,15 +70,3 @@ Pass `background` and `overlay` on `Hero`.
 | ----------- | --------------------------------- | ---------- |
 | `align`     | `'start' \| 'center' \| 'end'`    | `'center'` |
 | `direction` | `'col' \| 'row' \| 'reverse-row'` | `'col'`    |
-
-## References
-
-- [daisyUI Hero](https://daisyui.com/components/hero/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

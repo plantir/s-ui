@@ -7,10 +7,6 @@ dir: Components
 description: Swap toggles the visibility of two elements with an optional rotate or flip effect
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 Swap shows one of two snippets. A hidden checkbox controls the state, or pass `active` to set it from a class.
 
 ## Setup
@@ -70,15 +66,3 @@ Pass `active` instead of a checkbox when the state is controlled by the parent.
 | `active`        | `boolean`                      | —        |
 | `effect`        | `'none' \| 'rotate' \| 'flip'` | `'none'` |
 | `label`         | `string`                       | —        |
-
-## References
-
-- [daisyUI Swap](https://daisyui.com/components/swap/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

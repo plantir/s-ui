@@ -9,7 +9,7 @@ thumbnailSize: w-64
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A, Alert } from "$lib/index"  
   const dirName = toKebabCase(component_title)
 </script>
@@ -127,15 +127,3 @@ You can change the main button to any element you want.
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Speed Dial](https://flowbite.com/docs/components/speed-dial/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

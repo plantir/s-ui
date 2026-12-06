@@ -7,10 +7,6 @@ dir: Components
 description: The diff component shows a side-by-side comparison of two items with a draggable divider
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, LlmLink } from '../../utils'
-</script>
-
 The diff component shows a side-by-side comparison of two items. Drag anywhere on it (mouse or touch) to move the divider, or focus the handle and use the arrow keys (`Shift` + arrow for bigger steps, `Home` / `End` to jump to the edges).
 
 ## Setup
@@ -53,15 +49,3 @@ Use `bind:position` (0 to 100, default `50`) to read or control the divider. The
 | `step`     | `number` (keyboard step in percent)         | `1`                     |
 | `label`    | `string` (accessible label for the divider) | `'Comparison position'` |
 | `classes`  | `{ item1, item2, resizer, handle }`         | —                       |
-
-## References
-
-- [daisyUI Diff](https://daisyui.com/components/diff/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

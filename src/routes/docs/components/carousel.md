@@ -9,7 +9,7 @@ thumbnailSize: w-48
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink, Seealso } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase, Seealso } from '../../utils'
   const dirName = toKebabCase(component_title)
   const relatedLinks = [
     '/docs/components/gallery',
@@ -165,15 +165,3 @@ Custom transitions can create distinctive experiences.
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Carousel](https://flowbite.com/docs/components/carousel/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

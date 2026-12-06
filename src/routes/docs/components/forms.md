@@ -9,9 +9,7 @@ thumbnailSize: w-40
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
   import { P, A, Heading } from "$lib/index"
-  const dirName = toKebabCase(component_title)
 </script>
 
 The Input component allows you to change the input size, add disabled, helper text, and floating label.
@@ -105,15 +103,3 @@ Get started with the default example of a select input component to get a single
 ```svelte example class="flex flex-col gap-2"
 {#include Toggle.svelte}
 ```
-
-## References
-
-- [Flowbite Forms](https://flowbite.com/docs/components/forms/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

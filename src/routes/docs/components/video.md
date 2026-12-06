@@ -9,7 +9,7 @@ thumbnailSize: w-64
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
+  import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { Heading, P, A } from "$lib/index"
   const dirName = toKebabCase(component_title)
 </script>
@@ -87,15 +87,3 @@ Customize the video player appearance using the utility classes from Tailwind CS
 The component has the following props, type, and default values. See [types page](/docs/pages/typescript) for type information.
 
 <CompoAttributesViewer {dirName}/>
-
-## References
-
-- [Flowbite Video](https://flowbite.com/docs/components/video/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />

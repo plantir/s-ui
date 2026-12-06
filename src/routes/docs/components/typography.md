@@ -9,7 +9,7 @@ thumbnailSize: w-36
 ---
 
 <script lang="ts">
-  import { CompoAttributesViewer, GitHubCompoLinks, LlmLink } from '../../utils'
+  import { CompoAttributesViewer } from '../../utils'
   import { A } from "$lib/index";
   const components = 'A, Blockquote, DescriptionList, Heading, Hr, Img, Layout, Li, List, Mark, P, Secondary, Span';
 </script>
@@ -69,16 +69,3 @@ You can use the following classes to set the text decoration for any inline text
 ## Component data
 
 <CompoAttributesViewer {components}/>
-
-## References
-
-- [Flowbite Typography](https://flowbite.com/docs/components/typography/)
-
-## GitHub Links
-
-<GitHubCompoLinks {components}/>
-
-## LLM Link
-
-<LlmLink />
-

@@ -7,11 +7,6 @@ dir: Components
 description: Chat bubbles show one line of conversation and all its data, including the author image, author name, time and more
 ---
 
-<script lang="ts">
-  import { GitHubCompoLinks, toKebabCase, LlmLink } from '../../utils'
-  const dirName = toKebabCase(component_title)
-</script>
-
 Chat bubbles are used to show one line of conversation and all its data, including the author image, author name, time, etc.
 
 | Component    | Description                                                  |
@@ -68,15 +63,3 @@ Use `placement="start"` or `placement="end"` on `Chat` to align the conversation
 | ------------ | ----------- | -------------------------------------------------------- | --------- |
 | `Chat`       | `placement` | `'start' \| 'end'`                                       | `'start'` |
 | `ChatBubble` | `color`     | Palette color (`gray`, `primary`, `secondary`, `red`, …) | `'gray'`  |
-
-## References
-
-- [daisyUI Chat bubble](https://daisyui.com/components/chat/)
-
-## GitHub Links
-
-<GitHubCompoLinks />
-
-## LLM Link
-
-<LlmLink />
