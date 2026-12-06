@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Number Input - Flowbite
+title: Svelte Number Input - S-UI
 breadcrumb_title: Svelte  Number Input
 component_title: Number Input
 dir: Forms

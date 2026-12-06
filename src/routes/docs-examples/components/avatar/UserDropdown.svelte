@@ -11,7 +11,7 @@
 <Dropdown triggeredBy="#user-drop">
 	<DropdownHeader>
 		<span class="block text-sm">Bonnie Green</span>
-		<span class="block truncate text-sm font-medium">name@flowbite.com</span>
+		<span class="block truncate text-sm font-medium">name@example.com</span>
 	</DropdownHeader>
 	<DropdownGroup>
 		<DropdownItem>Dashboard</DropdownItem>

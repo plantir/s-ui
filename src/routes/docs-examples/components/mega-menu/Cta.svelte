@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Navbar, NavBrand, NavHamburger, NavUl, NavLi, MegaMenu } from "$lib/index";
-	import { ChevronDownOutline, ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline, ArrowRightOutline } from '$icons/sui';
 	let menu = [
 		{ name: 'About us', href: '/about' },
 		{ name: 'Blog', href: '/blog' },
@@ -18,8 +18,8 @@
 
 <Navbar>
 	<NavBrand href="/">
-		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="Flowbite Logo" />
-		<span class="self-center text-xl font-semibold whitespace-nowrap text-heading">Flowbite</span>
+		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="S-UI Logo" />
+		<span class="self-center text-xl font-semibold whitespace-nowrap text-heading">S-UI</span>
 	</NavBrand>
 	<NavHamburger />
 	<NavUl>
@@ -36,7 +36,7 @@
 			{#snippet addon()}
 				<h2 class="mt-4 mb-2 font-semibold text-heading">Our brands</h2>
 				<p class="mb-2 p-0 text-sm font-light text-body">
-					At Flowbite, we have a portfolio of brands that cater to a variety of preferences.
+					At S-UI, we have a portfolio of brands that cater to a variety of preferences.
 				</p>
 				<a
 					href="/"

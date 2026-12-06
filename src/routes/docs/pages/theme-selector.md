@@ -223,7 +223,7 @@ Returns the active theme ID.
 const current = getCurrentTheme(); // "default"
 ```
 
-**`getSelectedTheme(): FlowbiteTheme | undefined`**
+**`getSelectedTheme(): SuiTheme | undefined`**
 
 Returns the full theme configuration object. Only defined for built-in themes; returns `undefined` for custom static themes.
 
@@ -236,7 +236,7 @@ const theme = getSelectedTheme();
 ```typescript
 type ThemeId = "default" | "minimal" | "enterprise" | "playful" | "mono";
 
-interface FlowbiteTheme {
+interface SuiTheme {
   id: ThemeId;
   name: string;
   cssPath: string;

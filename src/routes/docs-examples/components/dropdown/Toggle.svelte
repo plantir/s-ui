@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Dropdown, Toggle } from "$lib/index";
-	import { ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline } from '$icons/sui';
 </script>
 
 <Button>Dropdown toggle<ChevronDownOutline class="ms-2 h-6 w-6 text-white" /></Button>

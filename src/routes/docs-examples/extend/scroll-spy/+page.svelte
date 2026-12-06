@@ -100,7 +100,7 @@
 				--langtag-color="orange"
 				class="mb-4"
 			/>
-			<P>This installs `s-ui` (Svelte components) and `flowbite` as development dependencies.</P>
+			<P>This installs `s-ui` (Svelte components) and `s-ui` as development dependencies.</P>
 		</section>
 
 		<!-- Basic Usage Section -->

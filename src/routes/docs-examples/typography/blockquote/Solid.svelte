@@ -9,12 +9,12 @@
 </P>
 <Blockquote border bg class="my-4 p-4">
 	<P size="xl" height="relaxed">
-		"Flowbite is just awesome. It contains tons of predesigned components and pages starting from
+		"S-UI is just awesome. It contains tons of predesigned components and pages starting from
 		login screen to complex dashboard. Perfect choice for your next SaaS application."
 	</P>
 </Blockquote>
 <P class="text-body">
-	First of all you need to understand how Flowbite works. This library is not another framework.
+	First of all you need to understand how S-UI works. This library is not another framework.
 	Rather, it is a set of components based on Tailwind CSS that you can just copy-paste from the
 	documentation.
 </P>

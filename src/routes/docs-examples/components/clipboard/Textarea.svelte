@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Clipboard, Textarea } from "$lib/index";
-	import { CheckOutline, ClipboardCleanOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline, ClipboardCleanOutline } from '$icons/sui';
 
 	let value = $state('');
 	let success = $state(false);

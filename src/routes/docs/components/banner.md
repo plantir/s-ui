@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Sticky Banner - Flowbite
+title: Svelte Sticky Banner - S-UI
 breadcrumb_title: Svelte Sticky Banner
 component_title: Banner
 dir: Components
@@ -20,7 +20,7 @@ thumbnailSize: w-64
   ];
 </script>
 
-Get started with the sticky banner component coded with Tailwind CSS and Flowbite to show marketing, informational and CTA messages to your website visitors fixed to the top or bottom part of the page as the user scrolls down the main content area.
+Get started with the sticky banner component coded with Tailwind CSS and S-UI to show marketing, informational and CTA messages to your website visitors fixed to the top or bottom part of the page as the user scrolls down the main content area.
 
 Explore the following examples based on various styles, sizes, and positionings to leverage the sticky banner component and increase marketing conversions with a responsive element supporting dark mode.
 

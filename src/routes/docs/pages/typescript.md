@@ -4,7 +4,7 @@ breadcrumb_title: Typescript
 title: TypeScript Types - S-UI
 dir: Pages
 component_title: Typescript
-description: Learn more about the value types and class interfaces that you can use and extend with Flowbite coupled with Svelte by leveraging the features of TypeScript
+description: Learn more about the value types and class interfaces that you can use and extend with S-UI coupled with Svelte by leveraging the features of TypeScript
 ---
 
 <script lang="ts">

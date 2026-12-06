@@ -43,14 +43,14 @@
 			<Input
 				type="text"
 				id="company"
-				placeholder="Flowbite"
+				placeholder="S-UI"
 				required
 				bind:value={formData.company}
 			/>
 		</div>
 		<div>
 			<Label for="website" class="mb-2">Website URL</Label>
-			<Input type="url" id="website" placeholder="flowbite.com" bind:value={formData.website} />
+			<Input type="url" id="website" placeholder="example.com" bind:value={formData.website} />
 		</div>
 	</div>
 	<div class="mb-6">

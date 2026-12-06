@@ -6,7 +6,7 @@
 		MailBoxSolid,
 		UserSolid,
 		CloseOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	import PlusPlaceholder from '$utils/PlusPlaceholder.svelte';
 	import { page } from '$app/state';
 	let activeUrl = $state(page.url.pathname);
@@ -86,7 +86,7 @@
 					</button>
 				{/snippet}
 				<p class="mb-3 text-sm text-primary-900 dark:text-primary-400">
-					Preview the new Flowbite dashboard navigation! You can turn the new navigation off for a
+					Preview the new S-UI dashboard navigation! You can turn the new navigation off for a
 					limited time in your profile.
 				</p>
 				<a

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Dropdown, Checkbox, Helper } from "$lib/index";
-	import { ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline } from '$icons/sui';
 </script>
 
 <Button>Dropdown checkbox<ChevronDownOutline class="ms-2 h-6 w-6 text-white" /></Button>

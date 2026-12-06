@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Tables - Flowbite
+title: Svelte Tables - S-UI
 breadcrumb_title: Svelte Tables
 component_title: Table
 dir: Components
@@ -12,7 +12,7 @@ thumbnailSize: w-48
   import { CompoAttributesViewer, toKebabCase } from '../../utils'
   import { P, A, Badge } from "$lib/index"
   const dirName = toKebabCase(component_title)
-  import { InfoCircleOutline } from "flowbite-svelte-icons";
+  import { InfoCircleOutline } from '$icons/sui';
 </script>
 
 The table component represents a set of structured elements made up of rows and columns as table cells that can be used to show data sets to your website users.

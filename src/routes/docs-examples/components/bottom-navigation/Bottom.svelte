@@ -14,7 +14,7 @@
 		PlusOutline,
 		SearchOutline,
 		AdjustmentsVerticalOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <div class="relative flex flex-col">

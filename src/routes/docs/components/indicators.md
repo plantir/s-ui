@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Indicators - Flowbite
+title: Svelte Indicators - S-UI
 breadcrumb_title: Svelte Indicators
 component_title: Indicator
 dir: Components

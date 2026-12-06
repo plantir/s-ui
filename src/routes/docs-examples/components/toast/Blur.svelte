@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Toast } from "$lib/index";
 	import { blur } from 'svelte/transition';
-	import { BellOutline } from 'flowbite-svelte-icons';
+	import { BellOutline } from '$icons/sui';
 </script>
 
 <Toast transition={blur} color="purple" transitionParams={{ amount: 10 }} class="mb-4">

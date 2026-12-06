@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Toast, Button } from "$lib/index";
 	import { slide } from 'svelte/transition';
-	import { CheckCircleSolid } from 'flowbite-svelte-icons';
+	import { CheckCircleSolid } from '$icons/sui';
 
 	let toastStatus = true;
 	let counter = 6;

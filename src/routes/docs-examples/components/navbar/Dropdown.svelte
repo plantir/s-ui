@@ -9,15 +9,15 @@
 		DropdownItem,
 		DropdownDivider
 	} from "$lib/index";
-	import { ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline } from '$icons/sui';
 	import { page } from '$app/state';
 	let activeUrl = $derived(page.url.pathname);
 </script>
 
 <Navbar>
 	<NavBrand href="/">
-		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="Flowbite Logo" />
-		<span class="self-center text-xl font-semibold whitespace-nowrap dark:text-white">Flowbite</span
+		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="S-UI Logo" />
+		<span class="self-center text-xl font-semibold whitespace-nowrap dark:text-white">S-UI</span
 		>
 	</NavBrand>
 	<NavHamburger />

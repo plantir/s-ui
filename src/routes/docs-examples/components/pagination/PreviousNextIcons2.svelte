@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { PaginationItem } from "$lib/index";
-	import { ArrowLeftOutline, ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ArrowLeftOutline, ArrowRightOutline } from '$icons/sui';
 	const previous = () => {
 		alert('Previous btn clicked. Make a call to your server to fetch data.');
 	};

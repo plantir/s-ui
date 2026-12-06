@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { ButtonGroup, CheckboxButton } from "$lib/index";
-	import { AppleSolid, FacebookSolid, DiscordSolid, DropboxSolid } from 'flowbite-svelte-icons';
+	import { AppleSolid, FacebookSolid, DiscordSolid, DropboxSolid } from '$icons/sui';
 	let group = $state([]);
 </script>
 

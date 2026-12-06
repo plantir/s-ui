@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Drawer, CardPlaceholder, Button, Label, Input, Textarea, P, A } from "$lib/index";
-	import { InfoCircleSolid } from 'flowbite-svelte-icons';
+	import { InfoCircleSolid } from '$icons/sui';
 
 	let open3 = $state(false);
 </script>

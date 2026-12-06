@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Label, ButtonGroup, Select, Clipboard, Tooltip, Helper, A } from "$lib/index";
-	import { CheckOutline, ClipboardCleanSolid } from 'flowbite-svelte-icons';
+	import { CheckOutline, ClipboardCleanSolid } from '$icons/sui';
 	let selected = $state('+1 234 456 7890');
 	const phonenumbers = [
 		{ value: '+1 234 456 7890', name: '+1 234 456 7890' },

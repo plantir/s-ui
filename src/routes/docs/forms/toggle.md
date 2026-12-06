@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Toggle (Switch) - Flowbite
+title: Svelte Toggle (Switch) - S-UI
 breadcrumb_title: Svelte Toggle (Switch)
 component_title: Toggle
 dir: Forms
@@ -66,7 +66,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Switch (Toggle)](https://flowbite.com/docs/forms/toggle/)
+- [S-UI Switch (Toggle)](https://s-ui.com/docs/forms/toggle/)
 
 ## GitHub Links
 

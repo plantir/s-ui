@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Input, Label, P, Button, ButtonGroup } from "$lib/index";
-	import { PlusOutline, MinusOutline } from 'flowbite-svelte-icons';
+	import { PlusOutline, MinusOutline } from '$icons/sui';
 	let quantity: number = $state(12345);
 </script>
 

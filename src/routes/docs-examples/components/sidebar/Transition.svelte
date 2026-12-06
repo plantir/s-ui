@@ -15,7 +15,7 @@
 		ArrowRightToBracketOutline,
 		EditSolid,
 		ShoppingBagSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	import PlusPlaceholder from '$utils/PlusPlaceholder.svelte';
 	import { fade } from 'svelte/transition';
 	import { sineIn } from 'svelte/easing';

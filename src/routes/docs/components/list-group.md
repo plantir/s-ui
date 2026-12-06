@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte List Group - Flowbite
+title: Svelte List Group - S-UI
 breadcrumb_title: Svelte List Group
 component_title: List Group
 dir: Components

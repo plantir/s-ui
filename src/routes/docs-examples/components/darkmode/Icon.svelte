@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { DarkMode } from "$lib/index";
-	import { ThumbsUpSolid, ThumbsDownSolid } from 'flowbite-svelte-icons';
+	import { ThumbsUpSolid, ThumbsDownSolid } from '$icons/sui';
 </script>
 
 <DarkMode class="text-lg">

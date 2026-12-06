@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Spinner - Flowbite
+title: Svelte Spinner - S-UI
 breadcrumb_title: Svelte Spinner (Loader)
 component_title: Spinner
 dir: Components

@@ -6,7 +6,7 @@
 		WalletOutline,
 		AdjustmentsVerticalOutline,
 		UserCircleOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	let activeUrl = $derived(page.url.pathname);
 	let svgClass =
 		'mb-1 text-pink-500 dark:text-pink-400 group-hover:text-pink-600 dark:group-hover:text-pink-500';

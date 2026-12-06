@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Popover, Button } from "$lib/index";
-	import { DatabaseSolid, ChevronRightOutline } from 'flowbite-svelte-icons';
+	import { DatabaseSolid, ChevronRightOutline } from '$icons/sui';
 </script>
 
 <Button>

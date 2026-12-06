@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Badge } from "$lib/index";
-	import { ClockSolid } from 'flowbite-svelte-icons';
+	import { ClockSolid } from '$icons/sui';
 </script>
 
 <Badge color="gray" border>

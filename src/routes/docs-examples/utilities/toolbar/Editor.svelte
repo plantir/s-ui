@@ -7,7 +7,7 @@
 		CodeOutline,
 		FaceGrinOutline,
 		PaperPlaneOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <form>

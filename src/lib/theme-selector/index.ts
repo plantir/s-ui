@@ -8,5 +8,5 @@ export {
 	getSelectedTheme,
 	themeConfigs
 } from './themeStore.svelte';
-export type { FlowbiteTheme, ThemeId } from './themes.js';
+export type { SuiTheme, ThemeId } from './themes.js';
 export * from './theme.js';

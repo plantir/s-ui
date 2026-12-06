@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Listgroup, ListgroupItem, Avatar } from "$lib/index";
-	import { TrashBinSolid } from 'flowbite-svelte-icons';
+	import { TrashBinSolid } from '$icons/sui';
 </script>
 
 <Listgroup active class="w-48">

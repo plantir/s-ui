@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Navbar, NavBrand, NavHamburger, NavUl, NavLi, MegaMenu } from "$lib/index";
-	import { ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline } from '$icons/sui';
 	let menu2 = [
 		{ name: 'Online Stores', help: "Connect with third-party tools that you're already using." },
 		{ name: 'Segmentation', help: "Connect with third-party tools that you're already using." },
@@ -24,8 +24,8 @@
 
 <Navbar>
 	<NavBrand href="/">
-		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="Flowbite Logo" />
-		<span class="self-center text-xl font-semibold whitespace-nowrap text-heading">Flowbite</span>
+		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="S-UI Logo" />
+		<span class="self-center text-xl font-semibold whitespace-nowrap text-heading">S-UI</span>
 	</NavBrand>
 	<NavHamburger />
 	<NavUl>

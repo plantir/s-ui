@@ -9,7 +9,7 @@
 		'angular',
 		'javascript',
 		'typescript',
-		'flowbite',
+		's-ui',
 		's-ui',
 		'tailwindcss'
 	];

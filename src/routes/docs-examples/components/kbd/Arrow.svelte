@@ -5,7 +5,7 @@
 		CaretDownSolid,
 		CaretRightSolid,
 		CaretLeftSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <Kbd class="me-1 inline-flex items-center px-2 py-1.5">

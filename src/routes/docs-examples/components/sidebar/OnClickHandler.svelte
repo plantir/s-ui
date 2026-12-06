@@ -12,7 +12,7 @@
 		CartSolid,
 		ChevronDoubleUpOutline,
 		ChevronDoubleDownOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 
 	const handleClick = () => {
 		alert('Hello from SidebarDropdownWrapper.');

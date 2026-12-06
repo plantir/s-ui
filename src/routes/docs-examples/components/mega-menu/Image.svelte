@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Navbar, NavBrand, NavHamburger, NavUl, NavLi, MegaMenu, Button } from "$lib/index";
 	import { resolve } from '$app/paths';
-	import { ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline } from '$icons/sui';
 	let menu = [
 		{ name: 'About us', href: '/about' },
 		{ name: 'Blog', href: '/blog' },
@@ -19,8 +19,8 @@
 
 <Navbar>
 	<NavBrand href={resolve('/')}>
-		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="Flowbite Logo" />
-		<span class="self-center text-xl font-semibold whitespace-nowrap text-heading">Flowbite</span>
+		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="S-UI Logo" />
+		<span class="self-center text-xl font-semibold whitespace-nowrap text-heading">S-UI</span>
 	</NavBrand>
 	<NavHamburger />
 	<NavUl>
@@ -43,7 +43,7 @@
 					<p
 						class="mb-5 max-w-xl p-0 text-sm leading-tight font-extrabold tracking-tight text-white"
 					>
-						Preview the new Flowbite dashboard navigation.
+						Preview the new S-UI dashboard navigation.
 					</p>
 					<Button>Get started</Button>
 				</a>

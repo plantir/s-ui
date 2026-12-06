@@ -5,7 +5,7 @@
 <List tag="dl" class="divide-y divide-default text-heading">
 	<div class="flex flex-col pb-3">
 		<DescriptionList tag="dt" class="mb-1">Email address</DescriptionList>
-		<DescriptionList tag="dd">yourname@flowbite.com</DescriptionList>
+		<DescriptionList tag="dd">yourname@example.com</DescriptionList>
 	</div>
 	<div class="flex flex-col pb-3">
 		<DescriptionList tag="dt" class="mb-1">Home address</DescriptionList>

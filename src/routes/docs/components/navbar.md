@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Navbar - Flowbite
+title: Svelte Navbar - S-UI
 breadcrumb_title: Svelte Navbar
 component_title: Navbar
 dir: Components
@@ -13,7 +13,7 @@ description: The navbar component can be used to show a list of navigation links
   const dirName = toKebabCase(component_title)
 </script>
 
-Get started with the responsive navbar component from Flowbite to quickly set up a navigation menu for your website and set up the logo, list of pages, CTA button, search input, user profile options with a dropdown, and more.
+Get started with the responsive navbar component from S-UI to quickly set up a navigation menu for your website and set up the logo, list of pages, CTA button, search input, user profile options with a dropdown, and more.
 
 ## Setup
 

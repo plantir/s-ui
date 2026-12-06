@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Hr, P } from "$lib/index";
-	import { QuoteSolid } from 'flowbite-svelte-icons';
+	import { QuoteSolid } from '$icons/sui';
 </script>
 
 <div class="text-center">

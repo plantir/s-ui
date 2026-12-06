@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Input } from "$lib/index";
-	import { EnvelopeSolid } from 'flowbite-svelte-icons';
+	import { EnvelopeSolid } from '$icons/sui';
 	const fakeEmails = [
 		'alex.jones@example.com',
 		'maria.smith@example.com',
@@ -17,7 +17,7 @@
 
 <Input
 	data={fakeEmails}
-	placeholder="name@flowbite.com"
+	placeholder="name@example.com"
 	clearable
 	type="email"
 	size="md"

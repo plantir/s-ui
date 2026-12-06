@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Dropdown, DropdownItem, P } from "$lib/index";
-	import { ChevronDownOutline, ChevronRightOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline, ChevronRightOutline } from '$icons/sui';
 	let isOpen = $state(false);
 </script>
 

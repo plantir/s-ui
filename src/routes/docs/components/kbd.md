@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte KBD (Keyboard) - Flowbite
+title: Svelte KBD (Keyboard) - S-UI
 breadcrumb_title: Svelte KBD (Keyboard)
 component_title: KBD
 dir: Components

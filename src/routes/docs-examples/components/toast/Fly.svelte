@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Toast } from "$lib/index";
 	import { fly } from 'svelte/transition';
-	import { DownloadOutline } from 'flowbite-svelte-icons';
+	import { DownloadOutline } from '$icons/sui';
 </script>
 
 <Toast transition={fly} transitionParams={{ x: 200 }} color="green" class="mb-4">

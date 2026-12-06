@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Modal, Label, Datepicker, Timepicker, Heading, P, type DateOrRange } from "$lib/index";
-	import { ClockSolid } from 'flowbite-svelte-icons';
+	import { ClockSolid } from '$icons/sui';
 
 	let open = $state(false);
 	let modalSelectedDate = $state(new Date());

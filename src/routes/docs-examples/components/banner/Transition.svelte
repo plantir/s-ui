@@ -2,7 +2,7 @@
 	import { slide } from 'svelte/transition';
 	import { quintOut } from 'svelte/easing';
 	import { Banner, Skeleton, ImagePlaceholder, A } from "$lib/index";
-	import { BullhornSolid } from 'flowbite-svelte-icons';
+	import { BullhornSolid } from '$icons/sui';
 
 	const params = { delay: 250, duration: 500, easing: quintOut };
 </script>
@@ -18,9 +18,9 @@
 		</span>
 		<span>
 			New brand identity has been launched for the <A
-				href="https://flowbite.com"
+				href="https://s-ui.com"
 				class="font-medium underline decoration-solid decoration-2 underline-offset-2 hover:no-underline"
-				>Flowbite Library</A
+				>S-UI Library</A
 			>
 		</span>
 	</p>

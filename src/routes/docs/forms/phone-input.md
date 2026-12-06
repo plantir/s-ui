@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte PhoneInput - Flowbite
+title: Svelte PhoneInput - S-UI
 breadcrumb_title: Svelte Phone Input
 component_title: Phone Input
 dir: Forms
@@ -103,7 +103,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Phone Input](https://flowbite.com/docs/forms/phone-input/)
+- [S-UI Phone Input](https://s-ui.com/docs/forms/phone-input/)
 
 ## GitHub Links
 

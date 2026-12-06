@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Dropdown, Radio, Helper } from "$lib/index";
-	import { ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline } from '$icons/sui';
 	let group3 = $state(2);
 </script>
 

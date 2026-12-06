@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Popover } from "$lib/index";
-	import { ChevronRightOutline } from 'flowbite-svelte-icons';
+	import { ChevronRightOutline } from '$icons/sui';
 </script>
 
 <p class="text-body">

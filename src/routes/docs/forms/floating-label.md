@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Floating Label - Flowbite
+title: Svelte Floating Label - S-UI
 breadcrumb_title: Svelte Floating Label
 component_title: Floating Label
 dir: Forms
@@ -114,7 +114,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Floating Label](https://flowbite.com/docs/forms/floating-label/)
+- [S-UI Floating Label](https://s-ui.com/docs/forms/floating-label/)
 
 ## GitHub Links
 

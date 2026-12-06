@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Clipboard, Label, Helper } from "$lib/index";
-	import { CheckOutline, ClipboardCleanOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline, ClipboardCleanOutline } from '$icons/sui';
 
 	let value = $state('');
 	let success = $state(false);
@@ -40,5 +40,5 @@
 			{/if}
 		</Clipboard>
 	</div>
-	<Helper>Configure Tailwind CSS and Flowbite before copying the code</Helper>
+	<Helper>Configure Tailwind CSS and S-UI before copying the code</Helper>
 </div>

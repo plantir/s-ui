@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Banner, Skeleton, ImagePlaceholder } from "$lib/index";
-	import { BullhornSolid } from 'flowbite-svelte-icons';
+	import { BullhornSolid } from '$icons/sui';
 </script>
 
 <Skeleton class="py-4" />
@@ -14,10 +14,10 @@
 		</span>
 		<span>
 			New brand identity has been launched for the <a
-				href="https://flowbite.com"
+				href="https://s-ui.com"
 				class="inline font-medium text-fg-brand underline decoration-solid decoration-2 underline-offset-2 hover:no-underline"
 			>
-				Flowbite Library
+				S-UI Library
 			</a>
 		</span>
 	</p>

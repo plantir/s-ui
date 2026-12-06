@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Checkbox - Flowbite
+title: Svelte Checkbox - S-UI
 breadcrumb_title: Svelte Checkbox
 component_title: Checkbox
 dir: Forms
@@ -154,7 +154,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Checkbox](https://flowbite.com/docs/forms/checkbox/)
+- [S-UI Checkbox](https://s-ui.com/docs/forms/checkbox/)
 
 ## GitHub Links
 

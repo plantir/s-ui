@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { PhoneInput, Label, Dropdown, DropdownItem, Helper, Button } from "$lib/index";
-	import { ChevronDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline } from '$icons/sui';
 	import Usa from '$icons/Usa.svelte';
 	import Germany from '$icons/Germany.svelte';
 	import Italy from '$icons/Italy.svelte';

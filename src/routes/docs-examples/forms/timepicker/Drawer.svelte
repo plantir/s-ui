@@ -12,7 +12,7 @@
 		Heading,
 		Span
 	} from "$lib/index";
-	import { InfoCircleSolid, ClockSolid, PlusOutline, TrashBinSolid } from 'flowbite-svelte-icons';
+	import { InfoCircleSolid, ClockSolid, PlusOutline, TrashBinSolid } from '$icons/sui';
 
 	let open = $state(false);
 	let businessHoursEnabled = $state(true);

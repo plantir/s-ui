@@ -1,13 +1,7 @@
 <script lang="ts">
 	import { MetaTags } from 'svelte-meta-tags';
 
-	let {
-		breadcrumb_title = '',
-		description = '',
-		title = '',
-		dir = '',
-		pkg = 'S-UI'
-	} = $props();
+	let { breadcrumb_title = '', description = '', title = '', dir = '', pkg = 'S-UI' } = $props();
 
 	// title = title.replaceAll(' ', '-');
 	let imgsrc = $derived(
@@ -24,7 +18,7 @@
 
 <MetaTags
 	title={breadcrumb_title}
-	titleTemplate="%s - Flowbite"
+	titleTemplate="%s - S-UI"
 	{description}
 	facebook={{
 		appId: '453670756870545'

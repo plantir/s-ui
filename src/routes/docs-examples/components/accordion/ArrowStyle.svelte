@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { AccordionItem, Accordion } from "$lib/index";
-	import { ChevronDoubleUpOutline, ChevronDoubleDownOutline } from 'flowbite-svelte-icons';
+	import { ChevronDoubleUpOutline, ChevronDoubleDownOutline } from '$icons/sui';
 </script>
 
 <Accordion>

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Dropdown, DropdownItem, DropdownGroup, Avatar } from "$lib/index";
-	import { BellSolid, EyeSolid } from 'flowbite-svelte-icons';
+	import { BellSolid, EyeSolid } from '$icons/sui';
 </script>
 
 <div

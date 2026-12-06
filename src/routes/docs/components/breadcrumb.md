@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Breadcrumb - Flowbite
+title: Svelte Breadcrumb - S-UI
 breadcrumb_title: Svelte Breadcrumb
 component_title: Breadcrumb
 dir: Components
@@ -22,7 +22,7 @@ thumbnailSize: w-64
 
 The breadcrumb component is an important part of any website or application that can be used to show the current location of a page in a hierarchical structure of pages.
 
-Flowbite includes two styles of breadcrumb elements, one that has a transparent background and a few more that come with a background in different colors.
+S-UI includes two styles of breadcrumb elements, one that has a transparent background and a few more that come with a background in different colors.
 
 ## Setup
 

@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Popover - Flowbite
+title: Svelte Popover - S-UI
 breadcrumb_title: Svelte Popover
 component_title: Popover
 dir: Components
@@ -15,7 +15,7 @@ description: Use the popover component to show detailed information inside a pop
 
 Get started with the popover component to show any type of content inside a pop-up box when hovering or clicking over a trigger element. There are multiple examples that you can choose from, such as showing more information about a user profile, company profile, password strength, and more.
 
-Make sure that you have the Flowbite JavaScript included in your project to enable the popover interactivity by following the quickstart guide.
+Make sure that you have the S-UI JavaScript included in your project to enable the popover interactivity by following the quickstart guide.
 
 ## Setup
 

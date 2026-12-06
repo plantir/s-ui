@@ -58,9 +58,9 @@
 
 <!--
 @component
-[Go to docs](https://flowbite-svelte.com/)
+[Go to docs](https://github.com/plantir/s-ui)
 ## Type
-[ToolbarProps](https://github.com/themesberg/flowbite-svelte/blob/main/src/lib/types.ts#L1230)
+[ToolbarProps](https://github.com/plantir/s-ui/blob/main/src/lib/types.ts#L1230)
 ## Props
 @prop children
 @prop end

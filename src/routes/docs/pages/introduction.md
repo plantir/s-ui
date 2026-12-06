@@ -11,13 +11,13 @@ description: Learn more about the free and open-source S-UI UI components and st
   import { LlmLink } from '../../utils'
 </script>
 
-[S-UI](https://github.com/themesberg/s-ui) is a free and open-source UI component library based on the core Flowbite components and built with native Svelte components and interactivity handling.
+[S-UI](https://github.com/themesberg/s-ui) is a free and open-source UI component library based on the core S-UI components and built with native Svelte components and interactivity handling.
 
 This library features hundreds of interactive elements such as navbars, dropdowns, modals, and sidebars all handled by Svelte and based on the utility classes from Tailwind CSS.
 
 ## Getting started
 
-Learn how to get started with S-UI by following the quickstart guide and start leveraging the interactive Svelte components coupled with Flowbite and Tailwind CSS.
+Learn how to get started with S-UI by following the quickstart guide and start leveraging the interactive Svelte components coupled with S-UI and Tailwind CSS.
 
 ### Using SvelteKit
 
@@ -57,23 +57,15 @@ pnpm dev
 
 ### Install S-UI
 
-Run the following command to install all Flowbite dependencies and libraries:
+Run the following command to install all S-UI dependencies and libraries:
 
 ```sh
 pnpm i -D s-ui flowbite
 ```
 
-### Optional
-
-Install `flowbite-svelte-icons` for the examples to work properly:
-
-```sh
-pnpm i -D flowbite-svelte-icons
-```
-
 ### Configuration
 
-Update your main CSS file to support Tailwind CSS and the Flowbite plugin. You can also customize the primary color by modifying the appropriate color values.
+Update your main CSS file to support Tailwind CSS and the `flowbite` Tailwind plugin. You can also customize the primary color by modifying the appropriate color values.
 
 #### SvelteKit Projects
 
@@ -93,7 +85,7 @@ The location of your main CSS file determines the correct path for `@source` dir
 @custom-variant dark (&:where(.dark, .dark *));
 
 @source "../../node_modules/s-ui/dist";
-@source "../../node_modules/flowbite-svelte-icons/dist";
+
 
 @layer base {
   /* disable chrome cancel button */
@@ -123,19 +115,13 @@ Svelte is a modern and growing front-end compiler. Developers build boilerplate-
 
 S-UI leverages the utility classes from the popular [Tailwind CSS](https://tailwindcss.com) framework allowing greater customization capabilities directly from a component level in Svelte.
 
-## Flowbite Ecosystem
-
-[Flowbite](https://flowbite.com) is also available in other frameworks such as vanilla JS with HTML, React, Vue, Angular, and even integration possibilities with back-end frameworks such as Laravel, Django, Flask, and Phoenix.
-
-Check out the main [GitHub repository](https://github.com/themesberg/flowbite) to explore other libraries too as well as the [Figma design system](https://flowbite.com/figma/).
-
 ## UI Components
 
 S-UI has a rich collection of commonly used components coded with Svelte that leverage the utility classes from Tailwind CSS and you can check out the full list of components by navigating through the components section in the sidebar on the left side of the page.
 
 ## Contributing
 
-S-UI is a free and open-source UI component library built with Svelte native components and based on the Flowbite ecosystem and contributions are more than welcome.
+S-UI is a free and open-source UI component library built with Svelte native components and contributions are more than welcome.
 
 ## License
 

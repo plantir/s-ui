@@ -6,7 +6,7 @@
 	<caption class="bg-neutral-primary-soft p-5 text-left text-lg font-semibold text-heading">
 		Our products
 		<p class="mt-1 text-sm font-normal text-body">
-			Browse a list of Flowbite products designed to help you work and play, stay organized, get
+			Browse a list of S-UI products designed to help you work and play, stay organized, get
 			answers, keep in touch, grow your business, and more.
 		</p>
 	</caption>

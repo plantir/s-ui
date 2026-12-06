@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Toast } from "$lib/index";
-	import { ImageOutline } from 'flowbite-svelte-icons';
+	import { ImageOutline } from '$icons/sui';
 </script>
 
 <Toast>

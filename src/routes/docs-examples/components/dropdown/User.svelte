@@ -6,7 +6,7 @@
 <Dropdown triggeredBy=".acs">
 	<DropdownHeader>
 		<span class="block text-sm text-heading">Bonnie Green</span>
-		<span class="block truncate text-sm font-medium">name@flowbite.com</span>
+		<span class="block truncate text-sm font-medium">name@example.com</span>
 	</DropdownHeader>
 	<DropdownGroup>
 		<DropdownItem>Dashboard</DropdownItem>

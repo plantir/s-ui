@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Card } from "$lib/index";
-	import { GiftBoxSolid, ArrowUpRightFromSquareOutline } from 'flowbite-svelte-icons';
+	import { GiftBoxSolid, ArrowUpRightFromSquareOutline } from '$icons/sui';
 </script>
 
 <Card class="p-4 sm:p-6 md:p-8">

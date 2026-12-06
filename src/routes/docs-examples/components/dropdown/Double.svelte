@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Button, Dropdown, DropdownItem } from "$lib/index";
 	import type { Placement } from '@floating-ui/dom';
-	import { ChevronDownOutline, ChevronUpOutline } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline, ChevronUpOutline } from '$icons/sui';
 	let placement: Placement | undefined = $state('left');
 </script>
 

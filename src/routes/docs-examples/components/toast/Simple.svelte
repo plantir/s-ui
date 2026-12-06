@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Toast } from "$lib/index";
-	import { PaperPlaneOutline } from 'flowbite-svelte-icons';
+	import { PaperPlaneOutline } from '$icons/sui';
 </script>
 
 <Toast dismissable={false}>

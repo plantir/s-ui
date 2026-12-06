@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { A } from "$lib/index";
-	import { ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ArrowRightOutline } from '$icons/sui';
 	import Figma from '$icons/Figma.svelte';
 </script>
 

@@ -2,7 +2,7 @@
 	import { Sidebar, SidebarGroup, SidebarItem, SidebarButton, uiHelpers } from "$lib/index";
 	import { page } from '$app/state';
 	let activeUrl = $state(page.url.pathname);
-	import { ChartOutline, GridSolid, MailBoxSolid, UserSolid } from 'flowbite-svelte-icons';
+	import { ChartOutline, GridSolid, MailBoxSolid, UserSolid } from '$icons/sui';
 	import PlusPlaceholder from '$utils/PlusPlaceholder.svelte';
 	const labelClass = 'flex-1 ms-3 whitespace-nowrap';
 	const sidebarEx1 = [

@@ -5,7 +5,7 @@
 		WalletOutline,
 		AdjustmentsVerticalOutline,
 		UserCircleOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	import { page } from '$app/state';
 	let activeUrl = $derived(page.url.pathname);
 </script>

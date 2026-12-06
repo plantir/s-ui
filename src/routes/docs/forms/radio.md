@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Radio - Flowbite
+title: Svelte Radio - S-UI
 breadcrumb_title: Svelte Radio
 component_title: Radio
 dir: Forms
@@ -152,7 +152,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Radio](https://flowbite.com/docs/forms/radio/)
+- [S-UI Radio](https://s-ui.com/docs/forms/radio/)
 
 ## GitHub Links
 

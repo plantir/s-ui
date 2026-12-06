@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Snapshot - Flowbite
+title: Svelte Snapshot - S-UI
 breadcrumb_title: Svelte Snapshot
 component_title: Snapshot
 dir: Examples

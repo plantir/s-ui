@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Card, Button } from "$lib/index";
-	import { CheckCircleSolid } from 'flowbite-svelte-icons';
+	import { CheckCircleSolid } from '$icons/sui';
 </script>
 
 <Card class="p-4 sm:p-8 md:p-10">

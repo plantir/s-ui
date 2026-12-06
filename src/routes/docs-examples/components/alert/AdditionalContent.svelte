@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Alert, Button } from "$lib/index";
-	import { InfoCircleSolid, EyeSolid } from 'flowbite-svelte-icons';
+	import { InfoCircleSolid, EyeSolid } from '$icons/sui';
 </script>
 
 <Alert color="primary" class="block">

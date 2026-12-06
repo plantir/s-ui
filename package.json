@@ -112,7 +112,6 @@
 		"clsx": "^2.1.1",
 		"date-fns": "^4.1.0",
 		"esm-env": "^1.2.2",
-		"flowbite-svelte-icons": "^3.1.0",
 		"mdsvexamples": "^0.5.1",
 		"svelte-meta-tags": "^4.7.0",
 		"tailwind-merge": "^3.4.0",

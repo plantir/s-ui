@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { Card, Clipboard, Input, Label, Tooltip, Button } from "$lib/index";
-	import { CheckOutline, ClipboardCleanOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline, ClipboardCleanOutline } from '$icons/sui';
 
 	let acc_id = $state('756593826');
 	let api_key = $state('f4h6sd3t-jsy63ind-hsgdt7rs-jdhf76st');
-	let role_arn = $state('123456789012:user/Flowbite');
+	let role_arn = $state('123456789012:user/S-UI');
 </script>
 
 {#snippet children(success: boolean)}
@@ -18,7 +18,7 @@
 			Create a role with read only in-line policies
 		</h2>
 		<p class="mb-6 text-body">
-			To give Flowbite read access, please create an IAM Role following <a
+			To give S-UI read access, please create an IAM Role following <a
 				href="#top"
 				class="font-medium text-fg-brand underline hover:no-underline">trust relationship</a
 			>
@@ -29,7 +29,7 @@
 		</p>
 
 		<Label class="space-y-2 font-medium">
-			<div>Flowbite account ID:</div>
+			<div>S-UI account ID:</div>
 			<Input bind:value={acc_id} readonly disabled>
 				{#snippet right()}
 					<Clipboard bind:value={acc_id} embedded {children} />

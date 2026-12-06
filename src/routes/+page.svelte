@@ -76,7 +76,7 @@
 		FacebookSolid,
 		DiscordSolid,
 		DropboxSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	let menu = [
 		{ name: 'About us', href: '/about' },
 		{ name: 'Blog', href: '/blog' },
@@ -166,7 +166,7 @@
 			]
 		}
 	]);
-	let value = $state('npm install flowbite');
+	let value = $state('npm install s-ui');
 	let success = $state(false);
 	const images = [
 		{
@@ -217,9 +217,9 @@
 	let groupTimelines = [
 		{
 			id: 'group-1',
-			name: '<span class="font-medium">Laura Romeros</span> likes <span class="font-medium">Bonnie Green\'s</span> post in <span class="font-medium"> How to start with Flowbite library</span>',
+			name: '<span class="font-medium">Laura Romeros</span> likes <span class="font-medium">Bonnie Green\'s</span> post in <span class="font-medium"> How to start with S-UI library</span>',
 			title:
-				'<span class="font-medium text-gray-900 dark:text-white">Jese Leos</span> likes <span class="font-medium text-gray-900 dark:text-white">Bonnie Green\'s</span> post in <span class="font-medium text-gray-900 dark:text-white"> How to start with Flowbite library</span>',
+				'<span class="font-medium text-gray-900 dark:text-white">Jese Leos</span> likes <span class="font-medium text-gray-900 dark:text-white">Bonnie Green\'s</span> post in <span class="font-medium text-gray-900 dark:text-white"> How to start with S-UI library</span>',
 			src: 'https://s-ui.com/images/profile-picture-1.webp',
 			alt: 'alt here',
 			href: '/',
@@ -228,7 +228,7 @@
 		},
 		{
 			id: 'group-2',
-			name: '<span class="font-medium">Jese Leos</span> likes <span class="font-medium">Bonnie Green\'s</span> post in <span class="font-medium"> How to start with Flowbite library</span>',
+			name: '<span class="font-medium">Jese Leos</span> likes <span class="font-medium">Bonnie Green\'s</span> post in <span class="font-medium"> How to start with S-UI library</span>',
 			title:
 				'<span class="font-medium text-gray-900 dark:text-white">Bonnie Green</span> react to <span class="font-medium text-gray-900 dark:text-white">Thomas Lean\'s</span> comment',
 			src: 'https://s-ui.com/images/profile-picture-2.webp',
@@ -408,10 +408,10 @@
 				</span>
 				<span>
 					New brand identity has been launched for the <a
-						href="https://flowbite.com"
+						href="https://s-ui.com"
 						class="inline font-medium text-primary-600 underline decoration-solid decoration-2 underline-offset-2 hover:no-underline dark:text-primary-500 dark:decoration-1"
 					>
-						Flowbite Library
+						S-UI Library
 					</a>
 				</span>
 			</p>
@@ -640,7 +640,7 @@
 
 		<Drawer bind:open aria-labelledby="drawer-label">
 			<p class="mb-6 text-sm text-gray-500 dark:text-gray-400">
-				Supercharge your hiring by taking advantage of our for Flowbite Docs + Job Board. Unlimited
+				Supercharge your hiring by taking advantage of our for S-UI Docs + Job Board. Unlimited
 				access to over 190K top-ranked candidates and the #1 design job board.
 			</p>
 			<div class="grid grid-cols-2 gap-2">
@@ -664,7 +664,7 @@
 				Info
 			</h5>
 			<p class="mb-6 text-sm text-gray-500 dark:text-gray-400">
-				Supercharge your hiring by taking advantage of our e for Flowbite Docs + Job Board.
+				Supercharge your hiring by taking advantage of our e for S-UI Docs + Job Board.
 				Unlimited access to over 190K top-ranked candidates and the #1 design job board.
 			</p>
 			<div class="grid grid-cols-2 gap-2">
@@ -690,7 +690,7 @@
 		</Modal>
 		<h1>footer</h1>
 		<Footer>
-			<FooterCopyright href="/" by="Flowbite™" year={2022} />
+			<FooterCopyright href="/" by="S-UI™" year={2022} />
 			<FooterLinkGroup
 				class="mt-3 flex flex-wrap items-center text-sm text-gray-500 sm:mt-0 dark:text-gray-400"
 			>
@@ -736,9 +736,9 @@
 		<h1>navbar</h1>
 		<Navbar>
 			<NavBrand href="/">
-				<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="Flowbite Logo" />
+				<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="S-UI Logo" />
 				<span class="self-center text-xl font-semibold whitespace-nowrap dark:text-white"
-					>Flowbite</span
+					>S-UI</span
 				>
 			</NavBrand>
 			<NavHamburger />
@@ -870,7 +870,7 @@
 		<A href="/" color="green">Link</A>
 		<h1>blockquote</h1>
 		<Blockquote size="base">
-			"Flowbite is just awesome. It contains tons of predesigned components and pages starting from
+			"S-UI is just awesome. It contains tons of predesigned components and pages starting from
 			login screen to complex dashboard. Perfect choice for your next SaaS application."
 		</Blockquote>
 		<h1>description list</h1>

@@ -54,7 +54,7 @@
 		text: string;
 	}>({ show: false, x: 0, y: 0, text: '' });
 
-	const STORAGE_KEY = $derived(storageKey ?? 'flowbite-clipboard-manager');
+	const STORAGE_KEY = $derived(storageKey ?? 's-ui-clipboard-manager');
 
 	// Save to localStorage whenever items change (but skip the initial load)
 	let isFirstLoad = true;
@@ -258,7 +258,7 @@
 		try {
 			await navigator.clipboard.writeText(item.text);
 			showToast('Copied to clipboard');
-		} catch (e) {
+		} catch {
 			showToast('Clipboard access denied', 'error');
 		}
 	};

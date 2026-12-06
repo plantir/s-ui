@@ -7,7 +7,7 @@
 		AngleRightOutline,
 		AdjustmentsVerticalOutline,
 		UserCircleOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	const navIconClass = 'group-hover:text-fg-brand text-body mb-1 h-6 w-6';
 </script>
 

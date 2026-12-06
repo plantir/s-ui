@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Modal - Flowbite
+title: Svelte Modal - S-UI
 breadcrumb_title: Svelte Modal
 component_title: Modal
 dir: Components
@@ -16,7 +16,7 @@ thumbnailSize: w-48
 
 The modal component can be used as an interactive dialog on top of the main content area of the website to show notifications and gather information using form elements from your website users.
 
-Get started with multiple sizes, colors, and styles built with the utility classes from Tailwind CSS and the components from Flowbite.
+Get started with multiple sizes, colors, and styles built with the utility classes from Tailwind CSS and the components from S-UI.
 
 ## Setup
 
@@ -57,7 +57,7 @@ function onaction(params: {
 
 Returning explicit `false` from `onaction` prevents the dialog from closing. See [Form element](#form-element)
 
-**Note:** Flowbite `<Button>` by default is implemented as `<button type="button">`, so to use it as an action button you have to explicity change its type: `<Button type="submit">`. Leaving `value` parameter empty, will cancel the dialog without triggering `onaction`.
+**Note:** S-UI `<Button>` by default is implemented as `<button type="button">`, so to use it as an action button you have to explicity change its type: `<Button type="submit">`. Leaving `value` parameter empty, will cancel the dialog without triggering `onaction`.
 
 ## Pop-up modal
 

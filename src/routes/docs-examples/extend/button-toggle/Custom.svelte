@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { ButtonToggleGroup, ButtonToggle } from "$lib/index";
-	import { CheckCircleOutline, BadgeCheckOutline, FileCheckOutline } from 'flowbite-svelte-icons';
+	import { CheckCircleOutline, BadgeCheckOutline, FileCheckOutline } from '$icons/sui';
 
 	let singleValue = $state<string | null>(null);
 

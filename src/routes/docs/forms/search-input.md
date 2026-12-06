@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Search Input - Flowbite
+title: Svelte Search Input - S-UI
 breadcrumb_title: Svelte Search Input
 component_title: Search Input
 dir: Forms
@@ -95,7 +95,7 @@ The component has the following props, type, and default values. See [types page
 
 ## References
 
-- [Flowbite Search Input](https://flowbite.com/docs/forms/search-input/)
+- [S-UI Search Input](https://s-ui.com/docs/forms/search-input/)
 
 ## GitHub Links
 

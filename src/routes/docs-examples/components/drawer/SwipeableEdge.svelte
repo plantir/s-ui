@@ -8,7 +8,7 @@
 		ReceiptSolid,
 		TableRowSolid,
 		UsersSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 
 	let open = $state(false);
 	let widgets = [

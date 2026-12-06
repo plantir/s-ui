@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Links - Flowbite
+title: Svelte Links - S-UI
 breadcrumb_title: Svelte Links
 component_title: Link
 dir: Typography

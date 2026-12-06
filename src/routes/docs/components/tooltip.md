@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Tooltip - Flowbite
+title: Svelte Tooltip - S-UI
 breadcrumb_title: Svelte Tooltip
 component_title: Tooltip
 dir: Components

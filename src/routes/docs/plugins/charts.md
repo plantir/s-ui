@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Charts - Flowbite
+title: Svelte Charts - S-UI
 breadcrumb_title: Svelte Charts
 component_title: Charts
 dir: components
@@ -14,7 +14,7 @@ description: Use the chart and graph components from s-ui built with Tailwind CS
   const components = 'Chart'
 
   import { Badge, P } from "$lib/index"
-  import { InfoCircleOutline } from "flowbite-svelte-icons";
+  import { InfoCircleOutline } from '$icons/sui';
 </script>
 
 <Badge class="p-4 w-full">
@@ -50,7 +50,7 @@ Use this example to show a basic area chart.
   import type { ApexOptions } from "apexcharts";
   import { Chart } from "@flowbite-svelte-plugins/chart";
   import { Card, A, Button, Dropdown, DropdownItem } from "$lib/index";
-  import { ChevronRightOutline, ChevronDownOutline } from "flowbite-svelte-icons";
+  import { ChevronRightOutline, ChevronDownOutline } from '$icons/sui';
 
   let options: ApexOptions = {
     chart: {
@@ -159,7 +159,7 @@ To create a double line chart check the example below.
   import type { ApexOptions } from "apexcharts";
   import { Chart } from "@flowbite-svelte-plugins/chart";
   import { Card, A, Button, Dropdown, DropdownItem, Popover } from "$lib/index";
-  import { InfoCircleSolid, ChevronRightOutline, ChevronDownOutline, FileLinesSolid } from "flowbite-svelte-icons";
+  import { InfoCircleSolid, ChevronRightOutline, ChevronDownOutline, FileLinesSolid } from '$icons/sui';
 
   let options: ApexOptions = {
     chart: {
@@ -303,7 +303,7 @@ You can represent multiple data entries using columns by setting the type: "bar"
   import type { ApexOptions } from "apexcharts";
   import { Chart } from "@flowbite-svelte-plugins/chart";
   import { Card, A, Button, Dropdown, DropdownItem } from "$lib/index";
-  import { UsersGroupOutline, ArrowUpOutline, ChevronDownOutline, ChevronRightOutline } from "flowbite-svelte-icons";
+  import { UsersGroupOutline, ArrowUpOutline, ChevronDownOutline, ChevronRightOutline } from '$icons/sui';
 
   const options: ApexOptions = {
     colors: ["#1A56DB", "#FDBA8C"],
@@ -467,7 +467,7 @@ Create a horizontal bar chart with as many data series as you like by setting th
   import type { ApexOptions } from "apexcharts";
   import { Chart } from "@flowbite-svelte-plugins/chart";
   import { Card, A, Button, Dropdown, DropdownItem } from "$lib/index";
-  import { ArrowUpOutline, ChevronDownOutline, ChevronRightOutline } from "flowbite-svelte-icons";
+  import { ArrowUpOutline, ChevronDownOutline, ChevronRightOutline } from '$icons/sui';
 
   const options: ApexOptions = {
     series: [
@@ -612,7 +612,7 @@ Create a pie chart with multiple data series by setting the type: "pie" chart ty
   import type { ApexOptions } from "apexcharts";
   import { Chart } from "@flowbite-svelte-plugins/chart";
   import { Card, A, Button, Dropdown, DropdownItem, Popover } from "$lib/index";
-  import { InfoCircleSolid, ChevronDownOutline, ChevronRightOutline, PenSolid, DownloadSolid, ShareNodesSolid, TrashBinSolid, DotsHorizontalOutline } from "flowbite-svelte-icons";
+  import { InfoCircleSolid, ChevronDownOutline, ChevronRightOutline, PenSolid, DownloadSolid, ShareNodesSolid, TrashBinSolid, DotsHorizontalOutline } from '$icons/sui';
 
   const options: ApexOptions = {
     series: [52.8, 26.8, 20.4],
@@ -724,7 +724,7 @@ Set the chart type: "donut" to create a donut chart and copy the options from th
   import type { ApexOptions } from "apexcharts";
   import { Chart } from "@flowbite-svelte-plugins/chart";
   import { Card, A, Button, Dropdown, DropdownItem, Popover, Tooltip } from "$lib/index";
-  import { InfoCircleSolid, ArrowDownToBracketOutline, ChevronDownOutline, ChevronRightOutline } from "flowbite-svelte-icons";
+  import { InfoCircleSolid, ArrowDownToBracketOutline, ChevronDownOutline, ChevronRightOutline } from '$icons/sui';
 
   const options: ApexOptions = {
     series: [35.1, 23.5, 2.4, 5.4],
@@ -861,7 +861,7 @@ To create a radial chart with multiple data entries you need to set the type: "r
   import type { ApexOptions } from "apexcharts";
   import { Chart } from "@flowbite-svelte-plugins/chart";
   import { Card, A, Button, Dropdown, DropdownItem, Popover, Tooltip } from "$lib/index";
-  import { InfoCircleSolid, ArrowDownToBracketOutline, ChevronDownOutline, ChevronRightOutline } from "flowbite-svelte-icons";
+  import { InfoCircleSolid, ArrowDownToBracketOutline, ChevronDownOutline, ChevronRightOutline } from '$icons/sui';
 
   let isOpen = false;
 

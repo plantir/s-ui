@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Dropdown, DropdownGroup, Checkbox, Search } from "$lib/index";
-	import { ChevronDownOutline, UserRemoveSolid } from 'flowbite-svelte-icons';
+	import { ChevronDownOutline, UserRemoveSolid } from '$icons/sui';
 	let searchTerm = $state('');
 	const people = [
 		{ name: 'Robert Gouth', checked: false },

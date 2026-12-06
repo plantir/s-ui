@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Footer - Flowbite
+title: Svelte Footer - S-UI
 breadcrumb_title: Svelte Footer
 component_title: Footer
 dir: Components

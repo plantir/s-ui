@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { Clipboard, Label, Input, InputAddon, Tooltip, ButtonGroup, Helper } from '$lib/index';
-	import { CheckOutline, ClipboardCleanOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline, ClipboardCleanOutline } from '$icons/sui';
 
-	let value = $state('https://flowbite.com');
+	let value = $state('https://s-ui.com');
 </script>
 
 <div class="space-y-2">

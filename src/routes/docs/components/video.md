@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Video - Flowbite
+title: Svelte Video - S-UI
 breadcrumb_title: Svelte Video
 component_title: Video
 dir: Components

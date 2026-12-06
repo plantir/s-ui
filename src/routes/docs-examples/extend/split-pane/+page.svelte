@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { SplitPane, Pane, SidebarGroup, SidebarItem } from "$lib/index";
-	import { ChartOutline, GridSolid, MailBoxSolid, UserSolid } from 'flowbite-svelte-icons';
+	import { ChartOutline, GridSolid, MailBoxSolid, UserSolid } from '$icons/sui';
 
 	let basicSizes = $state<number[]>([]);
 	let basicWithSidebarSizes = $state<number[]>([]);

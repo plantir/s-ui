@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Drawer (Off-canvas) - Flowbite
+title: Svelte Drawer (Off-canvas) - S-UI
 breadcrumb_title: Svelte Drawer
 component_title: Drawer
 dir: Components

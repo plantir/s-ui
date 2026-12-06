@@ -15,8 +15,8 @@
 
 <Navbar>
 	<NavBrand href="/">
-		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="Flowbite Logo" />
-		<span class="self-center text-xl font-semibold whitespace-nowrap dark:text-white">Flowbite</span
+		<img src="/images/s-ui-icon-logo.svg" class="me-3 h-6 sm:h-9" alt="S-UI Logo" />
+		<span class="self-center text-xl font-semibold whitespace-nowrap dark:text-white">S-UI</span
 		>
 	</NavBrand>
 	<div class="flex items-center md:order-2">
@@ -26,7 +26,7 @@
 	<Dropdown placement="bottom" triggeredBy="#avatar-menu">
 		<DropdownHeader>
 			<span class="block text-sm">Bonnie Green</span>
-			<span class="block truncate text-sm font-medium">name@flowbite.com</span>
+			<span class="block truncate text-sm font-medium">name@example.com</span>
 		</DropdownHeader>
 		<DropdownGroup>
 			<DropdownItem>Dashboard</DropdownItem>

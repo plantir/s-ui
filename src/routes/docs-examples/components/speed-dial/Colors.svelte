@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { SpeedDial, SpeedDialTrigger, SpeedDialButton } from "$lib/index";
-	import { ShareNodesSolid } from 'flowbite-svelte-icons';
+	import { ShareNodesSolid } from '$icons/sui';
 </script>
 
 <div class="grid w-fit grid-cols-8 gap-x-6 gap-y-18">

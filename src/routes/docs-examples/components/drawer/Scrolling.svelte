@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Drawer, Button } from "$lib/index";
-	import { InfoCircleSolid, ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { InfoCircleSolid, ArrowRightOutline } from '$icons/sui';
 	let openHidden = $state(false);
 </script>
 
@@ -17,7 +17,7 @@
 			href="/"
 			class="text-fg-brand underline hover:no-underline">limited-time sale</a
 		>
-		for Flowbite Docs + Job Board. Unlimited access to over 190K top-ranked candidates and the #1 design
+		for S-UI Docs + Job Board. Unlimited access to over 190K top-ranked candidates and the #1 design
 		job board. Lorem ipsum dolor sit, amet consectetur adipisicing elit. At vel quidem sed numquam repellendus.
 		Nihil earum veritatis quas non quisquam nisi hic ad, quo ullam iusto aliquid architecto saepe asperiores.
 		Lorem, ipsum dolor sit amet consectetur adipisicing elit. Amet ratione vero repudiandae ex? Possimus

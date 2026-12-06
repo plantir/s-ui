@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { Label, Input } from "$lib/index";
-	import { EnvelopeSolid } from 'flowbite-svelte-icons';
+	import { EnvelopeSolid } from '$icons/sui';
 </script>
 
 <div class="mb-6">
 	<Label for="input-group-1" class="mb-2 block">Your Email</Label>
-	<Input id="email" type="email" placeholder="name@flowbite.com" class="pl-8">
+	<Input id="email" type="email" placeholder="name@example.com" class="pl-8">
 		{#snippet left()}
 			<EnvelopeSolid class="h-5 w-5 text-gray-500 dark:text-gray-400" />
 		{/snippet}

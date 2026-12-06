@@ -8,7 +8,7 @@
 			<Avatar src="/images/people/profile-picture-5.jpg" alt="Neil image" />
 			<div class="min-w-0 flex-1">
 				<p class="truncate text-sm font-semibold text-heading">Neil Sims</p>
-				<p class="truncate text-sm text-body">email@flowbite.com</p>
+				<p class="truncate text-sm text-body">email@s-ui.com</p>
 			</div>
 			<Badge color="success" class="px-2.5 py-0.5">
 				<Indicator color="success" size="xs" class="me-1" />Available
@@ -22,7 +22,7 @@
 			</div>
 			<div class="min-w-0 flex-1">
 				<p class="truncate text-sm font-semibold text-heading">Bonnie Green</p>
-				<p class="truncate text-sm text-body">email@flowbite.com</p>
+				<p class="truncate text-sm text-body">email@s-ui.com</p>
 			</div>
 			<Badge color="danger" class="px-2.5 py-0.5">
 				<Indicator color="danger" size="xs" class="me-1" />Unavailable

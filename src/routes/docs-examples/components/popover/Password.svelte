@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Popover, Label, Input, Checkbox, Button } from "$lib/index";
-	import { CheckOutline, CloseOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline, CloseOutline } from '$icons/sui';
 	const preventDefault = <E extends Event>(fn: (event: E) => void) => {
 		return function (this: any, event: E) {
 			event.preventDefault();
@@ -15,7 +15,7 @@
 <form onsubmit={preventDefault(handler)} class="mb-8">
 	<div class="mb-6">
 		<Label for="email" class="mb-2">Your email</Label>
-		<Input type="email" id="email" placeholder="name@flowbite.com" />
+		<Input type="email" id="email" placeholder="name@example.com" />
 	</div>
 	<div class="mb-6">
 		<Label for="password" class="mb-2">Your password</Label>

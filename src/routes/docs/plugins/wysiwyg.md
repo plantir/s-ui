@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte WYSIWYG Text Editor - Flowbite
+title: Svelte WYSIWYG Text Editor - S-UI
 breadcrumb_title: Svelte WYSIWYG Text Editor
 component_title: WYSIWYG
 dir: components
@@ -20,7 +20,7 @@ description: Use the wysiwyg text editor component from s-ui-Plugins to create a
   });
   
   import { Badge, P, Button, Accordion, AccordionItem, A } from "$lib/index"
-  import { InfoCircleOutline } from "flowbite-svelte-icons";
+  import { InfoCircleOutline } from '$icons/sui';
 
   const textEditor = __TEXTEDITOR__;
 </script>
@@ -32,7 +32,7 @@ description: Use the wysiwyg text editor component from s-ui-Plugins to create a
 
 The WYSIWYG text editor from s-ui is open-source under the MIT license based on the Tip Tap library and allows you to easily edit complex text data with typography styles, links, images, videos, and more.
 
-The markup and styles provided by s-ui are all built with the utility classes from Tailwind CSS and the styles for the content inside the WYSIWYG text editor are based on the Flowbite Typography plugin.
+The markup and styles provided by s-ui are all built with the utility classes from Tailwind CSS and the styles for the content inside the WYSIWYG text editor are based on the flowbite-typography plugin.
 
 All examples provided on this page have support for dark mode, RTL (right-to-left) styles, responsiveness on mobile devices and you can easily add your own functionality using JavaScript.
 
@@ -235,7 +235,7 @@ codeString={exampleRawModules['./examples/wysiwyg/Images.svelte']}
 
 ## Lists
 
-Use this example to create typography elements like bullet lists, ordered lists, blockquotes, horizontal rules, paragraphs, headings, code blocks based on Tailwind CSS utility classees and the Flowbite API.
+Use this example to create typography elements like bullet lists, ordered lists, blockquotes, horizontal rules, paragraphs, headings, code blocks based on Tailwind CSS utility classees and the S-UI API.
 
 <Examples.Lists />
 <ExampleWrapper

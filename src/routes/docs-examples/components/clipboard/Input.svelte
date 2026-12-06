@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { Clipboard, Input, Tooltip } from "$lib/index";
-	import { CheckOutline, ClipboardCleanOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline, ClipboardCleanOutline } from '$icons/sui';
 
-	let value = $state('npm install flowbite');
+	let value = $state('npm install s-ui');
 </script>
 
 <div class="max-w-[16rem]">

@@ -8,7 +8,7 @@
 	{#snippet captionSlot()}
 		<Heading tag="h4" class="text-left">Caption</Heading>
 		<P
-			>Browse a list of Flowbite products designed to help you work and play, stay organized, get
+			>Browse a list of S-UI products designed to help you work and play, stay organized, get
 			answers, keep in touch, grow your business, and more.</P
 		>
 	{/snippet}

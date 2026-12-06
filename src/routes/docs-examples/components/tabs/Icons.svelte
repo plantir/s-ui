@@ -5,7 +5,7 @@
 		GridSolid,
 		AdjustmentsVerticalSolid,
 		ClipboardSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <Tabs tabStyle="underline">

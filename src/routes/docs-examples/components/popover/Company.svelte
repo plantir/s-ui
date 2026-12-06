@@ -5,7 +5,7 @@
 		HeartSolid,
 		ThumbsUpSolid,
 		DotsHorizontalOutline
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <Button>Company profile</Button>
@@ -13,12 +13,12 @@
 	<div class="flex">
 		<div class="me-3 shrink-0">
 			<a href="/" class="block rounded bg-neutral-tertiary p-2">
-				<img class="h-8 w-8 rounded-full" src="/images/s-ui-icon-logo.svg" alt="Flowbite logo" />
+				<img class="h-8 w-8 rounded-full" src="/images/s-ui-icon-logo.svg" alt="S-UI logo" />
 			</a>
 		</div>
 		<div>
 			<p class="mb-1 text-base leading-none font-semibold text-heading">
-				<a href="/" class="hover:underline">Flowbite</a>
+				<a href="/" class="hover:underline">S-UI</a>
 			</p>
 			<p class="mb-3 text-sm font-normal">Tech company</p>
 			<p class="mb-4 text-sm">
@@ -27,7 +27,7 @@
 			<ul class="text-sm">
 				<li class="mb-2 flex items-center">
 					<GlobeOutline class="me-2 h-3.5 w-3.5" />
-					<a href="/" class="text-fg-brand hover:underline">https://flowbite.com/</a>
+					<a href="/" class="text-fg-brand hover:underline">https://s-ui.com/</a>
 				</li>
 				<li class="mb-2 flex items-start">
 					<HeartSolid class="me-2 h-5 w-5" />

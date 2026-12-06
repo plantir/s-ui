@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Heading, P, Button } from "$lib/index";
-	import { ArrowRightOutline } from 'flowbite-svelte-icons';
+	import { ArrowRightOutline } from '$icons/sui';
 </script>
 
 <div class="text-center">
@@ -8,7 +8,7 @@
 		>We invest in the world’s potential</Heading
 	>
 	<P class="mb-6 text-lg text-body sm:px-16 lg:text-xl xl:px-48">
-		Here at Flowbite we focus on markets where technology, innovation, and capital can unlock
+		Here at S-UI we focus on markets where technology, innovation, and capital can unlock
 		long-term value and drive economic growth.
 	</P>
 	<Button href="/">

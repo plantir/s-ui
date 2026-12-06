@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Pagination } from "$lib/index";
-	import { ChevronLeftOutline, ChevronRightOutline } from 'flowbite-svelte-icons';
+	import { ChevronLeftOutline, ChevronRightOutline } from '$icons/sui';
 	let pages = $state([
 		{ name: '1', href: '/docs/components/pagination?page=1', active: false },
 		{ name: '2', href: '/docs/components/pagination?page=2', active: false },

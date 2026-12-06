@@ -6,7 +6,7 @@
 		PrinterSolid,
 		DownloadSolid,
 		FileCopySolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 	type ExPosition = [string, Placement, Placement | 'none'];
 	const placements: ExPosition[] = [
 		['start-2 top-2', 'right', 'bottom'],

@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { Clipboard, Input, Label } from "$lib/index";
-	import { CheckOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline } from '$icons/sui';
 
-	let value = $state('npm install flowbite');
+	let value = $state('npm install s-ui');
 	let success = $state(false);
 </script>
 

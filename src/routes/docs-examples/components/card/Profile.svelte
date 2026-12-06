@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Card, Dropdown, DropdownItem, Avatar, Button } from "$lib/index";
-	import { DotsHorizontalOutline } from 'flowbite-svelte-icons';
+	import { DotsHorizontalOutline } from '$icons/sui';
 </script>
 
 <Card class="p-4 sm:p-5 md:p-7">

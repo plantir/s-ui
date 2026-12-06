@@ -6,6 +6,6 @@
 	>Get back to growth with <Span class="text-fg-brand">the world's #1</Span> CRM.</Heading
 >
 <P
-	>Here at Flowbite we focus on markets where technology, innovation, and capital can unlock
+	>Here at S-UI we focus on markets where technology, innovation, and capital can unlock
 	long-term value and drive economic growth.</P
 >

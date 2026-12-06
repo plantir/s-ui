@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Button Group - Flowbite
+title: Svelte Button Group - S-UI
 breadcrumb_title: Svelte Button Group
 component_title: Button group
 dir: Components

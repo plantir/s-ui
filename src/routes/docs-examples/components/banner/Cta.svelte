@@ -12,8 +12,8 @@
 		href="https://s-ui.com/"
 		class="mb-2 flex items-center border-default md:me-4 md:mb-0 md:border-e md:pe-4"
 	>
-		<img src="https://s-ui.com/images/s-ui-icon-logo.svg" class="me-2 h-6" alt="Flowbite Logo" />
-		<span class="self-center text-lg font-semibold whitespace-nowrap text-heading">Flowbite</span>
+		<img src="https://s-ui.com/images/s-ui-icon-logo.svg" class="me-2 h-6" alt="S-UI Logo" />
+		<span class="self-center text-lg font-semibold whitespace-nowrap text-heading">S-UI</span>
 	</a>
 	<p class="flex items-center text-sm font-normal text-body">
 		Build websites even faster with components on top of Tailwind CSS

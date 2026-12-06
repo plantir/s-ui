@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Alert - Flowbite
+title: Svelte Alert - S-UI
 breadcrumb_title: Svelte Alert
 component_title: Alert
 dir: Components

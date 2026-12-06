@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Button, Indicator } from "$lib/index";
-	import { EnvelopeSolid } from 'flowbite-svelte-icons';
+	import { EnvelopeSolid } from '$icons/sui';
 </script>
 
 <Button class="relative" size="sm">

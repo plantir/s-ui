@@ -1,4 +1,4 @@
-import { themeConfigs, type FlowbiteTheme, type ThemeId } from './themes.js';
+import { themeConfigs, type SuiTheme, type ThemeId } from './themes.js';
 
 const browser = typeof window !== 'undefined';
 
@@ -17,7 +17,7 @@ const getStoredTheme = (): string => {
 // initTheme() (or loadTheme()) applies a stored theme after mount.
 let currentTheme = $state<string>('default');
 
-const selectedTheme = $derived<FlowbiteTheme | undefined>(
+const selectedTheme = $derived<SuiTheme | undefined>(
 	themeConfigs.find((t) => t.id === currentTheme)
 );
 
@@ -117,9 +117,9 @@ export function getCurrentThemeVariant(): 'fluent' | 'default' {
 	return currentTheme === 'fluent' ? 'fluent' : 'default';
 }
 
-export function getSelectedTheme(): FlowbiteTheme | undefined {
+export function getSelectedTheme(): SuiTheme | undefined {
 	return selectedTheme;
 }
 
 export { themeConfigs };
-export type { FlowbiteTheme, ThemeId };
+export type { SuiTheme, ThemeId };

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Avatar } from "$lib/index";
-	import { BugOutline } from 'flowbite-svelte-icons';
+	import { BugOutline } from '$icons/sui';
 </script>
 
 <Avatar>

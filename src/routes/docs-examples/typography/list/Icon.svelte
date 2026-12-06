@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { List, Li, Span } from "$lib/index";
-	import { CheckOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline } from '$icons/sui';
 </script>
 
 <List tag="ul" class="mb-8 space-y-4">

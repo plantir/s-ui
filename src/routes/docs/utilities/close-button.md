@@ -1,7 +1,7 @@
 ---
 layout: componentLayout
-title: Svelte Close Button - Flowbite
-breadcrumb_title: Svelte Close Button - Flowbite
+title: Svelte Close Button - S-UI
+breadcrumb_title: Svelte Close Button - S-UI
 component_title: Close button
 dir: Utilities
 description: Get started with the CloseButton components to hide a target element using Svelte interactivity

@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Cards - Flowbite
+title: Svelte Cards - S-UI
 breadcrumb_title: Svelte Card
 component_title: Cards
 dir: Components

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Stepper } from "$lib/index";
-	import { CheckOutline } from 'flowbite-svelte-icons';
+	import { CheckOutline } from '$icons/sui';
 </script>
 
 <Stepper

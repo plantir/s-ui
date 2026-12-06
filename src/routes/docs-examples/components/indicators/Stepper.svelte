@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Indicator } from "$lib/index";
-	import { CheckCircleSolid } from 'flowbite-svelte-icons';
+	import { CheckCircleSolid } from '$icons/sui';
 </script>
 
 <ol class="flex items-center">

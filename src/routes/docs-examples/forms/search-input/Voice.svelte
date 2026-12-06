@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Search, Button } from "$lib/index";
-	import { MicrophoneSolid, SearchOutline } from 'flowbite-svelte-icons';
+	import { MicrophoneSolid, SearchOutline } from '$icons/sui';
 	function handleVoiceBtn() {
 		alert('You clicked voice button');
 	}

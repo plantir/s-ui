@@ -4,7 +4,7 @@
 		UserCircleSolid,
 		AdjustmentsVerticalOutline,
 		DownloadSolid
-	} from 'flowbite-svelte-icons';
+	} from '$icons/sui';
 </script>
 
 <ButtonGroup class="*:ring-primary-700!">

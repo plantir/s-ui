@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { ProgressStepper } from "$lib/index";
-	import { CheckOutline, UserSolid, CreditCardSolid } from 'flowbite-svelte-icons';
+	import { CheckOutline, UserSolid, CreditCardSolid } from '$icons/sui';
 </script>
 
 <ProgressStepper steps={[{ status: 'completed' }, { status: 'current' }, { status: 'pending' }]} />

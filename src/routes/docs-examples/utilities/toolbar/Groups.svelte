@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Toolbar, ToolbarButton, ToolbarGroup } from "$lib/index";
-	import { HomeOutline, EnvelopeOutline, ImageOutline, CogOutline } from 'flowbite-svelte-icons';
+	import { HomeOutline, EnvelopeOutline, ImageOutline, CogOutline } from '$icons/sui';
 </script>
 
 <Toolbar color="green">

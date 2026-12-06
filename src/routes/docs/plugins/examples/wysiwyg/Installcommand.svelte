@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { Clipboard } from "$lib/index";
-	import { CheckOutline, ClipboardCleanSolid } from 'flowbite-svelte-icons';
+	import { CheckOutline, ClipboardCleanSolid } from '$icons/sui';
 	const tiptapVersion = __TIPTAP__;
 	let value = $state('');
 	let success = $state(false);

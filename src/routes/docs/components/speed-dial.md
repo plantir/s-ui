@@ -1,6 +1,6 @@
 ---
 layout: componentLayout
-title: Svelte Speed Dial - Flowbite
+title: Svelte Speed Dial - S-UI
 breadcrumb_title: Svelte Speed Dial
 component_title: Speed Dial
 dir: Components

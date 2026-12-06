@@ -14,7 +14,7 @@
 			</div>
 			<div class="min-w-0 flex-1">
 				<p class="truncate text-sm font-medium text-heading">Neil Sims</p>
-				<p class="truncate text-sm text-body">email@flowbite.com</p>
+				<p class="truncate text-sm text-body">email@s-ui.com</p>
 			</div>
 			<div class="inline-flex items-center text-base font-semibold text-heading">$320</div>
 		</div>
@@ -30,7 +30,7 @@
 			</div>
 			<div class="min-w-0 flex-1">
 				<p class="truncate text-sm font-medium text-heading">Bonnie Green</p>
-				<p class="truncate text-sm text-body">email@flowbite.com</p>
+				<p class="truncate text-sm text-body">email@s-ui.com</p>
 			</div>
 			<div class="inline-flex items-center text-base font-semibold text-heading">$3467</div>
 		</div>
@@ -46,7 +46,7 @@
 			</div>
 			<div class="min-w-0 flex-1">
 				<p class="truncate text-sm font-medium text-heading">Michael Gough</p>
-				<p class="truncate text-sm text-body">email@flowbite.com</p>
+				<p class="truncate text-sm text-body">email@s-ui.com</p>
 			</div>
 			<div class="inline-flex items-center text-base font-semibold text-heading">$67</div>
 		</div>
@@ -62,7 +62,7 @@
 			</div>
 			<div class="min-w-0 flex-1">
 				<p class="truncate text-sm font-medium text-heading">Thomas Lean</p>
-				<p class="truncate text-sm text-body">email@flowbite.com</p>
+				<p class="truncate text-sm text-body">email@s-ui.com</p>
 			</div>
 			<div class="inline-flex items-center text-base font-semibold text-heading">$2367</div>
 		</div>
@@ -78,7 +78,7 @@
 			</div>
 			<div class="min-w-0 flex-1">
 				<p class="truncate text-sm font-medium text-heading">Lana Byrd</p>
-				<p class="truncate text-sm text-body">email@flowbite.com</p>
+				<p class="truncate text-sm text-body">email@s-ui.com</p>
 			</div>
 			<div class="inline-flex items-center text-base font-semibold text-heading">$367</div>
 		</div>
